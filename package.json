@@ -29,7 +29,7 @@
     "@lucide/astro": "^1.46.0",
     "@tailwindcss/typography": "^0.5.16",
     "astro": "^7.3.2",
-    "tailwindcss": "^4.1.13"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
