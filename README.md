@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-101 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+106 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (6)
@@ -23,7 +23,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Rote-Bete-Carpaccio mit Apfel und Walnüssen](recipes/rote-bete-carpaccio.md) _(Ungetestet)_
 - [Thymianpilze auf Zitronenjoghurt mit brauner Butter](recipes/thymianpilze-auf-zitronenricotta.md)
 
-### Hauptgerichte (26)
+### Hauptgerichte (28)
 
 - [Bouletten](recipes/bouletten.md)
 - [Bouletten (vegetarisch)](recipes/vegetarische-bouletten.md)
@@ -42,24 +42,27 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Ochsenbäckchen in Rotweinsauce](recipes/ochsenbaeckchen.md)
 - [Pad Thai](recipes/pad-thai.md)
 - [Pizza (Basis)](recipes/pizza.md) _(Ungetestet)_
+- [Rendang mit Rindfleisch](recipes/rinderrendang.md) _(Ungetestet)_
 - [Rinderfilet mit Pfifferlingsrisotto und Cognac-Thymian-Jus](recipes/rinderfilet-mit-pfifferlingsrisotto.md)
 - [Rindfleisch in Zwiebel-Biersauce](recipes/rindfleisch-in-zwiebel-biersauce.md) _(Ungetestet)_
+- [Rotes Thai-Curry mit Hähnchen und Kürbis](recipes/rotes-thai-curry-mit-haehnchen-und-kuerbis.md) _(Ungetestet)_
 - [Shakshuka](recipes/shakshuka.md) _(Ungetestet)_
 - [Sticky Honey-Garlic-Wings aus dem Airfryer](recipes/sticky-honey-garlic-wings.md)
 - [Tarte mit karamellisiertem Knoblauch](recipes/tarte-mit-karamellisiertem-knoblauch.md) _(Ungetestet)_
-- [Tofu mit schwarzem Pfeffer](recipes/tofu-mit-schwarzem-pfeffer.md) _(Ungetestet)_
+- [Tofu mit schwarzem Pfeffer](recipes/tofu-mit-schwarzem-pfeffer.md)
 - [Wiener Saftgulasch](recipes/wiener-saftgulasch.md) _(Ungetestet)_
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
 
-### Desserts (4)
+### Desserts (5)
 
 - [Cheesecake im Glas](recipes/cheesecake-im-glas.md) _(Ungetestet)_
+- [Grand-Marnier-Parfait](recipes/grand-marnier-parfait.md) _(Ungetestet)_
 - [Himbeertraum](recipes/himbeertraum.md) _(Ungetestet)_
 - [Pavlova-Roulade mit Pfirsichen und Brombeeren](recipes/pavlova-roulade.md) _(Ungetestet)_
 - [Zimt-Pavlova mit Pralinécreme und frischen Feigen](recipes/zimt-pavlova.md) _(Ungetestet)_
 
-### Suppen (8)
+### Suppen (9)
 
 - [Karottensüppchen](recipes/karottensueppchen.md) _(Ungetestet)_
 - [Käse-Lauch-Suppe](recipes/kaese-lauch-suppe.md)
@@ -69,8 +72,9 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Rosmarin-Kartoffel-Senf-Süppchen](recipes/rosmarin-kartoffel-senf-sueppchen.md) _(Ungetestet)_
 - [Súp sữa dừa](recipes/sup-sua-dua.md) _(Ungetestet)_
 - [Tom Kha Gai](recipes/tom-kha-gai.md)
+- [Zwiebelsuppe](recipes/zwiebelsuppe.md) _(Ungetestet)_
 
-### Beilagen (10)
+### Beilagen (11)
 
 #### Gemüse
 
@@ -85,6 +89,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 
 - [Kartoffelgratin](recipes/kartoffelgratin.md) _(Ungetestet)_
 - [Kretische Kartoffeln](recipes/kretische-kartoffeln.md) _(Ungetestet)_
+- [Lockerer Basmatireis](recipes/basmatireis.md) _(Ungetestet)_
 - [Mejadra](recipes/mejadra.md) _(Ungetestet)_
 - [Sushireis](recipes/sushireis.md) _(Ungetestet)_
 

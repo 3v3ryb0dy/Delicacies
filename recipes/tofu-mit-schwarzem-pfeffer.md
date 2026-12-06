@@ -5,14 +5,14 @@ image: images/tofu-mit-schwarzem-pfeffer
 imageAlt: Gebratener Tofu mit schwarzem Pfeffer, Chili und Frühlingszwiebeln
 servings: 4 Portionen
 tags: [vegetarisch, asiatisch]
-wip: true
 note: Nach Yotam Ottolenghi, Plenty.
 ingredientTips: [tofu-braten, knoblauch-braten]
 ---
 
 ## Tipp
 
-> Die 8 Chilis und 5 EL schwarzer Pfeffer machen das Gericht sehr scharf. Nach Geschmack etwas reduzieren, den kräftigen Pfeffergeschmack aber beibehalten.
+> Die 8 Chilis und 5 EL schwarzer Pfeffer machen das Gericht sehr scharf. Nach Geschmack etwas reduzieren, den kräftigen Pfeffergeschmack aber beibehalten.\
+> Beim Nachkochen hat die volle Menge Pfeffersauce auch mit etwa 400 g Tofu gut funktioniert.
 
 ## Zutaten
 

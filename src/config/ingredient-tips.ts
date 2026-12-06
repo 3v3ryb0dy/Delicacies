@@ -73,6 +73,27 @@ export const ingredientTips = [
     ]
   },
   {
+    id: 'aubergine-salzen',
+    title: 'Auberginen salzen gegen Bitterkeit',
+    aliases: ['Aubergine', 'Auberginen'],
+    intro: 'Für einen milden Geschmack feste Auberginen mit glatter, glänzender Schale und grünem Stiel wählen.',
+    points: [
+      {
+        text: 'Bei sehr großen Exemplaren kann Salz die Bitterkeit abmildern. Dazu die Schnittflächen leicht salzen.'
+      },
+      {
+        text: '30 Minuten ziehen lassen und vor dem Einölen oder Garen trocken tupfen. Später sparsamer salzen.'
+      }
+    ],
+    sources: [
+      { title: 'Ottolenghi: Aubergine', url: 'https://ottolenghi.co.uk/pages/foodipedia/aubergine' },
+      {
+        title: 'America’s Test Kitchen: Taming Eggplant’s Bitter Bite',
+        url: 'https://www.americastestkitchen.com/how-tos/5992-taming-eggplants-bitter-bite'
+      }
+    ]
+  },
+  {
     id: 'avocado-schneiden',
     title: 'Avocado entkernen und schneiden',
     aliases: ['Avocado', 'Avocados'],

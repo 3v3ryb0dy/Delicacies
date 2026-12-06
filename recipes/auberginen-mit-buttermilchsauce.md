@@ -6,6 +6,7 @@ imageAlt: Geröstete Auberginenhälften mit Buttermilchsauce, Granatapfel und Za
 servings: 4 Portionen als Vorspeise
 tags: [vegetarisch, ofen]
 note: Nach Yotam Ottolenghi, Plenty.
+ingredientTips: [aubergine-salzen]
 ---
 
 ## Zutaten
