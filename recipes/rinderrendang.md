@@ -37,6 +37,7 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen.
 - 480 ml Kokosmilch (vollfett)
 - 1 TL Salz
 - 2 EL Tamarindenpaste (fließfähig, nach thailändischer Art)
+- n.B. Wasser (zum Nachgießen)
 
 ### Kerisik und Limettenblätter
 

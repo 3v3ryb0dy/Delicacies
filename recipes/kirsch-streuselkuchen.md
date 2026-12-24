@@ -25,7 +25,7 @@ servings: 12 Stücke (Springform Ø 26 cm)
 >
 > Mehl auf die Arbeitsfläche sieben. Salz, Butter in Flöckchen, Zucker, nach Belieben Zimt und die Zitronenschale darauf verteilen. Mit einem Messer durchhacken und anschließend mit kühlen Händen zügig zu einer krümeligen Masse verkneten.
 >
-> Eine Springform mit 26 cm Durchmesser einfetten. Ofen auf 200 °C vorheizen.
+> Eine Springform (26 cm Durchmesser) mit etwas Butter einfetten. Ofen auf 200 °C vorheizen.
 >
 > Zwei Drittel des Teiges in die Form geben und am Boden und Rand leicht festdrücken. Kirschen darauf verteilen und den restlichen Teig darüberbröseln.
 >

@@ -19,7 +19,7 @@ ingredientTips: [tofu-braten, knoblauch-braten]
 ### Tofu
 
 - 800 g Tofu (fest)
-- Öl (zum Braten)
+- Pflanzenöl (zum Braten)
 - Speisestärke (zum Wenden)
 
 ### Pfeffersauce

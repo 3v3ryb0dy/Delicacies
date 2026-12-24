@@ -25,4 +25,6 @@ tags: [grill, grundrezept]
 
 ## Zubereitung
 
-> Knoblauch pressen. Rosmarinnadeln abzupfen und fein hacken. Mit den übrigen Zutaten verrühren. Fleisch mit der Marinade vermengen und abgedeckt mindestens 2 Stunden im Kühlschrank marinieren.
+> Knoblauch pressen. Rosmarinnadeln abzupfen und fein hacken. Mit Honig oder Agavendicksaft, Rapsöl, Sojasauce, Balsamico, Zitronensaft, Senf und Tomatenmark verrühren.
+>
+> Zimt, Salz, Pfeffer, Paprikapulver und Sambal Oelek unterrühren. Fleisch mit der Marinade vermengen und abgedeckt mindestens 2 Stunden im Kühlschrank marinieren.

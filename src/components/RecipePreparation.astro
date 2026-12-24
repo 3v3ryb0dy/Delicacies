@@ -1,12 +1,19 @@
 ---
 import { Printer } from '@lucide/astro'
-import type { PreparationGroup } from '../lib/recipe-body'
+import IngredientSheet from './IngredientSheet.astro'
+import { linkIngredients } from '../lib/ingredient-mentions'
+import type { IngredientGroup, PreparationGroup } from '../lib/recipe-body'
 
-type Props = { normal: PreparationGroup[]; thermomix: PreparationGroup[]; preparationPending?: boolean }
-const { normal, thermomix, preparationPending = false } = Astro.props
+type Props = {
+  ingredients: IngredientGroup[]
+  normal: PreparationGroup[]
+  thermomix: PreparationGroup[]
+  preparationPending?: boolean
+}
+const { ingredients, normal, thermomix, preparationPending = false } = Astro.props
 const methods = [
-  { id: 'normal', label: 'Normal', groups: normal },
-  { id: 'thermomix', label: 'Thermomix', groups: thermomix }
+  { id: 'normal', label: 'Normal', groups: linkIngredients(normal, ingredients) },
+  { id: 'thermomix', label: 'Thermomix', groups: linkIngredients(thermomix, ingredients) }
 ].filter((method) => method.groups.length > 0)
 const hasAlternatives = !preparationPending && methods.length === 2
 const showPendingCallout = preparationPending || methods.length === 0
@@ -79,13 +86,19 @@ const GroupHeading = hasAlternatives ? 'h4' : 'h3'
                 )}
                 <div class='flex flex-col gap-5 print:gap-2.5'>
                   {group.paragraphs.map((paragraph) => (
-                    <p class='text-lg leading-8 text-ink print:text-[0.95rem] print:leading-[1.4rem]'>
-                      {paragraph.split('\n').map((line, index) => (
-                        <>
-                          {index > 0 && <br />}
-                          {line}
-                        </>
-                      ))}
+                    <p class='whitespace-pre-line text-lg leading-8 text-ink print:text-[0.95rem] print:leading-[1.4rem]'>
+                      {paragraph.map((part) =>
+                        part.name ? (
+                          <>
+                            {part.prefix && <span class='measure'>{part.prefix}</span>}
+                            <span data-ingredient={part.name} data-amount={part.amount}>
+                              {part.text}
+                            </span>
+                          </>
+                        ) : (
+                          part.text
+                        )
+                      )}
                     </p>
                   ))}
                 </div>
@@ -96,6 +109,8 @@ const GroupHeading = hasAlternatives ? 'h4' : 'h3'
       ))}
   </div>
 </div>
+
+{!showPendingCallout && <IngredientSheet />}
 
 <script>
   import { initPreparationMethods } from '../lib/preparation-method'

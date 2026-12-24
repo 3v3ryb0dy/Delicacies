@@ -27,7 +27,7 @@ wip: true
 
 > Karotten in dünne Scheiben schneiden. Schalotte fein würfeln und in 40 g Butter bei niedriger bis mittlerer Hitze etwa 3 Minuten glasig dünsten.
 >
-> 600 ml Gemüsebrühe abmessen und 2 EL davon zugeben. Karotten und etwas Salz hinzufügen. Zugedeckt bei niedriger Hitze etwa 10 Minuten dünsten. Gelegentlich umrühren und nicht dunkel anrösten lassen. Bei Bedarf einen weiteren kleinen Schluck Brühe zugeben.
+> Von den 600 ml Gemüsebrühe zunächst 2 EL zugeben. Karotten und etwas Salz hinzufügen. Zugedeckt bei niedriger Hitze etwa 10 Minuten dünsten. Gelegentlich umrühren und nicht dunkel anrösten lassen. Bei Bedarf einen weiteren kleinen Schluck Brühe zugeben.
 >
 > Restliche Brühe angießen und etwa 15–20 Minuten sanft köcheln lassen. Die Karotten sollen sich mit einem Löffel leicht zerdrücken lassen.
 >

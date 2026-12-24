@@ -32,6 +32,6 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen. Auf eine 400-ml-Dose Kokosmil
 >
 > Kürbis zugeben und weitere 7–10 Minuten köcheln lassen, bis der Kürbis weich ist, seine Form noch hält und das Hähnchen durchgegart ist.
 >
-> Nach Geschmack jeweils bis zu 1 EL Fischsauce und Palmzucker ergänzen. Den Herd ausschalten und die Thai-Basilikumblätter unterheben.
+> Nach Geschmack bis zu 1 EL Fischsauce und bis zu 1 EL Palmzucker ergänzen. Den Herd ausschalten und die Thai-Basilikumblätter unterheben.
 
 Passende Beilage: Jasminreis.

@@ -33,7 +33,7 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen. Grundlage ist die 2×-Menge d
 >
 > 800 ml Kokosmilch, Zitronengras, Galgant, Limettenblätter, Chilis und Pilze zugeben. 30 ml Fischsauce und 4 TL Zucker einrühren. Weitere 5 Minuten sanft köcheln lassen.
 >
-> Die übrigen 30 ml Fischsauce einrühren. Vom Herd nehmen. Von den 5 EL Limettensaft zunächst 4 EL einrühren, bei Bedarf den letzten EL ergänzen.
+> Die übrigen 30 ml Fischsauce einrühren. Vom Herd nehmen. Zunächst 4 EL Limettensaft einrühren, bei Bedarf noch 1 EL Limettensaft ergänzen.
 >
 > Zitronengras, Galgant und Limettenblätter herausnehmen. Sie werden nicht mitgegessen. Nach Belieben mit geschnittenen Frühlingszwiebeln oder Koriander bestreuen.
 

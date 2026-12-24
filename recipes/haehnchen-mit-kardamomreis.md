@@ -44,7 +44,7 @@ ingredientTips: [reis-waschen]
 > Pfanne wieder erhitzen. Hähnchen samt Gewürzen jeweils etwa 5 Minuten pro Seite kräftig anbraten. Herausnehmen. Die Gewürze dürfen in der Pfanne bleiben.\
 > Überschüssiges Fett abgießen, sodass nur ein dünner Fettfilm zurückbleibt.
 >
-> 300 g Basmatireis, karamellisierte Zwiebeln, 1 TL Salz und reichlich schwarzen Pfeffer in die Pfanne geben. Berberitzen abgießen und zugeben. Alternativ 25 g Korinthen direkt zugeben. Alles vermengen.
+> Den abgetropften Basmatireis, die karamellisierten Zwiebeln, 1 TL Salz und reichlich schwarzen Pfeffer in die Pfanne geben. Berberitzen abgießen und zugeben. Alternativ 25 g Korinthen direkt zugeben. Alles vermengen.
 >
 > Hähnchen wieder einsetzen und leicht in den Reis drücken.\
 > 550 ml kochendes Wasser angießen, zudecken und bei sehr kleiner Hitze 30 Minuten garen.

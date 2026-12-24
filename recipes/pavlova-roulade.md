@@ -60,6 +60,6 @@ note: Nach Yotam Ottolenghi und Helen Goh, Sweet.
 > Von der langen Seite aus mithilfe des Küchentuchs vorsichtig zu einer Roulade aufrollen. Das Tuch währenddessen nach und nach wegziehen.\
 > Mit der Naht nach unten auf eine längliche Platte setzen. Kleine Risse oder austretende Früchte sind unproblematisch. Die Roulade lässt sich mit den Händen wieder etwas in Form bringen.
 >
-> Restliche Sahne darauf verteilen oder aufspritzen. Mit restlichen Pfirsichen, Brombeeren und 10 g Mandeln garnieren und mit Puderzucker bestäuben.
+> Restliche Sahne darauf verteilen oder aufspritzen. Mit restlichen Pfirsichen, 100 g Brombeeren und 10 g Mandeln garnieren und mit Puderzucker bestäuben.
 >
 > Am besten am selben Tag essen. Reste im Kühlschrank aufbewahren.

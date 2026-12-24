@@ -111,7 +111,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Frankfurter Grüne Soße](recipes/frankfurter-gruene-sosse.md) _(Ungetestet)_
 - [House Sauce mit Meerrettich und Schalotte](recipes/house-sauce.md) _(Ungetestet)_
 - [Hummus](recipes/hummus.md) _(Ungetestet)_
-- [Joghurt-Dressing](recipes/joghurt-dressing.md)
+- [Joghurt-Ranch-Dressing](recipes/joghurt-dressing.md)
 - [Liebliche Miso-Mayo](recipes/miso-mayo.md) _(Ungetestet)_
 - [Maracuja-Limetten-Dressing](recipes/maracuja-limetten-dressing.md)
 - [Marinade (Grillfleisch)](recipes/marinade.md)

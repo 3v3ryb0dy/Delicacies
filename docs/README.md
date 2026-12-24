@@ -23,7 +23,7 @@ When asked to add a recipe, complete the whole workflow:
 ## Editorial review
 
 Review the changed content against the supplied recipe and read each changed method in cooking order.
-The automated checks cannot judge quantities, cooking technique or taste.
+The checks compare stated amounts. Review the intended quantities, cooking technique and taste by hand.
 
 - **Ingredients.** Compare every source row with the list, including ranges, units, optionality and fresh or dried forms.
   Use the same names throughout. Trace each ingredient into the method and every addition back to the list.
@@ -200,6 +200,41 @@ Instructions:
 - Give actions in cooking order. Keep useful times, temperatures and doneness cues. Avoid unnecessary explanations or invented details.
 - Use `>` prose, not numbered steps or bold step labels. Join closely related instructions with a trailing `\`. Use a blank `>` line for a new stage.
 - Consecutive quoted text lines do not create separate paragraphs. End the preceding line with `\` for a deliberate line break within the same stage; insert a line containing only `>` for a separate paragraph. Keep doneness cues and corrections with the action they explain. Do not force a break after every sentence or leave a trailing `\` before a blank line, heading or the end of a section.
+
+#### Ingredient amounts in preparation
+
+Use ordinary Markdown. Each quoted paragraph with linked ingredients supplies one page of the mobile
+Merkzettel. Keep a single operation together and separate stages with a blank quoted line. A hard
+line break stays on the same page. This also applies to the Thermomix method.
+
+- Name each ingredient where it is used. Write `Joghurt mit Honig verrühren` instead of referring
+  only to the remaining ingredients. Prefer the same noun as in the list.
+- The [build-time matcher](../src/lib/ingredient-mentions.ts) uses the matching component and known
+  German aliases. An explicit amount next to the ingredient takes precedence. For split additions
+  write `40 g Butter schmelzen` and later `30 g kalte Butter einrühren`. Keep the total in the list.
+- For repeated names, distinguish the ingredients and state the amounts in the prose.
+  Check the rendered labels, particularly for alternatives, divided quantities and assembly.
+  Unresolved wording remains plain text. Add aliases only for unambiguous equivalents.
+- Salt and pepper to taste, including white and black pepper, stay plain in the instructions
+  and off the Merkzettel. Still list and check them. Fixed amounts, including pinches,
+  remain highlighted.
+- Keep the original quantities in Markdown following the writing rules above. The interactive page
+  can hide redundant amounts. Print, structured data and the JavaScript-free view retain the full text.
+
+Run `node scripts/check-recipes.mjs` to check the full collection locally. The pre-commit hook
+and CI run the same [ingredient review](../scripts/lib/ingredient-review.mjs). Each method must
+link every ingredient, including optional items. Only recipes awaiting instructions
+(`preparationPending: true`) skip this comparison. The check compares explicit amounts and sums
+split additions. It also flags many unlisted measured additions and common seasonings.
+Read the rendered Merkzettel in order to catch unlisted ingredients in free prose, preparation
+versus reuse, and optional additions. Check tips and variants separately.
+
+When a check fails, compare the recipe with the source first. Correct the list or preparation
+where needed. For valid new wording, add a failing example to the
+[matcher tests](../src/lib/ingredient-mentions.test.mjs) or
+[review tests](../scripts/lib/ingredient-review.test.mjs), then update the rule and this guide.
+Keep exceptions specific to the reviewed quantities and explain why they apply. Run the entire
+collection again after any change to matching or amount rules.
 
 Optional tip:
 

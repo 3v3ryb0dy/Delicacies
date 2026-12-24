@@ -25,6 +25,6 @@ wip: true
 >
 > Rote Bete in sehr dünne Scheiben schneiden und auf vier Tellern auslegen. Mit etwas Apfelessig und Olivenöl beträufeln. Mit Salz und Pfeffer abschmecken.
 >
-> Joghurt mit zunächst 1 TL Meerrettich verrühren. Nach Geschmack bis zu 1 weiteren TL Meerrettich zugeben.
+> Joghurt mit zunächst 1 TL Meerrettich verrühren. Nach Geschmack bis zu 1 TL Meerrettich zugeben.
 >
 > Apfel in feine Stifte schneiden. Mit den Walnüssen auf der Roten Bete verteilen. Meerrettichjoghurt in kleinen Klecksen darübergeben.

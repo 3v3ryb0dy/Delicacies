@@ -19,7 +19,7 @@ tags: [vegan, vegetarisch]
 
 ## Zubereitung
 
-> Süßkartoffel schälen, würfeln und weich kochen oder dämpfen. Bohnen abtropfen lassen. Beides zusammen stampfen oder pürieren.
+> Süßkartoffel schälen, würfeln und weich kochen oder dämpfen. Kidneybohnen und weiße Bohnen abtropfen lassen. Mit der Süßkartoffel stampfen oder pürieren.
 >
 > Knoblauch pressen und mit 3 EL Tahini und dem Zitronensaft unterrühren. Mit 3–4 TL Kreuzkümmel und Salz abschmecken.
 

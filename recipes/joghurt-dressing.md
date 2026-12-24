@@ -1,8 +1,8 @@
 ---
-title: Joghurt-Dressing
+title: Joghurt-Ranch-Dressing
 category: saucen
 image: images/joghurt-dressing
-imageAlt: Cremiges Joghurt-Dressing mit Schnittlauchröllchen und Dill in einer hellen Keramikschale
+imageAlt: Cremiges Joghurt-Ranch-Dressing mit Schnittlauchröllchen und Dill in einer hellen Keramikschale
 tags: [grundrezept, vegetarisch]
 servings: ca. 240 g Dressing
 ---
@@ -21,4 +21,8 @@ servings: ca. 240 g Dressing
 
 ## Zubereitung
 
-> Schnittlauch in feine Röllchen schneiden. Joghurt mit Zitronensaft, Honig, Knoblauchpulver und Zwiebelpulver glatt rühren. Schnittlauch und Dill unterrühren. Nach und nach 1–2 EL Wasser einrühren, bis das Dressing die gewünschte Konsistenz hat. Mit Salz und Pfeffer abschmecken.
+> Schnittlauch in feine Röllchen schneiden. Joghurt mit Zitronensaft, Honig, Knoblauchpulver und Zwiebelpulver glatt rühren.
+>
+> Schnittlauch und Dill unterrühren.
+>
+> Nach und nach 1–2 EL Wasser einrühren, bis das Dressing die gewünschte Konsistenz hat. Mit Salz und Pfeffer abschmecken.

@@ -9,6 +9,7 @@ tags: [vegetarisch]
 ## Zutaten
 
 - 500 g grüne Bohnen
+- Wasser (zum Kochen)
 - 5 EL Öl (neutral)
 - 1½ EL Kräuteressig
 - 1 TL Aromat

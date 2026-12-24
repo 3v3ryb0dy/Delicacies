@@ -40,6 +40,6 @@ wip: true
 > Kohl herausnehmen. 150 ml Sahne zur verbliebenen Flüssigkeit geben und etwas einkochen lassen.\
 > Pfanne vom Herd nehmen. 1 EL Dijon-Senf einrühren und mit Salz, Pfeffer und wenig Zitronensaft abschmecken.
 >
-> Kohl zurückgeben und mit der Sauce anrichten. Butterbrösel erst auf den Tellern darüberstreuen.
+> Kohl zurückgeben und mit der Sauce anrichten. Butterbrösel erst auf den Tellern darüberstreuen. Nach Belieben Brot zum Auftunken der Sauce dazu reichen.
 
 Passende Beilage: Brot.

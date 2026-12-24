@@ -45,6 +45,6 @@ note: Nach Bon Appétit, Roasted Garlic Soup with Parmesan Cheese. Mit Gemüsebr
 >
 > 120 ml Sahne einrühren und die Suppe langsam erhitzen, aber nicht mehr stark kochen. Topf vom Herd ziehen und 50–60 g Parmesan einrühren, bis er geschmolzen ist.
 >
-> Zunächst 2 TL Zitronensaft zugeben. Mit Salz und Pfeffer abschmecken und bei Bedarf einen weiteren TL Zitronensaft ergänzen.
+> Zunächst 2 TL Zitronensaft zugeben. Mit Salz und Pfeffer abschmecken und bei Bedarf 1 TL Zitronensaft ergänzen.
 >
-> Suppe auf vier Schalen verteilen. Nach Wunsch mit zusätzlichem Parmesan, frischen Kräutern und geröstetem Brot servieren.
+> Suppe auf vier Schalen verteilen. Nach Wunsch mit zusätzlichem Parmesan, Schnittlauch oder Petersilie und geröstetem Brot servieren.

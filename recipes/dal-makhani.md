@@ -57,9 +57,9 @@ note: Linsen und Bohnen über Nacht einweichen. Anschließend etwa 2–3 Stunden
 >
 > Tomaten, ½ TL Kashmiri-Chilipulver, ½ TL Garam Masala und ½ TL Salz zugeben. Für mehr Schärfe n.B. ¼–½ TL scharfes Chilipulver ergänzen. Bei mittlerer Hitze 12–15 Minuten einkochen, bis die Tomaten dunkler und konzentriert sind und kaum noch freie Flüssigkeit vorhanden ist.
 >
-> Linsen und Bohnen samt Kochwasser zur Tomatenbasis geben. Ca. 300–400 ml heißes Wasser bereitstellen, zunächst 250 ml davon unterrühren.
+> Linsen und Bohnen samt Kochwasser zur Tomatenbasis geben. Von ca. 300–400 ml heißem Wasser zunächst 250 ml unterrühren.
 >
-> Bei sehr niedriger Hitze mindestens 60 Minuten, besser 90 Minuten offen köcheln lassen. Etwa alle 10 Minuten gründlich bis zum Topfboden umrühren. Wird das Dal zu dick, nach und nach vom bereitgestellten Wasser zugeben.
+> Bei sehr niedriger Hitze mindestens 60 Minuten, besser 90 Minuten offen köcheln lassen. Etwa alle 10 Minuten gründlich bis zum Topfboden umrühren. Wird das Dal zu dick, nach und nach vom übrigen heißen Wasser zugeben.
 >
 > 75 ml Schlagsahne und die restlichen 15 g Butter einrühren und weitere 10 Minuten sanft köcheln lassen. Mit Salz abschmecken. Das Dal soll dick und cremig sein, aber noch langsam vom Löffel fließen.
 

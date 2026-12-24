@@ -24,7 +24,7 @@ wip: true
 - 10 g Dijon-Senf
 - Salz, weißer Pfeffer
 - n.B. Gemüsebrühe (heiß, zum Verdünnen)
-- n.B. Weißweinessig (zunächst ½ TL)
+- n.B. ½ TL Weißweinessig (zum Abschmecken, bei Bedarf mehr)
 - n.B. Roggenbrotcroutons oder Schnittlauch (zum Garnieren)
 
 ## Zubereitung

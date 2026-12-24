@@ -23,6 +23,6 @@ note: Hausvariante mit mittelscharfem Senf, angelehnt an Fox Valley Foodie.
 
 ## Zubereitung
 
-> Gewürzgurken fein hacken. Mit den übrigen Zutaten verrühren. Mit Salz abschmecken und abgedeckt 3 Stunden im Kühlschrank ziehen lassen.
+> Gewürzgurken fein hacken. Mit Mayonnaise, Gurkenrelish, Weißweinessig, Knoblauchpulver, Zwiebelpulver, Paprikapulver und Senf verrühren. Mit Salz abschmecken und abgedeckt 3 Stunden im Kühlschrank ziehen lassen.
 
 Passende Brötchen: [Burger Buns](burger-buns.md).

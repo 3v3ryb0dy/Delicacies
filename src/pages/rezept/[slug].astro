@@ -298,6 +298,7 @@ const structuredData = buildRecipeStructuredData({
 
       <section aria-labelledby='zubereitung'>
         <RecipePreparation
+          ingredients={body.ingredients}
           normal={body.preparation}
           thermomix={body.thermomixPreparation}
           preparationPending={preparationPending}

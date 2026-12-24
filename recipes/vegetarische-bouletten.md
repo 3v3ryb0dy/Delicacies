@@ -32,7 +32,7 @@ tags: [vegetarisch]
 
 > Zwiebel sehr fein würfeln und in wenig Öl bei mittlerer Hitze langsam goldgelb braten. Knoblauch fein hacken und während der letzten Minute mitbraten. Etwas abkühlen lassen.
 >
-> Beide Sorten Haferflocken mit Milch, Eiern, geriebenem Käse, Senf, Sojasauce, Paprikapulver, Majoran, nach Belieben Kräutern sowie Zwiebel und Knoblauch gründlich vermengen.\
+> 125 g zarte Haferflocken und 125 g kernige Haferflocken mit Milch, Eiern, geriebenem Käse, Senf, Sojasauce, Paprikapulver, Majoran, nach Belieben Kräutern sowie Zwiebel und Knoblauch gründlich vermengen.\
 > Mit Pfeffer würzen und vorsichtig salzen. Käse und Sojasauce bringen bereits Salz mit.
 >
 > Die Masse 20–30 Minuten quellen lassen.

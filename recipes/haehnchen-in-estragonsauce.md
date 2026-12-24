@@ -27,9 +27,9 @@ note: Nach Thanh, Eat, Little Bird.
 
 ## Zubereitung
 
-> Schalotten oder rote Zwiebel und Knoblauch fein hacken. Hähnchen trocken tupfen und mit Salz und Pfeffer würzen. Von den 1–2 EL Olivenöl zunächst 1 EL in einer großen Pfanne erhitzen. Hähnchen je Seite 3–5 Minuten goldbraun anbraten. Herausnehmen. Es muss innen noch nicht gar sein.
+> Schalotten oder rote Zwiebel und Knoblauch fein hacken. Hähnchen trocken tupfen und mit Salz und Pfeffer würzen. Zunächst 1 EL Olivenöl in einer großen Pfanne erhitzen. Hähnchen je Seite 3–5 Minuten goldbraun anbraten. Herausnehmen. Es muss innen noch nicht gar sein.
 >
-> Falls nötig das restliche abgemessene Öl zugeben. Gehackte Schalotten oder Zwiebel zusammen mit dem Knoblauch im Bratensatz einige Minuten weich dünsten. 160 ml Weißwein angießen und 1–2 Minuten etwas einkochen lassen. Den Bratensatz lösen.
+> Falls nötig bis zu 1 EL Olivenöl zugeben. Gehackte Schalotten oder Zwiebel zusammen mit dem Knoblauch im Bratensatz einige Minuten weich dünsten. 160 ml Weißwein angießen und 1–2 Minuten etwas einkochen lassen. Den Bratensatz lösen.
 >
 > 125 ml Hühnerbrühe, 125 ml Sahne und 1 EL Estragon zugeben. Einige Minuten sanft köcheln lassen. Mit Salz und Pfeffer abschmecken.
 >

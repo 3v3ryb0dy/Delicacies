@@ -10,8 +10,7 @@ tags: [fleisch, hähnchen, griechisch]
 
 ## Tipp
 
-> Das Hähnchen nur kurz und sehr heiß anbraten. Es gart später in der Sauce fertig und bleibt dadurch saftig.\
-> Nach Wunsch alles in eine Auflaufform geben, mit geriebenem Käse bestreuen und kurz goldbraun gratinieren.
+> Das Hähnchen nur kurz und sehr heiß anbraten. Es gart später in der Sauce fertig und bleibt dadurch saftig.
 
 ## Zutaten
 
@@ -47,3 +46,5 @@ tags: [fleisch, hähnchen, griechisch]
 > 200 ml Gemüsefond und 200 g Schlagsahne hinzugeben, etwas einreduzieren und anschließend fein pürieren.
 >
 > Hähnchen mit Fleischsaft und dem zurückgelegten Gemüse zurück in die Sauce geben. Bei niedriger Hitze einige Minuten ziehen lassen, bis das Fleisch vollständig gegart und noch saftig ist.
+>
+> Nach Wunsch alles in eine Auflaufform geben, mit geriebenem Käse bestreuen und kurz goldbraun gratinieren.

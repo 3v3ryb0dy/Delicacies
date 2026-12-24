@@ -7,6 +7,7 @@ import { ingredientTips } from '../src/config/ingredient-tips.ts'
 import { resolveIngredientTips } from '../src/lib/ingredient-tips.ts'
 import { resolveRecipeImage } from '../src/lib/recipe-image.ts'
 import { parseRecipeBody } from '../src/lib/recipe-body.ts'
+import { reviewIngredients } from './lib/ingredient-review.mjs'
 import { reviewRecipe } from './lib/recipe-review.mjs'
 import { readRecipes, validateRecipes } from './lib/recipes.mjs'
 
@@ -36,6 +37,7 @@ for (const recipe of recipes) {
   const where = `recipes/${recipe.file}`
   const body = parseRecipeBody(recipe.body)
   for (const issue of reviewRecipe(recipe, body, images, recipeIds)) failures.push(`${where}: ${issue}`)
+  for (const issue of reviewIngredients(recipe, body)) failures.push(`${where}: ${issue}`)
   const hasPreparation = body.preparation.length > 0 || body.thermomixPreparation.length > 0
 
   try {
@@ -78,4 +80,4 @@ if (failures.length > 0) {
   process.exit(1)
 }
 
-console.log(`Checked ${recipes.length} recipes: sections, images, pairings and ingredient tips.`)
+console.log(`Checked ${recipes.length} recipes: sections, images, pairings, ingredient tips and ingredient amounts.`)

@@ -16,7 +16,7 @@ note: Nach Claire Saffitz, Malted Forever Brownies. Angepasst mit Ovomaltine.
 - 140 g Zartbitterschokolade (ca. 60–70 % Kakao, zum Schmelzen)
 - 85 g Butter (zzgl. etwas für die Form)
 - 55 g Öl (neutral)
-- 100 g Zucker
+- 100 g weißer Zucker
 - 100 g brauner Zucker
 - 1 Ei
 - 2 Eigelb

@@ -57,9 +57,9 @@ ingredientTips: [zitrus-filetieren]
 
 > Grapefruit filetieren und den Saft auffangen. Filets in mundgerechte Stücke teilen und kalt stellen. 2 EL Grapefruitsaft mit 1 TL Zitronensaft und Salz verrühren. 1 EL fein gewürfelte Schalotte oder rote Zwiebel und 5 EL Olivenöl unterrühren.
 >
-> Rosa Beeren mit einem Mörser leicht andrücken, bis die Hüllen aufbrechen. Nicht fein mörsern. Zunächst ¼ TL ins Dressing geben und 20–30 Minuten vor dem Servieren im Kühlschrank ziehen lassen.
+> Von den ½ TL rosa Beeren zunächst ¼ TL mit einem Mörser leicht andrücken, bis die Hüllen aufbrechen. Nicht fein mörsern. Ins Dressing geben und 20–30 Minuten vor dem Servieren im Kühlschrank ziehen lassen.
 >
-> Probieren. Ist der Beerenakzent kaum wahrnehmbar, auf insgesamt höchstens ½ TL erhöhen und nochmals etwa 10 Minuten ziehen lassen.
+> Probieren. Ist der Beerenakzent kaum wahrnehmbar, die übrigen rosa Beeren leicht andrücken und nach Geschmack zugeben. Insgesamt höchstens ½ TL verwenden. Nochmals etwa 10 Minuten ziehen lassen.
 >
 > 1 EL gehackte Petersilie, 1 TL fein geschnittenen Schnittlauch und Grapefruitstücke kurz vor dem Anrichten unterheben. Mit Salz und Pfeffer abschmecken. Olivenöl und Salz stehen im Vordergrund, danach Zitrusfrucht und ein zurückhaltender Beerenakzent. Zusätzlichen Zitronensaft nur tropfenweise zugeben.
 

@@ -41,7 +41,7 @@ note: Zubereitungszeit ca. 4–5 Stunden.
 >
 > 2 EL Tomatenmark zugeben und 1–2 Minuten mitrösten.
 >
-> 300–400 ml Wasser abmessen. Topf kurz von der Hitze nehmen. 3 EL edelsüßes und ½ TL rosenscharfes Paprikapulver einrühren. Sofort mit 1 EL Essig und 150 ml des abgemessenen Wassers ablöschen, damit das Paprikapulver nicht verbrennt und bitter wird.
+> Topf kurz von der Hitze nehmen. 3 EL edelsüßes Paprikapulver und ½ TL rosenscharfes Paprikapulver einrühren. Sofort mit 1 EL Essig und 150 ml Wasser ablöschen, damit das Paprikapulver nicht verbrennt und bitter wird.
 >
 > Knoblauch, Kümmel, 2 TL Majoran und nach Wunsch ½ TL Zitronenschale unterrühren.
 >

@@ -49,7 +49,7 @@ note: Nach Yotam Ottolenghi und Helen Goh, Sweet.
 > Ein großes Backblech mit Backpapier auslegen. Einen Kreis von ca. 23 cm Durchmesser daraufzeichnen und das Papier umdrehen. Die Zeichnung soll noch sichtbar sein.
 >
 > In einem Topf Wasser zum Kochen bringen. Die Rührschüssel soll darüber sitzen können, ohne das Wasser zu berühren.\
-> Eiweiß und beide Zuckersorten in der Rührschüssel von Hand verrühren. Hitze reduzieren und die Schüssel über das leicht köchelnde Wasser setzen. Etwa 4 Minuten ununterbrochen von Hand schlagen, bis die Masse warm und schaumig ist und sich der Zucker aufgelöst hat.
+> Eiweiß, feinen Zucker und Muscovadozucker in der Rührschüssel von Hand verrühren. Hitze reduzieren und die Schüssel über das leicht köchelnde Wasser setzen. Etwa 4 Minuten ununterbrochen von Hand schlagen, bis die Masse warm und schaumig ist und sich der Zucker aufgelöst hat.
 >
 > Schüssel in die Küchenmaschine setzen. Bei hoher Geschwindigkeit etwa 5 Minuten schlagen, bis das Baiser abgekühlt, sehr steif und glänzend ist. 1½ TL Zimt kurz einarbeiten.
 >

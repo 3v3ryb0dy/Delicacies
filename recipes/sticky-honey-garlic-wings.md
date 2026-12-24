@@ -39,7 +39,7 @@ tags: [fleisch, hähnchen, asiatisch]
 
 ### Marinade
 
-> Wings trocken tupfen. Die übrigen Zutaten der Marinade verrühren und gründlich mit den Wings vermischen. Abgedeckt 30 Minuten bis 4 Stunden im Kühlschrank marinieren lassen. Ideal sind etwa 2 Stunden.
+> Wings trocken tupfen. Sojasauce, Fischsauce, Sesamöl, Knoblauch, Ingwer und Pfeffer verrühren und gründlich mit den Wings vermischen. Abgedeckt 30 Minuten bis 4 Stunden im Kühlschrank marinieren lassen. Ideal sind etwa 2 Stunden.
 >
 > Airfryer auf 195 °C vorheizen. Wings aus der Marinade nehmen und überschüssige Flüssigkeit abtropfen lassen. Einlagig mit etwas Abstand in den Korb legen. Bei Bedarf in mehreren Durchgängen garen.
 >
@@ -47,7 +47,7 @@ tags: [fleisch, hähnchen, asiatisch]
 
 ### Sticky-Glasur
 
-> Während die Wings garen, alle Zutaten der Glasur ohne Sesam und Frühlingszwiebeln in einem kleinen Topf verrühren. 2–3 Minuten sanft köcheln lassen, bis die Sauce leicht sirupartig ist.
+> Während die Wings garen, Hoisinsauce, Honig, Sojasauce, Reisessig oder Limettensaft, Sriracha, Fischsauce und nach Belieben Orangenschale in einem kleinen Topf verrühren. 2–3 Minuten sanft köcheln lassen, bis die Sauce leicht sirupartig ist.
 >
 > Wings in einer Schüssel mit der Glasur vermengen. Zurück in den Airfryer geben und bei 190 °C weitere 3 Minuten garen, bis die Oberfläche glänzt und leicht karamellisiert. Dabei beobachten, damit der Honig nicht verbrennt.
 >

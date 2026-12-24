@@ -21,7 +21,7 @@ note: Kräuterfüllung nach sonnenschweif, Chefkoch. Für die Pfanne nach eat.de
 
 ## Zubereitung
 
-> Doraden gründlich trocken tupfen. Die Haut auf beiden Seiten je 3-mal schräg einschneiden. Innen und außen salzen und pfeffern. Je 3 Zweige Zitronenthymian in die Bauchhöhle legen.
+> Doraden gründlich trocken tupfen. Die Haut auf beiden Seiten je 3-mal schräg einschneiden. Innen und außen salzen und pfeffern. 6 Zweige Zitronenthymian auf die beiden Bauchhöhlen verteilen, je 3 pro Fisch.
 >
 > Mit 2 EL Mehl dünn bestäuben und Überschuss abschütteln. 2 EL Butterschmalz in einer großen Pfanne bei mittlerer Hitze erhitzen. Doraden je Seite etwa 6–8 Minuten goldbraun braten. Erst wenden, wenn sich die Haut vom Pfannenboden löst.
 >

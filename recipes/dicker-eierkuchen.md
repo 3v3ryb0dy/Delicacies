@@ -28,7 +28,7 @@ servings: etwa 4 Personen
 
 > Eier, Milch und Mehl mit Salz, Pfeffer und nach Belieben Muskat gut mit dem Mixer schlagen.
 >
-> Auflaufform ausbuttern. Schinken und harte Wurst auf dem Boden verteilen. Eiermischung darübergeben.
+> Auflaufform mit Butter einfetten. Schinken und harte Wurst auf dem Boden verteilen. Eiermischung darübergeben.
 >
 > Die Oberfläche vollständig mit Brötchenscheiben belegen. Butterflocken darauf verteilen.
 >

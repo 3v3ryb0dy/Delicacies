@@ -24,7 +24,7 @@ wip: true
 
 > Forellenfilets sorgfältig auf Gräten prüfen und zerpflücken. Mit Frischkäse, Crème fraîche, zunächst 1 TL Meerrettich und 1 TL Zitronensaft mit einer Gabel vermengen. Etwas stückig lassen.
 >
-> Mit Pfeffer und bei Bedarf wenig Salz abschmecken. Nach Geschmack bis zu einem weiteren TL Meerrettich und Zitronensaft zugeben. Bis zum Servieren abgedeckt kalt stellen.
+> Mit Pfeffer und bei Bedarf wenig Salz abschmecken. Nach Geschmack bis zu 1 TL Meerrettich und bis zu 1 TL Zitronensaft zugeben. Bis zum Servieren abgedeckt kalt stellen.
 >
 > Roggenbrotscheiben rösten. Apfel fein würfeln und Schnittlauch in feine Röllchen schneiden.\
 > Creme auf das Brot geben und mit Apfel und Schnittlauch bestreuen.
