@@ -25,4 +25,4 @@ tags: [deutsch, vegetarisch]
 >
 > Aufkochen und bei mittlerer Hitze 20 Minuten köcheln lassen.
 >
-> Suppe mit einem Pürierstab fein pürieren. 200 g Sahne unter die Suppe mischen, dann mit Salz, Pfeffer, Muskatnuss sowie 1 EL Zitronensaft abschmecken.
+> Suppe mit einem Pürierstab fein pürieren. 200 g Sahne unter die Suppe mischen, dann mit Salz, Pfeffer, Muskatnuss sowie 1 EL Zitronensaft abschmecken. Mit gehackter Petersilie bestreuen.

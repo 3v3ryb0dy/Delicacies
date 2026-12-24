@@ -11,7 +11,7 @@ tags: [vegetarisch]
 
 ## Zutaten
 
-- 4-6 Karotten
+- 4–6 Karotten
 - 2 EL Butter
 - Wasser
 - Zucker

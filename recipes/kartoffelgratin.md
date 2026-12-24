@@ -39,6 +39,6 @@ wip: true
 >
 > Gratin aus dem Ofen nehmen und 10 Minuten offen stehen lassen. Backofengrill aufheizen.
 >
-> Gruyère und Parmesan mischen und gleichmäßig auf dem Gratin verteilen. 3–6 Minuten unter dem Grill goldbraun überbacken.
+> 40 g Gruyère und 10 g Parmesan mischen und gleichmäßig auf dem Gratin verteilen. 3–6 Minuten unter dem Grill goldbraun überbacken.
 >
 > Vor dem Anschneiden weitere 10 Minuten ruhen lassen.

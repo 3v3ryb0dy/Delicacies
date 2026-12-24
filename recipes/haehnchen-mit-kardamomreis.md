@@ -26,7 +26,8 @@ ingredientTips: [reis-waschen]
 - 5 g glatte Petersilie (gehackt)
 - 5 g Dill (gehackt)
 - 5 g Koriandergrün (gehackt)
-- Salz, Pfeffer
+- 2½ TL Salz (1½ TL für das Hähnchen, 1 TL für den Reis)
+- 1½ TL schwarzer Pfeffer (zzgl. etwas für den Reis)
 - n.B. 100 g griechischer Joghurt
 - n.B. 2 EL Olivenöl
 
@@ -34,11 +35,11 @@ ingredientTips: [reis-waschen]
 
 > 300 g Basmatireis mit kaltem Wasser waschen, bis es deutlich klarer bleibt. In einem Sieb gut abtropfen lassen.
 >
-> Zucker und Wasser erwärmen, bis sich der Zucker aufgelöst hat. Vom Herd nehmen und 25 g Berberitzen darin einweichen. Bei Korinthen entfallen Einweichen, Zucker und die 40 ml Wasser.
+> 40 g Zucker und 40 ml Wasser erwärmen, bis sich der Zucker aufgelöst hat. Vom Herd nehmen und 25 g Berberitzen darin einweichen. Bei Korinthen diesen Schritt auslassen.
 >
 > 2 EL Olivenöl in einer großen Pfanne oder einem breiten Topf mit Deckel erhitzen. Zwiebeln bei mittlerer Hitze 10–15 Minuten goldbraun karamellisieren. Herausnehmen und die Pfanne auswischen.
 >
-> Hähnchen mit den restlichen 2 EL Olivenöl, Kardamom, ⅓ TL ganzen Nelken und Zimt vermengen. Mit 1½ TL Salz und 1½ TL schwarzem Pfeffer würzen.
+> Hähnchen mit den restlichen 2 EL Olivenöl, Kardamom, ⅓ TL ganzen Nelken und den halbierten Zimtstangen vermengen. Mit 1½ TL Salz und 1½ TL schwarzem Pfeffer würzen.
 >
 > Pfanne wieder erhitzen. Hähnchen samt Gewürzen jeweils etwa 5 Minuten pro Seite kräftig anbraten. Herausnehmen. Die Gewürze dürfen in der Pfanne bleiben.\
 > Überschüssiges Fett abgießen, sodass nur ein dünner Fettfilm zurückbleibt.

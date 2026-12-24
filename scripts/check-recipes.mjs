@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-import { readdir } from 'node:fs/promises'
+import { readFile, readdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { categories } from '../src/config/taxonomy.ts'
 import { ingredientTips } from '../src/config/ingredient-tips.ts'
 import { resolveIngredientTips } from '../src/lib/ingredient-tips.ts'
 import { resolveRecipeImage } from '../src/lib/recipe-image.ts'
-import { parsePairingLinks, parseRecipeBody } from '../src/lib/recipe-body.ts'
+import { parseRecipeBody } from '../src/lib/recipe-body.ts'
+import { reviewRecipe } from './lib/recipe-review.mjs'
 import { readRecipes, validateRecipes } from './lib/recipes.mjs'
 
 /**
@@ -20,6 +21,7 @@ const recipesDir = path.join(root, 'recipes')
 const imagesDir = path.join(recipesDir, 'images')
 
 const recipes = await readRecipes(recipesDir)
+const { images } = JSON.parse(await readFile(path.join(root, 'docs/recipe-image-prompts.json'), 'utf8'))
 const photos = Object.fromEntries((await readdir(imagesDir)).map((file) => [`images/${file}`, `images/${file}`]))
 const recipeIds = new Set(recipes.map((recipe) => recipe.slug))
 const failures = []
@@ -33,6 +35,7 @@ try {
 for (const recipe of recipes) {
   const where = `recipes/${recipe.file}`
   const body = parseRecipeBody(recipe.body)
+  for (const issue of reviewRecipe(recipe, body, images, recipeIds)) failures.push(`${where}: ${issue}`)
   const hasPreparation = body.preparation.length > 0 || body.thermomixPreparation.length > 0
 
   try {
@@ -65,14 +68,6 @@ for (const recipe of recipes) {
         `${where}: image "${recipe.image}" resolves to "${resolved}" — the named format is missing. ` +
           'Drop the extension or point the front matter at the file that exists.'
       )
-    }
-  }
-
-  for (const line of body.pairings) {
-    try {
-      parsePairingLinks(line, recipeIds, recipe.slug)
-    } catch (error) {
-      failures.push(`${where}: ${error.message}`)
     }
   }
 }

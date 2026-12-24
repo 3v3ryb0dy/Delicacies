@@ -16,7 +16,9 @@ tags: [ofen, deutsch, vegetarisch, familienrezept]
 - 3 Tassen Mehl
 - 1 Päckchen Backpulver
 - 1 Prise Salz
-- Abgeriebene Zitronenschale
+- Zitronenschale (abgerieben)
+- Fett (für die Form)
+- n.B. Semmelbrösel (für die Form)
 - 1 Tasse Selterswasser
 - n.B. Kakaopulver oder Rosinen
 
@@ -30,17 +32,15 @@ tags: [ofen, deutsch, vegetarisch, familienrezept]
 
 ### Teig
 
-> Ofen auf 180° Ober-/Unterhitze vorheizen. Eine Backform gut einfetten und optional mit Semmelbröseln ausstreuen.
+> Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Backform gut einfetten und optional mit Semmelbröseln ausstreuen.
 >
 > Eier, Zucker und Öl schaumig schlagen.\
 > 3 Tassen Mehl sieben und mit Backpulver, 1 Prise Salz und abgeriebener Zitronenschale hinzugeben. Alles gut einarbeiten.\
 > Zum Schluss 1 Tasse Selterswasser unterrühren. Nach Belieben Rosinen hinzugeben.
 >
-> Für einen Schwarz-Weiß-Kuchen die Hälfte des Teiges in die Form geben. Die andere Hälfte in der Schüssel lassen und mit Kakaopulver verrühren. Den dunklen Teig zum hellen Teig in die Form geben.
+> Teig in die Form füllen. Für die Schwarz-Weiß-Variante zunächst nur die Hälfte einfüllen. Den übrigen Teig mit Kakaopulver verrühren und auf den hellen Teig geben.
 >
-> Ohne Kakao-Variante den gesamten Teig in die Form geben.
->
-> Im vorgeheizten Ofen bei 180° ca. 25 Minuten backen. Mit der Stäbchenprobe prüfen, ob der Kuchen durchgebacken ist.
+> Im vorgeheizten Ofen bei 180 °C ca. 25 Minuten backen. Mit der Stäbchenprobe prüfen, ob der Kuchen durchgebacken ist.
 
 ### Glasur
 

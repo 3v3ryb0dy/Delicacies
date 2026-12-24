@@ -17,14 +17,14 @@ tags: [asiatisch]
 ### Sauce
 
 - 20 g Tamarindenpaste
-- 20 ml Wasser
 - 50 g Fischsauce
 - 80 g Palmzucker (alt. brauner Zucker)
-- 80 ml Wasser
+- 100 ml Wasser
 
 ### Nudeln und Einlagen
 
 - 200 g Reisbandnudeln
+- Öl (zum Braten)
 - 2 Eier
 - 1 kleine Schalotte
 - 2 Knoblauchzehen
@@ -38,7 +38,7 @@ tags: [asiatisch]
 
 ### Sauce
 
-> Die Sauce während der Einweichzeit der Nudeln im nächsten Abschnitt zubereiten. Alle Zutaten der Sauce verrühren, bis sich der Zucker aufgelöst hat.
+> Tamarindenpaste, Fischsauce, Palmzucker oder braunen Zucker und Wasser verrühren, bis sich der Zucker aufgelöst hat.
 
 ### Nudeln und Einlagen
 

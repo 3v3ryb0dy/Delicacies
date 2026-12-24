@@ -63,13 +63,15 @@ ${sections.join('\n\n')}
 
 ## Rezept hinzufügen
 
+Zuerst die [Anleitung für Rezepte und redaktionelle Prüfung](docs/README.md) lesen. Den Bildprompt mit Slug und Alt-Text in [recipe-image-prompts.json](docs/recipe-image-prompts.json) speichern.
+
 1. Neue Datei \`recipes/mein-rezept.md\` anlegen, Dateiname bestimmt die Adresse.
-2. Kopf ausfüllen: \`title\`, \`category\` (siehe oben), \`tags\` und optional \`image\`.
+2. Kopf ausfüllen: \`title\`, \`category\` (siehe oben), \`tags\` sowie \`image\` und \`imageAlt\`.
 3. \`## Zutaten\` und \`## Zubereitung\` schreiben, Bilder nach \`recipes/images/\` (Prompt-Vorlage: [Image Generation](docs/image-generation.md)).
    PNG, JPG und JPEG sind möglich, ausgeliefert wird WebP (\`npm run images:webp\`); im Repo liegt nur die WebP-Datei.
    \`image: images/mein-rezept\` funktioniert ohne Dateiendung; mit Dateiendung muss die Datei genau so existieren.
    Ungetestete Rezepte mit \`wip: true\` markieren: Sie sind standardmäßig ausgeblendet und lassen sich über „Ungetestete Rezepte anzeigen“ einblenden. Die Auswahl wird im Browser gespeichert. Nach dem Testen \`wip\` entfernen oder auf \`false\` setzen.
-4. \`npm run check\` und danach \`npm run build\` ausführen. Übersicht und README entstehen automatisch. Der Check prüft
+4. \`npm run readme\` und danach \`npm run ci\` ausführen. Übersicht und README entstehen automatisch. Der Check prüft
    Rezeptaufbau, Bilder und Querverweise, der Build zusätzlich die gebaute Seite und den Suchindex. Beim Commit und
    Push laufen dieselben Prüfungen automatisch über die Git-Hooks (siehe [Contributing](docs/README.md)).
 

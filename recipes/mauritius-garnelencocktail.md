@@ -51,7 +51,7 @@ wip: true
 
 ### Dressing
 
-> Maracujasaft oder Maracujamark mit Mangopüree, Limettensaft, Honig, Senf und Öl verrühren. Mit Salz abschmecken. Nach Belieben etwas Sojasauce oder Fischsauce sowie 1 kleine Prise Chili oder fein gehackte rote Chili zugeben.
+> Maracujasaft oder Maracujamark mit Mangopüree, Limettensaft, Honig, Senf und Öl verrühren. Mit Salz und weißem Pfeffer abschmecken. Nach Belieben etwas Sojasauce oder Fischsauce sowie 1 kleine Prise Chili oder fein gehackte rote Chili zugeben.
 
 ### Salat
 

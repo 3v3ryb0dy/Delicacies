@@ -42,11 +42,10 @@ tags: [ofen, deutsch, vegetarisch]
 >
 > Ei hinzugeben und alles zu einem glatten Teig kneten.
 >
-> 30 Minuten im Ofen gehen lassen,\
-> anschließend ausrollen und auf ein Blech geben. Weitere 20 Minuten gehen lassen.
+> 30 Minuten im Ofen gehen lassen. Anschließend ausrollen und auf ein Blech geben. Weitere 20 Minuten gehen lassen.
 
 ### Belag
 
-> Ofen auf 250 °C Umluft vorheizen. Währenddessen Zutaten für den Belag in einer Pfanne erhitzen, bis sich ein hellbraunes Butterkaramell bildet. Auf den Kuchen geben.
+> Ofen auf 250 °C Umluft vorheizen. Währenddessen 150 g Butter, 100 g Zucker, 200 g Mandelblättchen und 2 EL Honig in einer Pfanne erhitzen, bis sich ein hellbraunes Butterkaramell bildet. Gleichmäßig auf dem Teig verteilen.
 >
-> Anschließend ca. 25 Minuten bei 175 °C Ober-/Unterhitze backen.
+> Ofen auf 175 °C Ober-/Unterhitze umstellen und den Kuchen ca. 25 Minuten backen.

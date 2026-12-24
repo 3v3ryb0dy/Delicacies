@@ -17,7 +17,8 @@ note: Nach Yotam Ottolenghi, Plenty More.
 - 1 TL Zimt
 - 30 ml Olivenöl (2 EL, für den Kürbis)
 - 20 g Kürbiskerne
-- Salz, Pfeffer
+- ¾ TL Salz
+- Pfeffer
 
 ### Koriandersauce
 

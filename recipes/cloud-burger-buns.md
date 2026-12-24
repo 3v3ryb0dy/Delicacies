@@ -40,7 +40,7 @@ wip: true
 > 10 g Salz hinzugeben und weitere 7–10 Minuten kneten. Falls der Teig noch recht fest ist, die zurückgehaltenen 20 g Milch nach und nach hinzugeben.\
 > 35 g weiche Butter portionsweise einkneten. Weitere 5–8 Minuten kneten, bis der Teig sehr glatt, elastisch und weich ist und den Fenstertest besteht.
 >
-> Kein zusätzliches Mehl einkneten, nur weil der Teig klebt. Der weiche Teig und das Tangzhong sorgen für die wattige Krume.
+> Kein zusätzliches Mehl einkneten, nur weil der Teig klebt.
 >
 > Abgedeckt 60–90 Minuten bei warmer Raumtemperatur gehen lassen, bis der Teig deutlich aufgegangen ist.
 >
@@ -49,5 +49,5 @@ wip: true
 >
 > Weitere 60–90 Minuten gehen lassen, bis die Buns sichtbar sehr luftig und weich sind.
 >
-> Ofen auf 175 °C Ober-/Unterhitze vorheizen. Ei mit etwas Milch verquirlen, Buns damit bestreichen und nach Belieben mit Sesam bestreuen.\
+> Ofen auf 175 °C Ober-/Unterhitze vorheizen. Ei mit 2 EL Milch verquirlen, Buns damit bestreichen und nach Belieben mit Sesam bestreuen.\
 > Ca. 16–19 Minuten backen.

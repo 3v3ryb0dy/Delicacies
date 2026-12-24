@@ -26,11 +26,11 @@ tags: [fleisch, ofen, deutsch]
 
 ### Teig
 
-> Aus Mehl, Wasser, Öl und Salz einen Teig herstellen. Den Teig solange kneten, bis dieser nicht mehr an den Händen kleben bleibt, ansonsten noch etwas Mehl unterarbeiten. Mindestens 30 Minuten ruhen lassen.
+> Aus Mehl, Wasser, Öl und Salz einen Teig herstellen. Kneten, bis der Teig nicht mehr klebt. Bei Bedarf etwas Mehl unterarbeiten. Mindestens 30 Minuten ruhen lassen.
 
 ### Belag
 
-> Den Schmand glatt rühren und gerne mit etwas Salz und Pfeffer würzen. Nach Belieben mit Schinken und Zwiebelringen belegen.
->
 > Ofen mit Blech oder Pizzastein auf der unteren bis mittleren Schiene auf 250 °C Ober-/Unterhitze vorheizen und mindestens 30 Minuten mitheizen.\
-> Teig dünn ausrollen, belegen und auf das heiße Blech ziehen. Etwa 8–12 Minuten backen, bis der Rand gebräunt und der Boden knusprig ist.
+> Zwiebeln in dünne Ringe schneiden. 200 g Schmand glatt rühren und mit Salz und Pfeffer würzen.
+>
+> Teig dünn ausrollen, mit Schmand bestreichen und mit Zwiebelringen und 100 g Schinkenwürfeln belegen. Auf das heiße Blech oder den Pizzastein ziehen. Etwa 8–12 Minuten backen, bis der Rand gebräunt und der Boden knusprig ist.

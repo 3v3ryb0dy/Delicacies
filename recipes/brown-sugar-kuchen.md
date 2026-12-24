@@ -20,7 +20,7 @@ note: Nach Yotam Ottolenghi und Verena Lochmuller, Simple Too.
 
 - 600 g Erdbeeren (geputzt, halbiert)
 - 1½ EL Sumach
-- 1-3 Minzzweige
+- 1–3 Minzzweige
 - 1 TL Vanillepaste oder Vanilleextrakt
 - 70 g Muscovadozucker (dunkel)
 

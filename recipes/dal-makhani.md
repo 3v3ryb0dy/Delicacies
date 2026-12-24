@@ -63,4 +63,4 @@ note: Linsen und Bohnen über Nacht einweichen. Anschließend etwa 2–3 Stunden
 >
 > 75 ml Schlagsahne und die restlichen 15 g Butter einrühren und weitere 10 Minuten sanft köcheln lassen. Mit Salz abschmecken. Das Dal soll dick und cremig sein, aber noch langsam vom Löffel fließen.
 
-Passende Beilagen: Basmatireis, [Bhatura](bhatura.md).
+Passende Beilagen: [Basmatireis](basmatireis.md), [Bhatura](bhatura.md).

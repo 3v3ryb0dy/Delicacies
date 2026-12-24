@@ -28,7 +28,7 @@ const sectionHeadings: Record<string, Section> = {
   'zubereitung (thermomix)': 'thermomixPreparation'
 }
 
-const pairingPattern = /^(?:Passendes|Passende)\s+\S/
+const pairingPattern = /^(?:Passendes?|Passt (?:zu|dazu):?)\s+\S/
 
 export type PairingSegment = { text: string; recipeId?: string }
 

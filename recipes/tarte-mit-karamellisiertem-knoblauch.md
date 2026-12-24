@@ -37,7 +37,8 @@ note: Nach Yotam Ottolenghi, Plenty.
 - 2 Eier
 - 100 ml Schlagsahne
 - 100 g Crème fraîche
-- ½ TL Salz, Pfeffer
+- ½ TL Salz
+- schwarzer Pfeffer
 - einige Thymianzweige (zum Servieren)
 
 ## Zubereitung
@@ -67,7 +68,5 @@ note: Nach Yotam Ottolenghi, Plenty.
 > Etwas abkühlen lassen, aus der Form nehmen und mit Thymian garnieren.
 >
 > Warm servieren. Die Tarte lässt sich gut wieder aufwärmen.
->
-> Dazu knackigen Blattsalat servieren.
 
-Passende Begleitung: [Balsamico-Honig-Dressing](balsamico-honig-dressing.md).
+Passende Begleitung: Knackiger Blattsalat mit [Balsamico-Honig-Dressing](balsamico-honig-dressing.md).

@@ -27,7 +27,7 @@ ingredientTips: [avocado-schneiden]
 
 - 1 Süßkartoffel
 - 1 rote Zwiebel
-- 2-3 Tomaten
+- 2–3 Tomaten
 - 1 Avocado
 - 250 g Halloumi
 - etwas Olivenöl (für Gemüse und Halloumi)
@@ -44,8 +44,8 @@ ingredientTips: [avocado-schneiden]
 > Süßkartoffel schälen und etwa 1 cm groß würfeln. Zwiebel in etwa 1 cm breite Spalten schneiden. Beides in einer Schüssel salzen und pfeffern und mit ein bisschen Öl benetzen.\
 > Süßkartoffeln im Airfryer bei 200 °C insgesamt 20 Minuten garen. Nach 8 Minuten die Zwiebel zugeben. Die Süßkartoffeln sollen weich sein.
 >
-> Währenddessen Tomate in Spalten schneiden. Avocado waschen, entkernen, schälen und das Fruchtfleisch würfeln.
+> Währenddessen Tomaten in Spalten schneiden. Avocado waschen, entkernen, schälen und das Fruchtfleisch würfeln.
 >
 > Halloumi etwa 3 cm groß würfeln. Bei mittlerer Hitze zunächst ohne Öl anbraten. Nach 1–2 Minuten etwas Olivenöl hinzugeben und insgesamt 3–4 Minuten rundum goldbraun braten.
 >
-> Gegarte Süßkartoffeln und Zwiebel vorsichtig unter Tomate und Avocado heben. Mit Halloumi anrichten und Chimichurri darübergeben.
+> Gegarte Süßkartoffeln und Zwiebel vorsichtig unter Tomaten und Avocado heben. Mit Halloumi anrichten und Chimichurri darübergeben.

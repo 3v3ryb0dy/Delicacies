@@ -38,7 +38,7 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen.
 - 1 TL Salz
 - 2 EL Tamarindenpaste (fließfähig, nach thailändischer Art)
 
-### Zum Abschließen
+### Kerisik und Limettenblätter
 
 - ca. 20 g Kokosraspel (ungesüßt) oder mindestens 1 EL fertiges Kerisik
 - 5–6 Makrut-Limettenblätter (frisch oder tiefgekühlt)
@@ -62,10 +62,12 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen.
 >
 > Bei kleiner Hitze mit leicht geöffnetem Deckel 2½–3 Stunden sanft schmoren. Sobald die Sauce eindickt, häufiger umrühren und dabei über den Topfboden streichen. Wenn die Sauce zu früh trocken wird, etwas Wasser zugeben. Sobald das Fleisch gabelzart ist, die Sauce bei Bedarf offen weiter einkochen, bis sie dunkel ist und das Fleisch dick überzieht.
 
-### Zum Abschließen
+### Kerisik und Limettenblätter
 
-> Für das Kerisik die Kokosraspel während des Schmorens in einer trockenen Pfanne unter ständigem Rühren tief dunkelbraun rösten. Im Mörser zu einer öligen Paste zerstoßen.
+> Für selbst gemachtes Kerisik ca. 20 g Kokosraspel während des Schmorens in einer trockenen Pfanne unter ständigem Rühren tief dunkelbraun rösten. Im Mörser zu einer öligen Paste zerstoßen.
 >
 > Die Makrut-Limettenblätter einreißen und mit mindestens 1 EL Kerisik unterrühren. Einige Minuten bei kleiner Hitze weitergaren und mit Fischsauce oder Salz abschmecken.
 >
-> Nach Belieben getrocknete Chilis in wenig neutralem Öl knusprig frittieren und dazu reichen. Das Rendang mit weißem Reis servieren.
+> Nach Belieben getrocknete Chilis in wenig neutralem Öl knusprig frittieren und dazu reichen.
+
+Passende Beilage: Weißer Reis.

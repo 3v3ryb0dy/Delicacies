@@ -15,7 +15,7 @@ servings: 12 Stücke (Springform Ø 26 cm)
 - 200 g Butter (kalt)
 - 200 g Zucker
 - n.B. 1 Prise Zimt
-- Abgeriebene Zitronenschale
+- Zitronenschale (abgerieben)
 - Butter (für die Form)
 - Puderzucker (zum Bestäuben)
 
@@ -23,7 +23,7 @@ servings: 12 Stücke (Springform Ø 26 cm)
 
 > Kirschen waschen, abtrocknen und entsteinen.
 >
-> Mehl auf die Arbeitsfläche sieben. Salz, Butter in Flöckchen, Zucker, Zimt und Zitronenschale darauf verteilen. Mit einem Messer durchhacken und anschließend mit kühlen Händen zügig zu einer krümeligen Masse verkneten.
+> Mehl auf die Arbeitsfläche sieben. Salz, Butter in Flöckchen, Zucker, nach Belieben Zimt und die Zitronenschale darauf verteilen. Mit einem Messer durchhacken und anschließend mit kühlen Händen zügig zu einer krümeligen Masse verkneten.
 >
 > Eine Springform mit 26 cm Durchmesser einfetten. Ofen auf 200 °C vorheizen.
 >

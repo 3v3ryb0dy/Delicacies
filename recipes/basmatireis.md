@@ -23,7 +23,7 @@ ingredientTips: [reis-waschen]
 
 ## Zubereitung
 
-> Den Reis in einer Schüssel mit kaltem Wasser sanft bewegen und abgießen. Das Wasser mehrmals wechseln, bis es fast klar bleibt. Den Reis in einem Sieb abtropfen lassen.
+> 200 ml Basmatireis in einer Schüssel mit kaltem Wasser sanft bewegen und abgießen. Das Wasser mehrmals wechseln, bis es fast klar bleibt. Den Reis in einem Sieb abtropfen lassen.
 >
 > Den Reis mit 350 ml frischem, kaltem Wasser in einen kleinen, schweren Topf mit gut schließendem Deckel geben und 30 Minuten einweichen. Das Einweichwasser bleibt zum Garen im Topf.
 >

@@ -15,14 +15,14 @@ tags: [grill, grundrezept]
 - 2 EL Zitronensaft
 - 2 TL Senf (mittelscharf)
 - 4 TL Tomatenmark
-- 2 Zehen Knoblauch
+- 2 Knoblauchzehen
 - 2 Zweige Rosmarin
-- 1/2 TL Zimt
+- ½ TL Zimt
 - 1 TL Salz
 - 1 TL Pfeffer
 - 1 TL Paprikapulver (edelsüß)
-- 1 TL Sambal Olek
+- 1 TL Sambal Oelek
 
 ## Zubereitung
 
-> Alle Zutaten miteinander vermengen. Fleisch mindestens 2 Stunden darin marinieren.
+> Knoblauch pressen. Rosmarinnadeln abzupfen und fein hacken. Mit den übrigen Zutaten verrühren. Fleisch mit der Marinade vermengen und abgedeckt mindestens 2 Stunden im Kühlschrank marinieren.

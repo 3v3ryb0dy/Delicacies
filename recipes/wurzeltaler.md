@@ -21,7 +21,8 @@ wip: true
 - Petersilie (gehackt)
 - Muskat
 - Salz, Pfeffer
-- Semmelbrösel zum Panieren
+- Semmelbrösel (zum Panieren)
+- Öl (zum Braten)
 
 ### Dip
 

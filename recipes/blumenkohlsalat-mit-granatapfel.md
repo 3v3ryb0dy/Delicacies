@@ -24,7 +24,7 @@ note: Nach Yotam Ottolenghi, Simple. Mit vollständig geröstetem Blumenkohl.
 - 40 g Pistazien (leicht geröstet und grob gehackt)
 - 1 TL Kreuzkümmel (gemahlen)
 - 1½ EL Zitronensaft
-- Salz
+- ½ TL Salz
 
 ## Zubereitung
 
@@ -35,7 +35,7 @@ note: Nach Yotam Ottolenghi, Simple. Mit vollständig geröstetem Blumenkohl.
 > Röschen, Blätter und Zwiebel mit 40 ml Olivenöl und ¼ TL Salz vermengen. Auf einem mit Backpapier belegten Blech mit etwas Abstand in einer Lage verteilen und etwa 20–25 Minuten rösten, bis der Blumenkohl gar und goldbraun ist.\
 > Aus dem Ofen nehmen und abkühlen lassen.
 >
-> Gerösteten Blumenkohl und Zwiebeln mit 25 g Petersilie, 10 g Minze, 10 g Estragon, Granatapfelkernen, 40 g Pistazien, 1 TL Kreuzkümmel, 1½ EL Zitronensaft, den restlichen 40 ml Olivenöl und ¼ TL Salz vermengen.\
+> Gerösteten Blumenkohl und Zwiebeln mit 25 g Petersilie, 10 g Minze, 10 g Estragon, 80 g Granatapfelkernen, 40 g Pistazien, 1 TL Kreuzkümmel, 1½ EL Zitronensaft, den restlichen 40 ml Olivenöl und ¼ TL Salz vermengen.\
 > Nur kurz und vorsichtig durchmischen und servieren.
 
 Passende Begleitung: [Hähnchen mit karamellisierten Zwiebeln, Kardamom und Reis](haehnchen-mit-kardamomreis.md).

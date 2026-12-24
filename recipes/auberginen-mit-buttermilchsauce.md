@@ -51,5 +51,5 @@ ingredientTips: [aubergine-salzen]
 >
 > Zum Servieren reichlich Buttermilchsauce über die Auberginen geben. Mit 1 TL Za'atar und großzügig Granatapfelkernen bestreuen.\
 > Mit Zitronenthymian garnieren und mit etwas Olivenöl beträufeln.
->
-> Dazu kräftiges Weißbrot oder Fladenbrot servieren.
+
+Passendes Brot: Kräftiges Weißbrot oder Fladenbrot.

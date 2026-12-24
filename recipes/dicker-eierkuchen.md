@@ -26,7 +26,7 @@ servings: etwa 4 Personen
 
 ## Zubereitung
 
-> Eier, Milch und Mehl mit Salz, Pfeffer und Muskat gut mit dem Mixer schlagen.
+> Eier, Milch und Mehl mit Salz, Pfeffer und nach Belieben Muskat gut mit dem Mixer schlagen.
 >
 > Auflaufform ausbuttern. Schinken und harte Wurst auf dem Boden verteilen. Eiermischung darübergeben.
 >

@@ -27,13 +27,13 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen. Grundlage ist die 2×-Menge d
 
 ## Zubereitung
 
-> Hähnchen in mundgerechte Stücke schneiden. Vom Zitronengras nur die untere Hälfte verwenden. Andrücken und in etwa 5 cm lange Stücke schneiden. Limettenblätter andrücken. Chilis andrücken und Pilze grob zerpflücken.
+> Hähnchen in mundgerechte Stücke schneiden. Vom Zitronengras nur die untere Hälfte verwenden. Andrücken und in etwa 5 cm lange Stücke schneiden. Limettenblätter andrücken. Chilis andrücken und Austernpilze grob zerpflücken.
 >
 > 1 l Hühnerbrühe aufkochen. Hähnchen und bis zu 1 TL Salz zugeben. Etwa 15 Minuten sanft köcheln lassen, bis das Fleisch zart ist.
 >
 > 800 ml Kokosmilch, Zitronengras, Galgant, Limettenblätter, Chilis und Pilze zugeben. 30 ml Fischsauce und 4 TL Zucker einrühren. Weitere 5 Minuten sanft köcheln lassen.
 >
-> Die übrigen 30 ml Fischsauce einrühren. Vom Herd nehmen. Zunächst 4 EL Limettensaft einrühren, bei Bedarf den letzten EL ergänzen.
+> Die übrigen 30 ml Fischsauce einrühren. Vom Herd nehmen. Von den 5 EL Limettensaft zunächst 4 EL einrühren, bei Bedarf den letzten EL ergänzen.
 >
 > Zitronengras, Galgant und Limettenblätter herausnehmen. Sie werden nicht mitgegessen. Nach Belieben mit geschnittenen Frühlingszwiebeln oder Koriander bestreuen.
 

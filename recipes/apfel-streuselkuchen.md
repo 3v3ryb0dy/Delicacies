@@ -12,12 +12,12 @@ wip: true
 
 ### Teig
 
-- 125 g Butter
+- 125 g Butter (zzgl. etwas für die Form)
 - 100 g Zucker
 - 1 Pck. Vanillezucker
 - 1 Ei (Gr. M)
 - 150 g Mehl
-- 1/2 Pck. Backpulver
+- ½ Pck. Backpulver
 - 1 Prise Salz
 
 ### Belag
@@ -46,7 +46,7 @@ wip: true
 
 ### Belag
 
-> Äpfel schälen und würfeln. Mit Zimt und Zitronensaft vermengen. Auf dem Teig verteilen.
+> Äpfel schälen und würfeln. Mit 1 TL Zimt und 1 TL Zitronensaft vermengen. Auf dem Teig verteilen.
 
 ### Streusel
 

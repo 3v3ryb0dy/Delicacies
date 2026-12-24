@@ -62,7 +62,7 @@ note: Nach Yotam Ottolenghi und Helen Goh, Sweet.
 ### Pralinécreme
 
 > Die 50 g gerösteten Mandelblättchen auf ein mit Backpapier belegtes Blech mit Rand geben.\
-> Zucker und Wasser bei mittlerer bis kleiner Hitze unter Rühren erwärmen, bis sich der Zucker aufgelöst hat. Weiter erhitzen und den Topf gelegentlich schwenken, bis der Karamell dunkelgoldbraun ist.
+> 80 g Zucker und 2 EL Wasser bei mittlerer bis kleiner Hitze unter Rühren erwärmen, bis sich der Zucker aufgelöst hat. Weiter erhitzen und den Topf gelegentlich schwenken, bis der Karamell dunkelgoldbraun ist.
 >
 > Karamell über die Mandeln gießen. Vollständig auskühlen und fest werden lassen. Im Zerkleinerer fein mahlen.
 >

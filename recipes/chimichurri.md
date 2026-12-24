@@ -28,12 +28,12 @@ note: Nach Sylvia Fountaine, Feasting at Home.
 
 ## Zubereitung
 
-> Zwiebel, Knoblauch und Chili sehr fein hacken. Kräuter waschen, gut trocken tupfen und mit einem scharfen Messer fein schneiden.
+> Zwiebel, Knoblauch und Chili sehr fein hacken. Koriander und Petersilie waschen, gut trocken tupfen und mit einem scharfen Messer fein schneiden.
 >
-> Mit Oregano, Limettensaft, Essig, Olivenöl, Salz und Pfeffer in einer Schüssel verrühren. Nach Belieben geräuchertes Paprikapulver und Zitrusabrieb zugeben. Die Sauce soll eine erkennbare Kräuterstruktur behalten.
+> Alles mit Oregano, Limettensaft, Essig, Olivenöl, Salz und Pfeffer in einer Schüssel verrühren. Nach Belieben geräuchertes Paprikapulver und Zitrusabrieb zugeben. Die Sauce soll eine erkennbare Kräuterstruktur behalten.
 >
-> Abschmecken und bei Bedarf mit etwas zusätzlichem Olivenöl lockern. Zu gebratenem Fleisch, Fisch oder Ofengemüse servieren.
+> Abschmecken und bei Bedarf mit etwas zusätzlichem Olivenöl lockern.
 >
 > Reste verschlossen im Kühlschrank bis zu 4 Tage aufbewahren. Vor dem Servieren rechtzeitig herausnehmen und umrühren. Für längere Aufbewahrung portionsweise einfrieren.
 
-Passende Begleitung: Steak, Ofengemüse, [Rosmarin-Focaccia](rosmarin-focaccia.md).
+Passende Begleitung: Steak, gebratener Fisch, Ofengemüse, [Rosmarin-Focaccia](rosmarin-focaccia.md).

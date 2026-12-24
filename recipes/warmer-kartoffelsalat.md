@@ -15,7 +15,8 @@ tags: [familienrezept]
 - 750 g Salatkartoffeln
 - 125 ml Brühe
 - 1 TL Essig
-- Salz, Pfeffer
+- Salz
+- Pfeffer oder Paprikapulver
 - 1 Prise Zucker
 - 1 kleine Zwiebel
 - 2 EL Öl
@@ -24,9 +25,9 @@ tags: [familienrezept]
 
 > Kartoffeln kochen und pellen. In Scheiben schneiden.
 >
-> Brühe kräftig mit 1 TL Essig, Salz, wenig Zucker und Pfeffer oder Paprikapulver abschmecken.\
+> 125 ml Brühe kräftig mit 1 TL Essig, Salz, 1 Prise Zucker und Pfeffer oder Paprikapulver abschmecken.\
 > Kartoffelscheiben mit der Brühe marinieren.
 >
-> Zwiebel fein schneiden. Erst anschließend Zwiebel und 2 EL Öl unter den Kartoffelsalat geben.
+> Zwiebel fein schneiden. Zwiebel und 2 EL Öl unter den Kartoffelsalat geben.
 
 Passende Hauptgerichte: [Dicker Eierkuchen](dicker-eierkuchen.md). Dazu hat Oma diesen Kartoffelsalat gemacht.

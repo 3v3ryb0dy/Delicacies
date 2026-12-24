@@ -54,5 +54,5 @@ ingredientTips: [tofu-braten, knoblauch-braten]
 >
 > Tofu zurück in die Pfanne geben und etwa 1 Minute in der Sauce erhitzen.\
 > Frühlingszwiebeln unterheben und sofort servieren.
->
-> Dazu gedämpften Reis servieren.
+
+Passende Beilage: Gedämpfter Reis, z. B. [Basmatireis](basmatireis.md).

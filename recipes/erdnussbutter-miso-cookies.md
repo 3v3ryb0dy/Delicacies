@@ -42,7 +42,7 @@ note: Nach Diane Unger, Christopher Kimball's Milk Street, inspiriert von Falco 
 >
 > 115 g Butter, 200 g braunen Zucker und 120 g weißen Zucker mit dem Handrührgerät oder der Küchenmaschine etwa 3 Minuten cremig schlagen.
 >
-> 90 g Erdnussbutter, 75 g Misopaste und 2 TL Öl zugeben. Weitere 2 Minuten schlagen, bis die Masse heller und luftig ist.
+> 90 g Erdnussbutter, 75 g helle Misopaste und 2 TL geröstetes Sesamöl oder Erdnussöl zugeben. Weitere 2 Minuten schlagen, bis die Masse heller und luftig ist.
 >
 > Ei und 2 TL Vanilleextrakt zugeben und kurz vollständig einarbeiten.
 >

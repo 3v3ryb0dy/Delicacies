@@ -14,14 +14,15 @@ servings: ca. 24 Stück
 - 1 EL Milch
 - 200 g Kochschinken
 - Petersilie
-- Etwas Butter
+- etwas Butter
 - 1 Prise Salz oder Kräuterlinge
 - Pfeffer, Muskat
+- etwas Wasser (für die Teigränder)
 - n.B. 2 EL Käse (gerieben)
 
 ## Zubereitung
 
-> Ein Ei trennen und das Eigelb zum Bestreichen beiseitestellen. Das Eiweiß mit den übrigen 2 Eiern, Milch, Salz, Pfeffer und Muskat verquirlen.
+> Ein Ei trennen und das Eigelb zum Bestreichen beiseitestellen. Das Eiweiß mit den übrigen 2 Eiern, 1 EL Milch, 1 Prise Salz oder Kräuterlingen, Pfeffer und Muskat verquirlen.
 >
 > Etwas Butter in einer Pfanne schmelzen. Die Eimasse zugeben und mit einem Pfannenwender hin- und herschieben, bis sie flockig, aber noch leicht feucht ist. In eine Schüssel geben.
 >

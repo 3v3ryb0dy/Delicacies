@@ -15,6 +15,7 @@ wip: true
 ## Zutaten
 
 - 500 g Kartoffeln
+- Öl (zum Braten oder Frittieren)
 - 200 ml Sahne
 - 150 g Mayonnaise
 - 50 g Kräuterschmelzkäse
@@ -25,7 +26,7 @@ wip: true
 
 ## Zubereitung
 
-> Kartoffeln in Scheiben schneiden. In einer Pfanne goldbraun braten oder frittieren. Mit Salz und Pfeffer würzen.
+> Kartoffeln in Scheiben schneiden. In etwas Öl in der Pfanne goldbraun braten oder in heißem Öl frittieren. Mit Salz und Pfeffer würzen.
 >
 > Sahne, Mayonnaise, Kräuterschmelzkäse, Crème fraîche und Emmentaler glatt verrühren. Optional Knoblauch fein reiben und unterrühren. Mit Salz und Pfeffer abschmecken.
 >

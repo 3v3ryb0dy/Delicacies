@@ -1,0 +1,39 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { parseRecipeBody } from '../../src/lib/recipe-body.ts'
+import { reviewRecipe } from './recipe-review.mjs'
+
+const source = '## Zutaten\n### Teig\n- 1 Ei\n## Zubereitung\n### Teig\n> Ei verquirlen.'
+const images = [{ slug: 'test', prompt: 'Egg', alt: 'Ei' }]
+function review(body, records = images, fields = {}) {
+  return reviewRecipe(
+    { slug: 'test', image: 'images/test', imageAlt: 'Ei', body, ...fields },
+    parseRecipeBody(body),
+    records,
+    new Set(['test', 'reis'])
+  )
+}
+
+test('photo and prompt are required independently', () => {
+  assert.equal(review(source).length, 0)
+  assert.match(review(source, [])[0], /prompt/)
+  assert.match(review(source, images, { image: undefined })[0], /imageAlt/)
+  assert.match(review(source, images, { imageAlt: ' ' })[0], /imageAlt/)
+})
+
+test('checks headings in each method and rejects duplicate sections', () => {
+  assert.match(review(source.replace('### Teig', '### Creme'))[0], /component/)
+  assert.match(review(source + '\n## Zubereitung (Thermomix)\n### Creme\n> Mischen.')[0], /Thermomix/)
+  assert.match(review(source + '\n## Zutaten')[0], /repeated/)
+})
+
+test('pairings accept plain suggestions and sibling links, reject self and malformed links', () => {
+  const pairing = (label) => review(source + '\n\nPassende Beilagen: ' + label + '.')
+  assert.deepEqual(pairing('Salat und [Reis](reis.md)'), [])
+  assert.match(pairing('[Ei](test.md)')[0], /itself/)
+  assert.match(pairing('[Reis](recipes/reis.md)')[0], /malformed/)
+})
+
+test('catches recipe links swallowed by a preparation paragraph', () => {
+  assert.match(review(source + '\nPasst zu [Reis](reis.md).')[0], /outside/)
+})

@@ -50,7 +50,7 @@ wip: true
 
 > 200 g kalte Schlagsahne mit dem Handrührgerät cremig-steif schlagen. Nach Belieben ½ Pck. Sahnesteif dabei einrieseln lassen. Sobald die Sahne stabil steht und noch glatt aussieht, aufhören zu schlagen. Kalt stellen.
 >
-> Magerquark, Frischkäse, Zucker, Vanille, Zitronensaft, Zitronenschale und Salz glatt rühren.
+> Magerquark, Frischkäse, Zucker, Vanillepaste oder Vanillezucker, Zitronensaft, Zitronenschale und Salz glatt rühren.
 >
 > Die geschlagene Sahne mit einem Teigschaber vorsichtig unterheben. Nur kurz vermengen, damit die Creme luftig bleibt.
 >
@@ -60,7 +60,7 @@ wip: true
 
 > Mangofruchtfleisch mit Zitronensaft und nach Belieben Zucker in einem hohen Gefäß mit dem Pürierstab fein pürieren. Abgedeckt kalt stellen.
 >
-> Das Mangopüree bis zum Servieren getrennt gekühlt aufbewahren. Vor dem Servieren auf der Creme verteilen und glatt streichen.
+> Kurz vor dem Servieren das Mangopüree auf der Creme verteilen und glatt streichen.
 
 ## Zubereitung (Thermomix)
 
@@ -72,9 +72,9 @@ wip: true
 
 ### Cheesecake-Creme
 
-> Rühraufsatz in den kühlen Mixtopf einsetzen. 200 g kalte Sahne und nach Belieben Sahnesteif zugeben. Auf Stufe 3 ohne Zeiteinstellung unter Beobachtung cremig-steif schlagen. Sobald die Sahne stabil steht und noch glatt aussieht, aufhören zu schlagen. Umfüllen und kalt stellen.
+> Rühraufsatz in den kühlen Mixtopf einsetzen. 200 g kalte Sahne und nach Belieben ½ Pck. Sahnesteif zugeben. Auf Stufe 3 ohne Zeiteinstellung unter Beobachtung cremig-steif schlagen. Sobald die Sahne stabil steht und noch glatt aussieht, aufhören zu schlagen. Umfüllen und kalt stellen.
 >
-> Rühraufsatz entfernen. Magerquark, Frischkäse, Zucker, Vanille, Zitronensaft, Zitronenschale und Salz in den Mixtopf geben und 20 Sek. / Stufe 4 verrühren.
+> Rühraufsatz entfernen. Magerquark, Frischkäse, Zucker, Vanillepaste oder Vanillezucker, Zitronensaft, Zitronenschale und Salz in den Mixtopf geben und 20 Sek. / Stufe 4 verrühren.
 >
 > Die Quarkcreme in eine Schüssel umfüllen. Die geschlagene Sahne mit einem Teigschaber vorsichtig von Hand unterheben. Nur kurz vermengen, damit die Creme luftig bleibt.
 >
@@ -84,4 +84,4 @@ wip: true
 
 > Mixtopf ausspülen. Mangofruchtfleisch, Zitronensaft und nach Belieben Zucker zugeben und 20 Sek. / Stufe 8 pürieren. Bei Bedarf mit dem Spatel nach unten schieben und kurz wiederholen. Umfüllen und abgedeckt kalt stellen.
 >
-> Das Mangopüree bis zum Servieren getrennt gekühlt aufbewahren. Vor dem Servieren auf der Creme verteilen und glatt streichen.
+> Kurz vor dem Servieren das Mangopüree auf der Creme verteilen und glatt streichen.

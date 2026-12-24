@@ -23,4 +23,4 @@ servings: eine Salatschüssel für ca. 2–3 Personen (55–60 g Dressing)
 >
 > Bei sehr süßem Balsamico den Honig reduzieren.
 
-Passende Begleitung: [Tarte mit karamellisiertem Knoblauch](tarte-mit-karamellisiertem-knoblauch.md).
+Passende Begleitung: Blattsalat zur [Tarte mit karamellisiertem Knoblauch](tarte-mit-karamellisiertem-knoblauch.md).

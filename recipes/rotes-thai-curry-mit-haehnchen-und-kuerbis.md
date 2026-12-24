@@ -26,10 +26,12 @@ note: Nach Pailin Chongchitnant, Hot Thai Kitchen. Auf eine 400-ml-Dose Kokosmil
 
 > Hähnchen in etwa 3 cm große Stücke und Kürbis in etwa 2 cm große Würfel schneiden. Makrut-Limettenblätter andrücken und einreißen.
 >
-> Etwa 130 ml Kokosmilch in einem Topf aufkochen. 2–3 EL Currypaste einrühren und bei mittlerer Hitze unter Rühren etwa 5 Minuten einkochen, bis die Mischung dick wird und duftet. Je nach Kokosmilch setzt sich dabei etwas Kokosöl ab.
+> Von den 400 ml Kokosmilch etwa 130 ml in einem Topf aufkochen. 2–3 EL Currypaste einrühren und bei mittlerer Hitze unter Rühren etwa 5 Minuten einkochen, bis die Mischung dick wird und duftet. Je nach Kokosmilch setzt sich dabei etwas Kokosöl ab.
 >
 > Restliche Kokosmilch, 250 ml Hühnerbrühe, 1 EL Fischsauce, 2 EL Palmzucker und die Makrut-Limettenblätter einrühren. Aufkochen, das Hähnchen zugeben und 8 Minuten sanft köcheln lassen.
 >
 > Kürbis zugeben und weitere 7–10 Minuten köcheln lassen, bis der Kürbis weich ist, seine Form noch hält und das Hähnchen durchgegart ist.
 >
-> Bei Bedarf mit der übrigen Fischsauce und dem übrigen Palmzucker abschmecken. Den Herd ausschalten und die Thai-Basilikumblätter unterheben. Mit Jasminreis servieren.
+> Nach Geschmack jeweils bis zu 1 EL Fischsauce und Palmzucker ergänzen. Den Herd ausschalten und die Thai-Basilikumblätter unterheben.
+
+Passende Beilage: Jasminreis.

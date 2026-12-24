@@ -29,7 +29,7 @@ ingredientTips: [zitrusschale-abreiben]
 - ½ TL Salz
 - 2 Eier
 - 340 g Zucker (fein)
-- 140 g Butter (geschmolzen und etwas abgekühlt)
+- 140 g Butter
 - 380 ml Milch
 - 1 Zitrone (Schale fein abgerieben)
 - 1 Granny-Smith-Apfel (ungeschält, in ca. 1 cm großen Würfeln)

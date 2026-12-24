@@ -1,0 +1,51 @@
+import { parsePairingLinks } from '../../src/lib/recipe-body.ts'
+
+export function reviewRecipe(recipe, body, images, recipeIds) {
+  const issues = []
+  const records = images.filter((entry) => entry.slug === recipe.slug)
+  if (!recipe.image?.trim() || !recipe.imageAlt?.trim()) issues.push('Provide image and imageAlt.')
+  if (records.length !== 1 || !records[0].prompt?.trim() || !records[0].alt?.trim()) {
+    issues.push('Expected one entry with prompt and alt in docs/recipe-image-prompts.json.')
+  }
+
+  const order = ['Tipp', 'Zutaten', 'Zubereitung', 'Zubereitung (Thermomix)']
+  let previous = -1
+  for (const [, heading] of recipe.body.matchAll(/^##[ \t]+(.+)$/gm)) {
+    const index = order.indexOf(heading.trim())
+    if (index <= previous) issues.push('Unknown, repeated or misplaced section: ' + heading)
+    previous = index
+  }
+
+  for (const [name, groups] of [
+    ['Zubereitung', body.preparation],
+    ['Zubereitung (Thermomix)', body.thermomixPreparation]
+  ]) {
+    if (!groups.length || recipe.preparationPending) continue
+    if (
+      groups.length !== body.ingredients.length ||
+      groups.some((group, i) => group.title !== body.ingredients[i].title)
+    ) {
+      issues.push(name + ': match the component headings and order in Zutaten.')
+    }
+  }
+  const prose = [
+    ...body.tips,
+    ...body.preparation.flatMap((group) => group.paragraphs),
+    ...body.thermomixPreparation.flatMap((group) => group.paragraphs)
+  ]
+  if (prose.some((text) => /\.md\)/.test(text))) {
+    issues.push('Recipe link outside "Passt dazu". Put pairings in a separate paragraph after preparation.')
+  }
+
+  for (const line of body.pairings) {
+    try {
+      for (const segment of parsePairingLinks(line, recipeIds, recipe.slug)) {
+        if (segment.recipeId === recipe.slug) issues.push(`pairing links to itself: ${line}`)
+        if (!segment.recipeId && /[\[\]]|\.md\b/.test(segment.text)) issues.push(`malformed pairing: ${line}`)
+      }
+    } catch (error) {
+      issues.push(`${error.message}`)
+    }
+  }
+  return issues
+}

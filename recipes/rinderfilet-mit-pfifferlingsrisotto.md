@@ -46,25 +46,25 @@ ingredientTips: [reis-waschen, pilze-braten, steak-braten]
 
 ### Pfifferlingsrisotto
 
-> Fond für das Risotto erhitzen und warm halten.
+> Ca. 500–600 ml Gemüse- oder Geflügelfond erhitzen und warm halten.
 >
 > Pfifferlinge sorgfältig putzen, größere Exemplare halbieren.
 >
-> Öl in einer großen Pfanne bei mittlerer bis hoher Hitze erhitzen. Pfifferlinge hineingeben und etwa 4–5 Minuten kräftig braten, bis sie Farbe bekommen und eventuell austretende Flüssigkeit verdampft ist.
+> 1 TL neutrales Öl in einer großen Pfanne bei mittlerer bis hoher Hitze erhitzen. Pfifferlinge hineingeben und etwa 4–5 Minuten kräftig braten, bis sie Farbe bekommen und eventuell austretende Flüssigkeit verdampft ist.
 >
 > 10 g Butter zugeben, kurz durchschwenken und mit Salz und Pfeffer würzen.
 >
 > Pfifferlinge herausnehmen. Etwa ein Drittel zum Anrichten beiseitelegen.
 >
-> Olivenöl und 15 g Butter in einem breiten Topf erhitzen. Schalotte bei mittlerer Hitze 2–3 Minuten glasig dünsten.
+> 1 EL Olivenöl und 15 g Butter in einem breiten Topf erhitzen. Schalotte bei mittlerer Hitze 2–3 Minuten glasig dünsten.
 >
-> Reis zugeben und 1–2 Minuten anschwitzen. Mit Weißwein ablöschen und fast vollständig einkochen lassen.
+> 150 g Reis zugeben und 1–2 Minuten anschwitzen. Mit 80 ml Weißwein ablöschen und fast vollständig einkochen lassen.
 >
 > Nach und nach heißen Fond angießen und regelmäßig rühren. Neuen Fond zugeben, bevor das Risotto trocken wird.
 >
 > Nach etwa 17–20 Minuten sollte der Reis noch leichten Biss haben und von einer cremigen, recht flüssigen Sauce umgeben sein.
 >
-> Topf vom Herd nehmen. Parmesan und 10 g kalte Butter kräftig unterrühren. Zwei Drittel der gebratenen Pfifferlinge unterheben.
+> Topf vom Herd nehmen. 25–30 g Parmesan und 10 g kalte Butter kräftig unterrühren. Zwei Drittel der gebratenen Pfifferlinge unterheben.
 >
 > Bei Bedarf noch etwas heißen Fond ergänzen. Das Risotto soll weich und fließend sein. Mit Salz und Pfeffer abschmecken.
 
@@ -74,7 +74,7 @@ ingredientTips: [reis-waschen, pilze-braten, steak-braten]
 >
 > Während das Risotto gart, Rinderfilet salzen und pfeffern.
 >
-> Eine schwere Edelstahlpfanne kräftig erhitzen, Öl hineingeben und das Fleisch von beiden Seiten jeweils etwa 2–3 Minuten kräftig anbraten. Auch die Ränder kurz bräunen.
+> Eine schwere Edelstahlpfanne kräftig erhitzen, 1 EL neutrales Öl hineingeben und das Fleisch von beiden Seiten jeweils etwa 2–3 Minuten kräftig anbraten. Auch die Ränder kurz bräunen.
 >
 > Für medium rare idealerweise bei etwa 50–52 °C Kerntemperatur aus der Pfanne nehmen. Auf einem Teller 5–8 Minuten ruhen lassen und den austretenden Fleischsaft auffangen.
 
@@ -84,9 +84,9 @@ ingredientTips: [reis-waschen, pilze-braten, steak-braten]
 >
 > Schalotte bei mittlerer Hitze etwa 1 Minute anschwitzen.
 >
-> Mit 30 ml Cognac ablöschen und den Bratensatz vom Pfannenboden lösen. Fast vollständig einkochen lassen.
+> Mit 30 ml Cognac oder Brandy ablöschen und den Bratensatz vom Pfannenboden lösen. Fast vollständig einkochen lassen.
 >
-> Rinderfond und Thymian zugeben und kräftig köcheln lassen, bis die Sauce auf etwa 50–60 ml reduziert und leicht sirupartig ist.
+> 120 ml Rinderfond und Thymian zugeben und kräftig köcheln lassen, bis die Sauce auf etwa 50–60 ml reduziert und leicht sirupartig ist.
 >
 > Thymian entfernen und die Pfanne vom Herd nehmen. Fleischsaft und 15 g kalte Butter einrühren. Mit Salz und Pfeffer abschmecken.
 >

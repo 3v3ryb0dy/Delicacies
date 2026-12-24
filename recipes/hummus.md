@@ -37,7 +37,5 @@ note: Nach Yotam Ottolenghi und Sami Tamimi, Jerusalem.
 > In eine Schüssel geben, direkt an der Oberfläche abdecken und mindestens 30 Minuten ruhen lassen.
 >
 > Im Kühlschrank bis zu 3 Tage aufbewahren. Mindestens 30 Minuten vor dem Servieren herausnehmen. Mit etwas Olivenöl und nach Geschmack Kreuzkümmel servieren.
->
-> Dazu passt auch Fladenbrot.
 
-Passende Begleitung: [Simit](simit.md).
+Passende Begleitung: [Simit](simit.md) oder Fladenbrot.

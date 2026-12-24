@@ -24,7 +24,7 @@ note: Nach Ali Martin, Gimme Some Oven.
 
 ## Zubereitung
 
-> Wasser, Zucker und Hefe verrühren. 5–10 Minuten stehen lassen, bis sich Schaum bildet. Mehl, 60 ml Olivenöl und 1 TL feines Salz zugeben. Etwa 5 Minuten zu einem glatten, weichen Teig kneten. Nur bei Bedarf wenig zusätzliches Mehl einarbeiten.
+> Wasser, Zucker und Hefe verrühren. 5–10 Minuten stehen lassen, bis sich Schaum bildet. 440 g Weizenmehl, 60 ml Olivenöl und 1 TL feines Salz zugeben. Etwa 5 Minuten zu einem glatten, weichen Teig kneten. Nur bei Bedarf wenig zusätzliches Mehl einarbeiten.
 >
 > Schüssel leicht einölen. Teig hineingeben und abgedeckt an einem warmen Ort 45–60 Minuten gehen lassen, bis er sich etwa verdoppelt hat.
 >

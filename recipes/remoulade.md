@@ -9,13 +9,13 @@ tags: [grundrezept, vegetarisch]
 ## Zutaten
 
 - 200 ml Mayonnaise
-- 1/4 Karotte (klein)
+- ¼ Karotte (klein)
 - 20 g Gewürzgurken
-- 1/8 Apfel
+- ⅛ Apfel
 - 1 TL Senf
 - n.B. Kräuter (gehackt) nach Wahl (z.B. Petersilie, Schnittlauch, Koriander)
 - Salz
 
 ## Zubereitung
 
-> Karotte, Gewürzgurken und Apfel möglichst klein hacken und mit den restlichen Zutaten vermengen.
+> Karotte, Gewürzgurken und Apfel fein hacken. Mit Mayonnaise, Senf und nach Belieben gehackten Kräutern verrühren. Mit Salz abschmecken.

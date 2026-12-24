@@ -154,3 +154,11 @@ test('absent and empty alternatives stay empty and ungrouped alternatives do not
   assert.deepEqual(body.thermomixPreparation, [{ paragraphs: ['Mixen.'] }])
   assert.deepEqual(body.preparation, [{ paragraphs: ['Rühren.'] }])
 })
+
+test('Passt zu suggestions render separately from the last preparation step', () => {
+  for (const line of ['Passt zu Fisch.', 'Passt zu: [Rotkohl](rotkohl.md).', 'Passt dazu: Reis.']) {
+    const body = parseRecipeBody(`## Zubereitung\n\n> Abschmecken.\n\n${line}`)
+    assert.deepEqual(body.pairings, [line])
+    assert.deepEqual(body.preparation, [{ paragraphs: ['Abschmecken.'] }])
+  }
+})

@@ -5,7 +5,6 @@ image: images/pistazien-rosen-griesskuchen
 imageAlt: Pistazien-Rosen-Grießkuchen mit kandierten Rosenblättern, Pistazien und Rosen-Joghurt-Creme
 servings: 10–12 Portionen
 tags: [vegetarisch, ofen]
-wip: true
 note: Nach Yotam Ottolenghi und Helen Goh, Sweet.
 ---
 
@@ -68,9 +67,9 @@ note: Nach Yotam Ottolenghi und Helen Goh, Sweet.
 > Eine 23-cm-Springform fetten und mit Backpapier auslegen.
 >
 > Kardamomkapseln aufbrechen und die Samen herauslösen. Es soll knapp ¼ TL ergeben.\
-> Mit 150 g Pistazien im Mixer mit Schneidemesser fein mahlen. Mit Mandeln, Grieß, Backpulver und Salz vermengen.
+> Mit 150 g Pistazien im Mixer mit Schneidemesser fein mahlen. Mit 100 g gemahlenen Mandeln, 170 g Grieß, 1¼ TL Backpulver und ¼ TL Salz vermengen.
 >
-> Butter und Zucker mit dem Flachrührer der Küchenmaschine bei mittelhoher Geschwindigkeit verrühren, bis alles vollständig verbunden ist. Nicht zu lange schlagen, damit möglichst wenig zusätzliche Luft eingearbeitet wird.
+> 300 g weiche Butter und 330 g Zucker mit dem Flachrührer der Küchenmaschine bei mittelhoher Geschwindigkeit verrühren, bis alles vollständig verbunden ist. Nicht zu lange schlagen, damit möglichst wenig zusätzliche Luft eingearbeitet wird.
 >
 > Bei laufender Maschine die Eier langsam portionsweise zugeben. Jede Portion vollständig einarbeiten lassen und zwischendurch den Schüsselrand abschaben. Die Masse darf dabei gerinnen.
 >

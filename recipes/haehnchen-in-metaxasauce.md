@@ -15,7 +15,7 @@ tags: [fleisch, hähnchen, griechisch]
 
 ## Zutaten
 
-- 400 - 600 g Hähnchenbrustfilet
+- 400–600 g Hähnchenbrustfilet
 - 3 rote Spitzpaprika
 - 1 weiße Zwiebel
 - 1 Knoblauchzehe
@@ -36,7 +36,7 @@ tags: [fleisch, hähnchen, griechisch]
 >
 > Etwas Olivenöl in einer großen Pfanne stark erhitzen. Hähnchen von beiden Seiten scharf anbraten, bis es kräftig gebräunt ist. Aus der Pfanne nehmen und beiseitestellen, dabei Saft auffangen.
 >
-> Paprika und Zwiebel in kleine Streifen schneiden. Knoblauch fein würfeln. Rosmarinnadeln abzupfen und fein hacken.
+> Spitzpaprika entkernen. Spitzpaprika und Zwiebel in feine Streifen schneiden. Knoblauch fein würfeln. Rosmarinnadeln abzupfen und fein hacken.
 >
 > Paprika und Zwiebel im Bratensatz mit etwas Olivenöl anbraten. Mit einer Prise Salz und Pfeffer würzen. Knoblauch und Rosmarin kurz mitbraten. 1 EL Tomatenmark zugeben und 1–2 Minuten anrösten.
 >
@@ -46,4 +46,4 @@ tags: [fleisch, hähnchen, griechisch]
 >
 > 200 ml Gemüsefond und 200 g Schlagsahne hinzugeben, etwas einreduzieren und anschließend fein pürieren.
 >
-> Hähnchen mit Fleischsaft und Paprika zurück in die Sauce geben. Bei niedriger Hitze einige Minuten ziehen lassen, bis das Fleisch vollständig gegart und noch saftig ist.
+> Hähnchen mit Fleischsaft und dem zurückgelegten Gemüse zurück in die Sauce geben. Bei niedriger Hitze einige Minuten ziehen lassen, bis das Fleisch vollständig gegart und noch saftig ist.

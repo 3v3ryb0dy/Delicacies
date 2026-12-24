@@ -8,17 +8,19 @@ tags: [vegan, vegetarisch]
 
 ## Zutaten
 
-- 1 Dose Kidney-Bohnen (ca. 250 Gramm Abtropfgewicht)
-- 1 Dose weiße Bohnen (ca. 250 Gramm Abtropfgewicht)
-- 1 mittlere Süßkartoffel (ca. 300 Gramm)
-- 3 - 4 Zehen Knoblauch
-- Saft einer halben Zitrone
+- 1 Dose Kidneybohnen (ca. 250 g Abtropfgewicht)
+- 1 Dose weiße Bohnen (ca. 250 g Abtropfgewicht)
+- 1 mittlere Süßkartoffel (ca. 300 g)
+- 3–4 Knoblauchzehen
+- ½ Zitrone (Saft)
 - 3 EL Tahini
-- 3 - 4 TL Cumin (oder nach Geschmack)
+- 3–4 TL Kreuzkümmel (oder nach Geschmack)
+- Salz
 
 ## Zubereitung
 
-> Bohnen stampfen (oder Foodprozessor/Mixer). Süßkartoffel kochen/dämpfen, den gestampften Bohnen hinzufügen.\
-> Nach Geschmack Knoblauch, Tahini, Zitrone, Cumin und Salz hinzufügen. Alles ordentlich mischen.
+> Süßkartoffel schälen, würfeln und weich kochen oder dämpfen. Bohnen abtropfen lassen. Beides zusammen stampfen oder pürieren.
+>
+> Knoblauch pressen und mit 3 EL Tahini und dem Zitronensaft unterrühren. Mit 3–4 TL Kreuzkümmel und Salz abschmecken.
 
 Passendes Brot: [Simit](simit.md).

@@ -27,7 +27,7 @@ note: Nach Lindsay Ostrom, Pinch of Yum.
 
 ## Zubereitung
 
-> Schalotte sehr fein hacken oder reiben. Bei Verwendung von Knoblauch die Zehe fein reiben.
+> Schalotte sehr fein hacken oder reiben. Alternativ eine Knoblauchzehe fein reiben.
 >
 > Mit Mayonnaise, Ketchup, Meerrettich, Worcestersauce, Sriracha und Paprikapulver verrühren. Mit Salz abschmecken.
 

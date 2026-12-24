@@ -53,5 +53,5 @@ note: Nach Yotam Ottolenghi, Simple.
 >
 > Creme gleichmäßig auf dem Keksboden verteilen. Mindestens 2 Stunden kalt stellen, bis die Masse fest ist.
 >
-> Zum Servieren Honig mit den restlichen 1½ TL Thymian vorsichtig erwärmen, bis er dünnflüssig ist.\
+> Zum Servieren 60 g Honig mit 1½ TL Thymianblättchen vorsichtig erwärmen, bis er dünnflüssig ist.\
 > Über den Cheesecake träufeln. Aus der Form lösen und in 8 Stücke schneiden.

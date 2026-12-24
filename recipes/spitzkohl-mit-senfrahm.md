@@ -11,7 +11,7 @@ wip: true
 
 ## Tipp
 
-> Butterbrösel erst auf den Tellern darüberstreuen, damit sie knusprig bleiben. Nach Belieben Brot dazu reichen.
+> Butterbrösel erst auf den Tellern darüberstreuen, damit sie knusprig bleiben.
 
 ## Zutaten
 
@@ -41,3 +41,5 @@ wip: true
 > Pfanne vom Herd nehmen. 1 EL Dijon-Senf einrühren und mit Salz, Pfeffer und wenig Zitronensaft abschmecken.
 >
 > Kohl zurückgeben und mit der Sauce anrichten. Butterbrösel erst auf den Tellern darüberstreuen.
+
+Passende Beilage: Brot.

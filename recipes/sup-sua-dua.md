@@ -37,7 +37,7 @@ note: Eigene Restaurant-Adaption mit Sahne und roter Currypaste. Inspiriert von 
 
 > Vom Zitronengras die harte äußere Schicht entfernen. Stange kräftig andrücken und in drei Stücke schneiden. Galgant dünn schneiden und Limettenblätter leicht einreißen. Schalotte und Knoblauch fein hacken.
 >
-> Hähnchen in dünne Streifen und Champignons in Scheiben schneiden. Tomaten halbieren. Frühlingszwiebel in feine Ringe schneiden und Kräuter grob zupfen.
+> Hähnchen in dünne Streifen und Champignons in Scheiben schneiden. Kirschtomaten halbieren. Frühlingszwiebel in feine Ringe schneiden und Kräuter grob zupfen.
 >
 > 1 EL Öl in einem Topf erhitzen. Champignons bei mittlerer bis hoher Hitze etwa 4–5 Minuten leicht bräunen. Hitze reduzieren. Schalotte und Knoblauch zugeben und etwa 1 Minute mitbraten. 2 TL rote Currypaste einrühren und etwa 45 Sekunden mitrösten, ohne sie anbrennen zu lassen.
 >
@@ -45,7 +45,7 @@ note: Eigene Restaurant-Adaption mit Sahne und roter Currypaste. Inspiriert von 
 >
 > 400 ml Kokosmilch, 60 ml Schlagsahne und 1 TL braunen Zucker einrühren. Langsam erhitzen, ohne die Suppe stark sprudelnd kochen zu lassen.
 >
-> Hähnchen und Tomaten zugeben. Wieder sanft zum Köcheln bringen und je nach Dicke der Streifen etwa 3–5 Minuten gar ziehen lassen, bis das Hähnchen vollständig durchgegart ist.
+> Hähnchen und Kirschtomaten zugeben. Wieder sanft zum Köcheln bringen und je nach Dicke der Streifen etwa 3–5 Minuten gar ziehen lassen, bis das Hähnchen vollständig durchgegart ist.
 >
 > Topf vom Herd nehmen. Zitronengras, Galgant und Limettenblätter herausnehmen. Sie werden nicht mitgegessen. 1 EL Fischsauce abmessen und zunächst 2 TL davon einrühren. 1 EL Limettensaft zugeben. Mit der restlichen Fischsauce und bei Bedarf einem weiteren EL Limettensaft abschmecken.
 >

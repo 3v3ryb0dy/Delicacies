@@ -21,7 +21,7 @@ note: Nach Yotam Ottolenghi und Sami Tamimi, Jerusalem.
 - 4 Eier (groß)
 - 4 Eigelb
 - 120 g Labneh oder dickflüssiger Joghurt
-- Salz
+- ¾ TL Salz (zzgl. etwas zum Abschmecken)
 
 ## Zubereitung
 
@@ -37,4 +37,6 @@ note: Nach Yotam Ottolenghi und Sami Tamimi, Jerusalem.
 >
 > Vom Herd nehmen und einige Minuten ruhen lassen.
 >
-> Mit 120 g Labneh oder dickflüssigem Joghurt und gutem Weiß- oder Fladenbrot servieren.
+> Mit 120 g Labneh oder dickflüssigem Joghurt servieren.
+
+Passendes Brot: Weißbrot oder Fladenbrot.

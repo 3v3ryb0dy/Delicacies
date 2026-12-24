@@ -8,18 +8,19 @@ tags: [vegetarisch]
 
 ## Tipp
 
-> Ist die Masse zu feucht, 2-3 EL zarte Haferflocken hinzufügen.\
+> Ist die Masse zu feucht, 2–3 EL zarte Haferflocken hinzufügen.\
 > Falls sie zu trocken ist, einen kleinen Schluck Milch dazugeben.
 
 ## Zutaten
 
-- 125 g Haferflocken (zart)
+- 125 g Haferflocken (zart, bei Bedarf 2–3 EL zusätzlich)
 - 125 g Haferflocken (kernig)
-- 220 ml Milch
+- 220 ml Milch (bei Bedarf etwas mehr)
 - 2 Eier
 - 150 g Gouda oder Emmentaler (würzig, gerieben)
 - 1 mittelgroße Zwiebel
 - 1 Knoblauchzehe
+- Öl (zum Braten)
 - 2 TL Senf (mittelscharf)
 - 2 TL Sojasauce
 - 1 TL Paprikapulver (edelsüß)
@@ -31,7 +32,7 @@ tags: [vegetarisch]
 
 > Zwiebel sehr fein würfeln und in wenig Öl bei mittlerer Hitze langsam goldgelb braten. Knoblauch fein hacken und während der letzten Minute mitbraten. Etwas abkühlen lassen.
 >
-> Haferflocken mit Milch, Eiern, Käse, Senf, Sojasauce, Paprikapulver, Majoran, Kräutern sowie Zwiebel und Knoblauch gründlich vermengen.\
+> Beide Sorten Haferflocken mit Milch, Eiern, geriebenem Käse, Senf, Sojasauce, Paprikapulver, Majoran, nach Belieben Kräutern sowie Zwiebel und Knoblauch gründlich vermengen.\
 > Mit Pfeffer würzen und vorsichtig salzen. Käse und Sojasauce bringen bereits Salz mit.
 >
 > Die Masse 20–30 Minuten quellen lassen.

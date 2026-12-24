@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-106 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+107 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (6)
@@ -100,7 +100,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Farfallesalat (italienisch)](recipes/farfallesalat.md) _(In Arbeit, Ungetestet)_
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
-### Saucen / Dips / Dressings (20)
+### Saucen / Dips / Dressings (21)
 
 - [American Burger Sauce](recipes/american-burger-sauce.md)
 - [Balsamico-Honig-Dressing](recipes/balsamico-honig-dressing.md)
@@ -111,6 +111,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Frankfurter Grüne Soße](recipes/frankfurter-gruene-sosse.md) _(Ungetestet)_
 - [House Sauce mit Meerrettich und Schalotte](recipes/house-sauce.md) _(Ungetestet)_
 - [Hummus](recipes/hummus.md) _(Ungetestet)_
+- [Joghurt-Dressing](recipes/joghurt-dressing.md)
 - [Liebliche Miso-Mayo](recipes/miso-mayo.md) _(Ungetestet)_
 - [Maracuja-Limetten-Dressing](recipes/maracuja-limetten-dressing.md)
 - [Marinade (Grillfleisch)](recipes/marinade.md)
@@ -145,7 +146,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Hefekuchen (Bienenstich)](recipes/hefekuchen.md)
 - [Kirsch-Streuselkuchen](recipes/kirsch-streuselkuchen.md)
 - [Ovomaltine-Brownies](recipes/ovomaltine-brownies.md) _(Ungetestet)_
-- [Pistazien-Rosen-Grießkuchen](recipes/pistazien-rosen-griesskuchen.md) _(Ungetestet)_
+- [Pistazien-Rosen-Grießkuchen](recipes/pistazien-rosen-griesskuchen.md)
 - [Rohrzuckerkuchen mit Creme und Sumach-Erdbeeren](recipes/brown-sugar-kuchen.md)
 - [Schokoladenkuchen](recipes/schokoladenkuchen.md) _(Ungetestet)_
 - [Selterswasserkuchen](recipes/selterswasserkuchen.md)
@@ -166,13 +167,15 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 
 ## Rezept hinzufügen
 
+Zuerst die [Anleitung für Rezepte und redaktionelle Prüfung](docs/README.md) lesen. Den Bildprompt mit Slug und Alt-Text in [recipe-image-prompts.json](docs/recipe-image-prompts.json) speichern.
+
 1. Neue Datei `recipes/mein-rezept.md` anlegen, Dateiname bestimmt die Adresse.
-2. Kopf ausfüllen: `title`, `category` (siehe oben), `tags` und optional `image`.
+2. Kopf ausfüllen: `title`, `category` (siehe oben), `tags` sowie `image` und `imageAlt`.
 3. `## Zutaten` und `## Zubereitung` schreiben, Bilder nach `recipes/images/` (Prompt-Vorlage: [Image Generation](docs/image-generation.md)).
    PNG, JPG und JPEG sind möglich, ausgeliefert wird WebP (`npm run images:webp`); im Repo liegt nur die WebP-Datei.
    `image: images/mein-rezept` funktioniert ohne Dateiendung; mit Dateiendung muss die Datei genau so existieren.
    Ungetestete Rezepte mit `wip: true` markieren: Sie sind standardmäßig ausgeblendet und lassen sich über „Ungetestete Rezepte anzeigen“ einblenden. Die Auswahl wird im Browser gespeichert. Nach dem Testen `wip` entfernen oder auf `false` setzen.
-4. `npm run check` und danach `npm run build` ausführen. Übersicht und README entstehen automatisch. Der Check prüft
+4. `npm run readme` und danach `npm run ci` ausführen. Übersicht und README entstehen automatisch. Der Check prüft
    Rezeptaufbau, Bilder und Querverweise, der Build zusätzlich die gebaute Seite und den Suchindex. Beim Commit und
    Push laufen dieselben Prüfungen automatisch über die Git-Hooks (siehe [Contributing](docs/README.md)).
 

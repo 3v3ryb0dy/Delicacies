@@ -6,21 +6,19 @@ imageAlt: Cremige Käse-Lauch-Suppe mit Hackfleisch
 tags: [fleisch, deutsch]
 ---
 
-## Tipp
-
-> Für mehr Geschmack nach dem Anbraten des Hackfleischs etwas fein gehackten Knoblauch kurz mitbraten. Anschließend den Lauch hinzugeben.
-
 ## Zutaten
 
 - 1 kg Hackfleisch (gemischt)
 - 7 Stangen Lauch
 - 1,75 l Gemüsebrühe
 - 800 g Schmelzkäse
-- Öl
+- Öl (zum Braten)
+- n.B. Knoblauch (fein gehackt)
 - Salz, Pfeffer
 - n.B. Muskat
 
 ## Zubereitung
 
-> Das Hackfleisch im Öl anbraten. Anschließend den Lauch hinzugeben und mit 1,75 l Gemüsebrühe ablöschen.\
-> 800 g Schmelzkäse einrühren und mit den Gewürzen abschmecken.
+> Lauch längs halbieren, gründlich waschen und in Streifen schneiden. Hackfleisch in einem großen Topf in etwas Öl krümelig anbraten. Nach Belieben fein gehackten Knoblauch kurz mitbraten. Lauch zugeben und kurz mitdünsten.
+>
+> 1,75 l Gemüsebrühe angießen und köcheln lassen, bis der Lauch weich ist. 800 g Schmelzkäse unter Rühren darin schmelzen. Mit Salz, Pfeffer und nach Belieben Muskat abschmecken.

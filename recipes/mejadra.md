@@ -18,7 +18,7 @@ ingredientTips: [reis-waschen]
 - 4 Zwiebeln (mittelgroß, ca. 700 g vor dem Schälen)
 - 3 EL Mehl
 - ca. 250 ml Sonnenblumenöl
-- Salz
+- 1 TL Salz (zzgl. etwas zum Nachsalzen)
 
 ### Linsenreis
 
@@ -32,7 +32,8 @@ ingredientTips: [reis-waschen]
 - 1½ TL Zimt
 - 1 TL Zucker
 - 350 ml Wasser
-- Salz, Pfeffer
+- ½ TL Salz
+- schwarzer Pfeffer
 
 ## Zubereitung
 
@@ -52,7 +53,7 @@ ingredientTips: [reis-waschen]
 >
 > Topf auswischen. 2 TL Kreuzkümmelsamen und 1½ EL Koriandersamen bei mittlerer Hitze 1–2 Minuten trocken rösten.
 >
-> 200 g Basmatireis, 2 EL Olivenöl, ½ TL Kurkuma, 1½ TL gemahlenen Piment, 1½ TL Zimt, 1 TL Zucker, ½ TL Salz und reichlich schwarzen Pfeffer zugeben und gut vermengen.\
+> Den abgetropften Reis, 2 EL Olivenöl, ½ TL Kurkuma, 1½ TL gemahlenen Piment, 1½ TL Zimt, 1 TL Zucker, ½ TL Salz und reichlich schwarzen Pfeffer zugeben und gut vermengen.\
 > Linsen und 350 ml Wasser hinzufügen. Aufkochen, zudecken und bei sehr kleiner Hitze 15 Minuten garen.
 >
 > Vom Herd nehmen. Ein sauberes Küchentuch über den Topf legen, mit dem Deckel verschließen und weitere 10 Minuten ruhen lassen.
@@ -60,7 +61,5 @@ ingredientTips: [reis-waschen]
 > Die Hälfte der Röstzwiebeln vorsichtig mit einer Gabel unter Reis und Linsen heben. Mit den restlichen Zwiebeln bestreuen.
 >
 > Warm oder bei Zimmertemperatur servieren.
->
-> Nach Wunsch griechischen Joghurt dazu servieren.
 
-Passende Begleitung: Gurkenjoghurt (Tsatsiki).
+Passende Begleitung: Griechischer Joghurt oder Gurkenjoghurt (Tsatsiki).

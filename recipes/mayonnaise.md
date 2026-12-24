@@ -16,8 +16,6 @@ tags: [grundrezept, vegetarisch]
 
 ## Zubereitung
 
-> Eigelb und Eiweiß in ein hohes, schmales Gefäß schlagen, Senf, Zitronensaft, Salz und Pfeffer hinzugeben.\
-> Jetzt das gesamte Öl einfüllen.
+> Ei in ein hohes, schmales Gefäß schlagen. Senf, Zitronensaft, Salz und Pfeffer zugeben. 150 ml neutrales Öl darübergießen.
 >
-> Den Stabmixer auf den Boden des Gefäßes stellen. Das Gefäß leicht schräg stellen um die verbleibende Luft unter dem Mixer entweichen zu lassen und dann einschalten. Einige Zeit dort emulgieren lassen.\
-> Wenn die Mayonnaise unten nicht mehr dicker wird, kann der Stabmixer sehr langsam nach oben gezogen werden, um das restliche Öl unterzumixen.
+> Den Stabmixer auf den Boden des Gefäßes stellen. Das Gefäß leicht schräg halten, um die verbleibende Luft unter dem Mixer entweichen zu lassen. Stabmixer einschalten. Sobald die Mayonnaise am Boden dick wird, den Stabmixer langsam nach oben ziehen, bis das gesamte Öl eingearbeitet ist.

@@ -19,11 +19,11 @@ tags: [asiatisch, frittiert, vegetarisch]
 
 ## Zubereitung
 
-> Mehl in eine Schüssel sieben. Salz, Kreuzkümmel, Hefe dazu und trocken mischen.\
-> 80 ml lauwarmes Wasser, 1 EL Joghurt und 1 EL Olivenöl hinzugeben. Gut durchkneten und 15-20 min. warmstellen.
+> Mehl in eine Schüssel sieben. Mit Salz, Kreuzkümmel und Trockenhefe mischen.\
+> 80 ml lauwarmes Wasser, 1 EL Joghurt und 1 EL Olivenöl hinzugeben. Gut durchkneten und 15–20 Minuten an einem warmen Ort gehen lassen.
 >
-> Teig nochmal kurz durchkneten und 8 kleine Fladen ausrollen. Kurz gehen lassen bis das Öl zum Frittieren heiß ist.
+> Teig kurz durchkneten, in 8 Stücke teilen und zu dünnen Fladen ausrollen. Gehen lassen, während das Frittieröl heiß wird.
 >
-> In heißem Öl ausbacken.
+> Fladen nacheinander im heißen Öl von beiden Seiten goldbraun ausbacken und abtropfen lassen.
 
 Passt zu: [Dal Makhani](dal-makhani.md).

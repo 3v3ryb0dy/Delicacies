@@ -10,8 +10,7 @@ wip: true
 
 ## Tipp
 
-> Nur kurz pürieren, damit die Kartoffeln nicht klebrig werden. Eine Kartoffelpresse oder Passiermühle ist eine schonende Alternative. Rosmarin frühzeitig herausnehmen und Senf erst abseits der Hitze einrühren.\
-> Nach Belieben mit kleinen Roggenbrotcroutons oder etwas Schnittlauch garnieren.
+> Nur kurz pürieren, damit die Kartoffeln nicht klebrig werden. Eine Kartoffelpresse oder Passiermühle ist eine schonende Alternative. Rosmarin frühzeitig herausnehmen und Senf erst abseits der Hitze einrühren.
 
 ## Zutaten
 
@@ -37,4 +36,4 @@ wip: true
 >
 > Rosmarinzweig spätestens jetzt entfernen. 100 ml Schlagsahne zugeben und kurz erwärmen. Nur so lange wie nötig glatt pürieren. Bei Bedarf mit zusätzlicher heißer Brühe verdünnen.
 >
-> Topf vom Herd nehmen. 20 g mittelscharfen Senf, 10 g Dijon-Senf und die restlichen 15 g kalte Butter einrühren. Mit Salz und weißem Pfeffer abschmecken. Nach Bedarf zunächst ½ TL Weißweinessig zugeben. Nicht mehr sprudelnd kochen.
+> Topf vom Herd nehmen. 20 g mittelscharfen Senf, 10 g Dijon-Senf und die restlichen 15 g kalte Butter einrühren. Mit Salz und weißem Pfeffer abschmecken. Nach Bedarf zunächst ½ TL Weißweinessig zugeben. Nicht mehr sprudelnd kochen. Nach Belieben mit Roggenbrotcroutons oder Schnittlauch garnieren.

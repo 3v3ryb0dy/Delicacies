@@ -15,10 +15,29 @@ When asked to add a recipe, complete the whole workflow:
    match the file on disk.
 4. Save the exact prompt actually submitted, together with its slug and alt text, in
    [`recipe-image-prompts.json`](recipe-image-prompts.json).
-5. Run `npm run check` and `npm run build`. The build generates the root `README.md` automatically; never edit its
+5. Complete the [editorial review](#editorial-review). Run `npm run readme` before `npm run ci` (check and build). The build generates the root `README.md` automatically; never edit its
    recipe count or list by hand. `npm run check` fails on a recipe without `## Zutaten` or `## Zubereitung`, an
    unknown category or subcategory, a missing image and an unresolvable pairing link; `npm run build` then checks the
    built HTML (links, anchors, duplicate ids, nested anchors) and the Pagefind index.
+
+## Editorial review
+
+Review the changed content against the supplied recipe and read each changed method in cooking order.
+The automated checks cannot judge quantities, cooking technique or taste.
+
+- **Ingredients.** Compare every source row with the list, including ranges, units, optionality and fresh or dried forms.
+  Use the same names throughout. Trace each ingredient into the method and every addition back to the list.
+  Sum split additions and check the amounts repeated in the instructions against the rules under [Writing recipes](#writing-recipes).
+- **Structure and detail.** Match component names and order across ingredients and every method.
+  Keep a simple mixture in one paragraph. Start a new paragraph when the cooking stage changes.
+  Check that a cook can finish the dish without guessing when to add an ingredient, stop cooking or assemble it.
+  Keep supplied times, temperatures and sensory cues. Remove repeated actions and filler.
+- **Passt dazu.** Preserve supplied combinations. Open each linked recipe and verify its identity and role in the meal.
+  Use a final unquoted line such as `Passende Beilagen: [Bhatura](bhatura.md).` only when the target exists
+  and makes sense served alongside the dish. Use plain text for dishes outside the collection.
+  Omit the line if there is no useful pairing.
+- **Photo.** Compare the visible proportions, cuts and texture with the finished recipe.
+  For example, 1 EL fresh chives should be more prominent than ½ TL dried dill.
 
 ## Local hooks
 

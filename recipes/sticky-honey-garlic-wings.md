@@ -39,11 +39,11 @@ tags: [fleisch, hähnchen, asiatisch]
 
 ### Marinade
 
-> Wings trocken tupfen. Alle Zutaten der Marinade verrühren und gründlich mit den Wings vermischen. Abgedeckt 30 Minuten bis 4 Stunden im Kühlschrank marinieren lassen. Ideal sind etwa 2 Stunden.
+> Wings trocken tupfen. Die übrigen Zutaten der Marinade verrühren und gründlich mit den Wings vermischen. Abgedeckt 30 Minuten bis 4 Stunden im Kühlschrank marinieren lassen. Ideal sind etwa 2 Stunden.
 >
 > Airfryer auf 195 °C vorheizen. Wings aus der Marinade nehmen und überschüssige Flüssigkeit abtropfen lassen. Einlagig mit etwas Abstand in den Korb legen. Bei Bedarf in mehreren Durchgängen garen.
 >
-> Bei 195 °C 20 Minuten garen. Nach 10 Minuten wenden. Währenddessen die Glasur wie im nächsten Abschnitt zubereiten.
+> Bei 195 °C 20 Minuten garen. Nach 10 Minuten wenden.
 
 ### Sticky-Glasur
 

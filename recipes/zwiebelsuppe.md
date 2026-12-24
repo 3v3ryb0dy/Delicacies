@@ -47,4 +47,4 @@ note: Französische Zwiebelsuppe mit langsam karamellisierten Zwiebeln, Weißwei
 
 > Baguettescheiben in etwas Olivenöl auf beiden Seiten goldbraun und knusprig rösten. Den Ofengrill vorheizen.
 >
-> Die heiße Suppe auf sechs ofenfeste Suppenschalen verteilen und diese auf ein Backblech stellen. Je 1–2 Scheiben Baguette auf die Suppe legen und den geriebenen Käse darauf verteilen. Unter dem Ofengrill etwa 3–5 Minuten gratinieren, bis der Käse geschmolzen und goldbraun ist.
+> Die heiße Suppe auf sechs ofenfeste Suppenschalen verteilen und diese auf ein Backblech stellen. Je 1–2 Scheiben Baguette auf die Suppe legen und insgesamt ca. 120 g geriebenen Gruyère oder Comté darauf verteilen. Unter dem Ofengrill etwa 3–5 Minuten gratinieren, bis der Käse geschmolzen und goldbraun ist.

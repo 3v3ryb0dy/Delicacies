@@ -29,7 +29,7 @@ servings: 5 Stück
 
 ### Teig
 
-> Hefe und Zucker in 85 ml Wasser und Milch auflösen. 250 g Weizenmehl (Type 405), 4 g Salz und 40 ml Öl zugeben und etwa 8 Minuten zu einem glatten, weichen Teig kneten.
+> Hefe und Zucker in 85 ml Wasser und 50 ml Milch auflösen. 250 g Weizenmehl (Type 405), 4 g Salz und 40 ml Öl zugeben und etwa 8 Minuten zu einem glatten, weichen Teig kneten.
 >
 > Abgedeckt etwa 60 Minuten gehen lassen, bis der Teig deutlich aufgegangen ist.
 >
@@ -38,7 +38,7 @@ servings: 5 Stück
 
 ### Sesamkruste
 
-> Während der Teig geht, 90 g Sesam in einer trockenen Pfanne goldgelb rösten und abkühlen lassen. Sirup mit 35 ml Wasser verrühren.
+> Während der Teig geht, 90 g Sesam in einer trockenen Pfanne goldgelb rösten und abkühlen lassen. 35 g Traubensirup oder Zuckerrübensirup mit 35 ml Wasser verrühren.
 >
 > Ringe zuerst im Sirupwasser wenden, anschließend großzügig im Sesam wälzen.\
 > Auf ein Backblech legen und nochmals 15–20 Minuten gehen lassen.
