@@ -38,8 +38,7 @@ note: Zubereitungszeit ca. 4–5 Stunden.
 >
 > 40 g Schmalz in einem schweren Schmortopf erhitzen. Zwiebeln zugeben und bei mittlerer bis niedriger Hitze etwa 25–30 Minuten goldbraun schmoren. Bei Bedarf länger rösten. Regelmäßig umrühren.
 >
-> 2 EL Tomatenmark zugeben und 1–2 Minuten mitrösten.
->
+> 2 EL Tomatenmark zugeben und 1–2 Minuten mitrösten.\
 > Topf kurz von der Hitze nehmen. 3 EL edelsüßes Paprikapulver und ½ TL rosenscharfes Paprikapulver einrühren. Sofort mit 1 EL Essig und 150 ml Wasser ablöschen, damit das Paprikapulver nicht verbrennt und bitter wird.
 >
 > Knoblauch, Kümmel, 2 TL Majoran und nach Wunsch ½ TL Zitronenschale unterrühren.

@@ -35,7 +35,9 @@ note: Nach King Arthur Baking.
 
 > Backofen auf 175 °C Ober-/Unterhitze vorheizen. Eine runde Form mit 23 cm Durchmesser und mindestens 5 cm Höhe leicht einölen.
 >
-> Mehl, Zucker, Backkakao, Salz und Natron mischen. N.B. ½ TL Espressopulver zugeben. Wasser, Öl, Essig und Vanilleextrakt in einer zweiten Schüssel verrühren. Zu den trockenen Zutaten geben und kurz zu einem gleichmäßigen Teig verrühren.
+> Mehl, Zucker, Backkakao, Salz und Natron mischen. N.B. ½ TL Espressopulver zugeben.
+>
+> Wasser, Öl, Essig und Vanilleextrakt in einer zweiten Schüssel verrühren. Zu den trockenen Zutaten geben und kurz zu einem gleichmäßigen Teig verrühren.
 >
 > Teig in die Form geben und 30–35 Minuten backen. Ab 30 Minuten mit einem Holzstäbchen prüfen. Es soll sauber oder mit wenigen feuchten Krümeln herauskommen. In der Form abkühlen lassen.
 

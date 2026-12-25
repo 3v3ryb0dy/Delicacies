@@ -50,8 +50,7 @@ note: Thailändische Variante nach Nagi Maehashi, RecipeTin Eats. Zubereitungsze
 
 ### Mariniertes Hähnchen
 
-> Das Fleisch der Hähnchenoberkeulen in etwa 2 cm große Stücke schneiden.
->
+> Das Fleisch der Hähnchenoberkeulen in etwa 2 cm große Stücke schneiden.\
 > Den Doseninhalt gut verrühren. Davon 60 ml Kokosmilch mit Currypulver, 2 TL roter Thai-Currypaste, 1 TL Zucker und ½ TL Salz verrühren. Das Fleisch untermischen und abgedeckt im Kühlschrank mindestens 20 Minuten, besser 3 Stunden oder über Nacht marinieren.
 
 ### Erdnusssauce

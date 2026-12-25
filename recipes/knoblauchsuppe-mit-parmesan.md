@@ -35,9 +35,8 @@ note: Nach Bon Appétit, Roasted Garlic Soup with Parmesan Cheese. Mit Gemüsebr
 >
 > Knoblauch etwas abkühlen lassen und das weiche Innere aus den Schalen drücken. Die übrigen etwa 18 Knoblauchzehen schälen.
 >
-> Zwiebeln fein würfeln. 30 g Butter in einem Topf schmelzen. Zwiebeln zusammen mit 1½ TL Thymian bei mittlerer Hitze etwa 6–8 Minuten weich dünsten, ohne sie stark zu bräunen.
->
-> Gerösteten Knoblauch und die geschälten Knoblauchzehen zugeben und etwa 2 Minuten mitdünsten.
+> Zwiebeln fein würfeln. 30 g Butter in einem Topf schmelzen. Zwiebeln zusammen mit 1½ TL Thymian bei mittlerer Hitze etwa 6–8 Minuten weich dünsten, ohne sie stark zu bräunen.\
+> Geröstetes Knoblauchmus und die geschälten Zehen zugeben und etwa 2 Minuten mitdünsten.
 >
 > 850 ml Gemüsebrühe angießen. Etwa 20 Minuten sanft köcheln lassen, bis auch die zuvor rohen Knoblauchzehen vollständig weich sind.
 >

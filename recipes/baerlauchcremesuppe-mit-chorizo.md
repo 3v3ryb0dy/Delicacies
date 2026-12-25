@@ -40,7 +40,6 @@ note: Zubereitungszeit ca. 30 Minuten.
 ### Bärlauchcremesuppe
 
 > Kartoffeln schälen und in kleine Würfel schneiden. Schalotte fein würfeln.
->
 > 150 g Bärlauch gründlich waschen, trocken tupfen und grob schneiden.
 >
 > 30 g Butter in einem großen Topf bei mittlerer Hitze schmelzen. Schalotte darin 2–3 Minuten glasig anschwitzen. Kartoffeln zugeben und etwa 1 Minute mit anschwitzen.
@@ -54,7 +53,6 @@ note: Zubereitungszeit ca. 30 Minuten.
 ### Chorizo und Croûtons
 
 > Während die Kartoffeln garen, 80 g Chorizo dulce in kleine Würfel oder dünne Halbmonde schneiden. In einer Pfanne ohne zusätzliches Fett bei mittlerer Hitze knusprig ausbraten.
->
 > Chorizo mit einer Schaumkelle herausnehmen und auf Küchenpapier abtropfen lassen. Einige Tropfen des roten Chorizoöls zum Anrichten beiseitestellen.
 >
 > 80 g Sauerteigbrot oder Baguette in etwa 1 cm große Würfel schneiden. Im übrigen Chorizoöl rundherum goldbraun und knusprig rösten. Falls das Fett nicht reicht, 1 EL Olivenöl zugeben.

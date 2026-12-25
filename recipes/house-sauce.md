@@ -28,7 +28,6 @@ note: Nach Lindsay Ostrom, Pinch of Yum.
 ## Zubereitung
 
 > Schalotte sehr fein hacken oder reiben. Alternativ eine Knoblauchzehe fein reiben.
->
 > Mit Mayonnaise, Ketchup, Meerrettich, Worcestersauce, Sriracha und Paprikapulver verrühren. Mit Salz abschmecken.
 
 Passende Brötchen: [Burger Buns](burger-buns.md).

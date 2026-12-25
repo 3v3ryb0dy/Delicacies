@@ -40,7 +40,6 @@ ingredientTips: [zitrusschale-abreiben]
 ### Malfatti
 
 > 450 g TK-Blattspinat in der Mikrowelle oder im Topf bei niedriger Hitze auftauen.
->
 > Währenddessen 500 g Ricotta in ein Sieb geben und abtropfen lassen.
 >
 > Spinat etwas abkühlen lassen und anschließend portionsweise mit den Händen oder in einem sauberen Küchentuch sehr gründlich ausdrücken. Den ausgedrückten Spinat grob bis mittelfein hacken.
@@ -49,8 +48,7 @@ ingredientTips: [zitrusschale-abreiben]
 >
 > Einen großen Topf mit Salzwasser aufkochen und anschließend die Temperatur reduzieren. Das Wasser soll nur noch sanft sieden.
 >
-> Einen gehäuften Esslöffel der Masse abnehmen und mit einem zweiten Löffel direkt ins Wasser schieben. Der Test-Malfatto darf unregelmäßig geformt sein. Etwa 3–4 Minuten ziehen lassen.
->
+> Einen gehäuften Esslöffel der Masse abnehmen und mit einem zweiten Löffel direkt ins Wasser schieben. Der Test-Malfatto darf unregelmäßig geformt sein. Etwa 3–4 Minuten ziehen lassen.\
 > Fällt der Test-Malfatto auseinander, zunächst 10 g Mehl unterrühren und erneut testen.
 >
 > Nur bei Bedarf weitere 10 g Mehl zugeben. Den gegarten Test-Malfatto probieren und die restliche Masse bei Bedarf nachwürzen.

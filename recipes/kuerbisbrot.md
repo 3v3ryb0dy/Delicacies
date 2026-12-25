@@ -26,7 +26,6 @@ note: Familienrezept von Hannelore. Etwa die halbe Menge für eine Kastenform.
 > 1000 g Mehl, die restlichen 100 g Zucker, Vanillezucker, Trockenhefe und Salz in einer Schüssel mischen. Kürbismus zugeben und zuletzt die flüssige Margarine einarbeiten.
 >
 > Gründlich durchkneten. Bei Bedarf etwas Mehl zugeben, bis der Teig nicht mehr klebt.
->
 > An einem warmen Ort etwa 1 Stunde ruhen lassen.
 >
 > Den Teig nochmals durchkneten und halbieren. Jeweils die Seiten nacheinander zur Mitte einschlagen und den Teig zu einem Laib aufrollen.

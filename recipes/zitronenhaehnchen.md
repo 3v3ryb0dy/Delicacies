@@ -6,7 +6,7 @@ imageAlt: Gebratene Hähnchenbrust in Zitronensauce mit Kreuzkümmel, Frühlings
 servings: 4 Portionen
 tags: [fleisch, hähnchen]
 wip: true
-note: Nach Ottolenghi Test Kitchen, Extra Good Things.
+note: Nach Ottolenghi Test Kitchen, Extra Good Things. Ca. 20 Minuten Vorbereitung und 1 Stunde 20 Minuten Garzeit einplanen.
 ---
 
 ## Tipp
@@ -52,8 +52,6 @@ note: Nach Ottolenghi Test Kitchen, Extra Good Things.
 
 ### Salzzitronenpaste
 
-> Ca. 20 Minuten Vorbereitung und 1 Stunde 20 Minuten Garzeit einplanen.
->
 > Zitronenenden großzügig abschneiden. Zitrone in ca. 5 mm dicke Scheiben schneiden und die Kerne entfernen. Mit 60 ml Zitronensaft und 2 TL Meersalzflocken in einen kleinen Topf mit Deckel geben.
 >
 > Bei mittelhoher Hitze zum Köcheln bringen. Hitze reduzieren und zugedeckt bei mittlerer bis kleiner Hitze 12–14 Minuten garen, bis die Schale glasig und die Flüssigkeit etwa auf die Hälfte reduziert ist.\

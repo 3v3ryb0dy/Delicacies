@@ -66,7 +66,6 @@ note: Nach Yotam Ottolenghi, Plenty.
 > Ofentemperatur auf 160 °C Ober-/Unterhitze reduzieren und die Tarte 35–45 Minuten backen, bis die Füllung gestockt und die Oberfläche goldbraun ist.
 >
 > Etwas abkühlen lassen, aus der Form nehmen und mit Thymian garnieren.
->
 > Warm servieren. Die Tarte lässt sich gut wieder aufwärmen.
 
 Passende Begleitung: Knackiger Blattsalat mit [Balsamico-Honig-Dressing](balsamico-honig-dressing.md).

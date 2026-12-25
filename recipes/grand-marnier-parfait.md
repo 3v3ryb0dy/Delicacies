@@ -27,5 +27,6 @@ note: Nach Swissmilk. Das Parfait lässt sich bis zu einer Woche im Voraus zuber
 >
 > 100 ml Grand Marnier oder Orangensaft mit dem Schneebesen einrühren. 360 ml Schlagsahne steif schlagen und in zwei Portionen vorsichtig mit dem Schneebesen unterziehen.
 >
-> Die Masse bis etwa 1 cm über den Rand in die vorbereiteten Förmchen füllen und 6–7 Stunden tiefkühlen.\
+> Die Masse bis etwa 1 cm über den Rand in die vorbereiteten Förmchen füllen und 6–7 Stunden tiefkühlen.
+>
 > Die Förmchen 20 Minuten vor dem Servieren aus dem Tiefkühler nehmen. Die Manschetten abziehen und die Parfaits mit insgesamt 2 EL Kakaopulver bestäuben.

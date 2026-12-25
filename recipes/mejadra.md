@@ -59,7 +59,6 @@ ingredientTips: [reis-waschen]
 > Vom Herd nehmen. Ein sauberes Küchentuch über den Topf legen, mit dem Deckel verschließen und weitere 10 Minuten ruhen lassen.
 >
 > Die Hälfte der Röstzwiebeln vorsichtig mit einer Gabel unter Reis und Linsen heben. Mit den restlichen Zwiebeln bestreuen.
->
 > Warm oder bei Zimmertemperatur servieren.
 
 Passende Begleitung: Griechischer Joghurt oder Gurkenjoghurt (Tsatsiki).

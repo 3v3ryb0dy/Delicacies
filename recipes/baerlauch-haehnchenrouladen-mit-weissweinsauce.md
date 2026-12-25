@@ -61,12 +61,10 @@ ingredientTips: [zitrusschale-abreiben]
 >
 > Mit 200 ml Weißwein ablöschen und den Bratensatz lösen. Wein bei kräftiger Hitze auf etwa ein Drittel einkochen.
 >
-> 300 ml Hühnerfond zugießen und weitere 5–7 Minuten einkochen lassen.
->
+> 300 ml Hühnerfond zugießen und weitere 5–7 Minuten einkochen lassen.\
 > 200 ml Schlagsahne zugießen und bei mittlerer Hitze 3–5 Minuten köcheln lassen, bis die Sauce cremig wird.
 >
-> 20 g Bärlauch waschen, trocken tupfen und sehr fein schneiden. Pfanne vom Herd nehmen. 1 TL Dijon-Senf, Bärlauch und zunächst 2 TL Zitronensaft einrühren.
->
+> 20 g Bärlauch waschen, trocken tupfen und sehr fein schneiden. Pfanne vom Herd nehmen. 1 TL Dijon-Senf, Bärlauch und zunächst 2 TL Zitronensaft einrühren.\
 > 20 g kalte Butter einrühren, bis die Sauce glänzt und leicht bindet. Mit Salz, schwarzem Pfeffer und bei Bedarf dem übrigen 1 TL Zitronensaft abschmecken.
 >
 > Eventuelle Zahnstocher entfernen. Rouladen ganz oder schräg in dicke Scheiben geschnitten mit der Weißweinsauce servieren.

@@ -36,20 +36,17 @@ note: Familienrezept. Zubereitungszeit ca. 50 Minuten plus mehrere Stunden Ziehz
 >
 > Zwiebeln fein würfeln. Paprika in kurze Streifen und Gewürzgurken in kleine Würfel schneiden. Knoblauch fein hacken oder reiben.
 >
-> 200 g Schinkenspeck in einem großen Topf bei mittlerer bis hoher Hitze auslassen.
->
+> 200 g Schinkenspeck in einem großen Topf bei mittlerer bis hoher Hitze auslassen.\
 > Jagdwurst und Geflügelwurst zugeben und einige Minuten kräftig anbraten, bis sie stellenweise Farbe bekommen. Salami zugeben und nur kurz mitbraten.
 >
 > Zwiebeln zugeben und bei mittlerer Hitze etwa 5 Minuten glasig und weich werden lassen. Paprika zugeben und weitere 5 Minuten mitbraten.
 >
 > 150 g Tomatenmark einrühren und etwa 2 Minuten mitrösten. Knoblauch zugeben und nur kurz unterrühren.
 >
-> Gewürzgurken, zunächst 100 ml Gurkensud, 1 TL Sambal Oelek, 1 TL Senf und 1 Lorbeerblatt zugeben.
->
+> Gewürzgurken, zunächst 100 ml Gurkensud, 1 TL Sambal Oelek, 1 TL Senf und 1 Lorbeerblatt zugeben.\
 > 1000 ml Fleischbrühe angießen und alles etwa 20 Minuten sanft köcheln lassen.
 >
-> Falls die Soljanka zu dick ist, bis zu 250 ml weitere Fleischbrühe ergänzen.
->
+> Falls die Soljanka zu dick ist, bis zu 250 ml weitere Fleischbrühe ergänzen.\
 > Lorbeerblatt entfernen. Mit schwarzem Pfeffer abschmecken. Nach Geschmack noch bis zu 50 ml Gurkensud und bis zu 1 TL Sambal Oelek zugeben. Erst zum Schluss prüfen, ob zusätzliches Salz nötig ist.
 >
 > Soljanka auf mehrere flache Behälter verteilen und innerhalb weniger Stunden auf unter 7 °C abkühlen. Mehrere Stunden, am besten über Nacht, zugedeckt im Kühlschrank durchziehen lassen.

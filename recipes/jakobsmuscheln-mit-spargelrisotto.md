@@ -51,12 +51,10 @@ ingredientTips: [reis-waschen, zitrusschale-abreiben]
 
 ### Spargelrisotto
 
-> Ca. 500–600 ml Fond erhitzen und warm halten.
+> Ca. 500–600 ml Fond erhitzen und warm halten.\
+> Vom Spargel die holzigen Enden entfernen. Spitzen abschneiden und die Stangen in 2–3 cm große Stücke schneiden.
 >
-> Holzige Spargelenden entfernen. Spitzen abschneiden und die Stangen in 2–3 cm große Stücke schneiden.
->
-> Etwas Butter in einer Edelstahlpfanne bei niedriger bis mittlerer Hitze zerlassen. Spargel darin unter gelegentlichem Wenden bissfest braten. Zum Schluss mit 1 Prise Zucker, Salz, Pfeffer und 1 Spritzer Zitronensaft würzen.
->
+> Etwas Butter in einer Edelstahlpfanne bei niedriger bis mittlerer Hitze zerlassen. Spargel darin unter gelegentlichem Wenden bissfest braten. Zum Schluss mit 1 Prise Zucker, Salz, Pfeffer und 1 Spritzer Zitronensaft würzen.\
 > Herausnehmen und einige Spitzen zum Anrichten beiseitelegen. Pfanne auswischen und für die Jakobsmuscheln aufheben.
 >
 > 1 EL Olivenöl und 15 g Butter in einem breiten Topf erhitzen. Schalotte bei mittlerer Hitze 2–3 Minuten glasig dünsten, ohne sie zu bräunen. 150 g ungewaschenen Reis zugeben und 1–2 Minuten anschwitzen. Mit 80 ml Weißwein ablöschen und fast vollständig einkochen lassen.
@@ -70,7 +68,6 @@ ingredientTips: [reis-waschen, zitrusschale-abreiben]
 > Während das Risotto gart, Jakobsmuscheln gründlich trocken tupfen und bis zum Braten ungesalzen kalt stellen.
 >
 > Edelstahlpfanne kräftig erhitzen und 1 EL neutrales Öl hineingeben. Jakobsmuscheln erst unmittelbar vor dem Braten leicht salzen. Mit ausreichend Abstand in die Pfanne setzen und auf der ersten Seite 2–3 Minuten ungestört braten, bis sich eine goldbraune Kruste gebildet hat.
->
 > Wenden und auf der zweiten Seite weitere 45–90 Sekunden braten. Leicht pfeffern und sofort herausnehmen.
 
 ### Braune Kapernbutter

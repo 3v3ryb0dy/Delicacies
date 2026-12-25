@@ -34,7 +34,8 @@ tags: [ofen, deutsch, vegetarisch, familienrezept]
 
 > Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Backform gut einfetten und optional mit Semmelbröseln ausstreuen.
 >
-> Eier, Zucker und Öl schaumig schlagen.\
+> Eier, Zucker und Öl schaumig schlagen.
+>
 > 3 Tassen Mehl sieben und mit Backpulver, 1 Prise Salz und abgeriebener Zitronenschale hinzugeben. Alles gut einarbeiten.\
 > Zum Schluss 1 Tasse Selterswasser unterrühren. Nach Belieben Rosinen hinzugeben.
 >
@@ -44,6 +45,5 @@ tags: [ofen, deutsch, vegetarisch, familienrezept]
 
 ### Glasur
 
-> Den Kuchen abkühlen lassen. Puderzucker, Zitronensaft und zerlassenes Kokosfett zu einem Guss verrühren und den Kuchen damit überziehen.
->
+> Den Kuchen abkühlen lassen. Puderzucker, Zitronensaft und zerlassenes Kokosfett zu einem Guss verrühren und den Kuchen damit überziehen.\
 > Alternativ den Kuchen mit Puderzucker bestreuen.

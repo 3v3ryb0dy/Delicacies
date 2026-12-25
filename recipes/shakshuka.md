@@ -36,7 +36,6 @@ note: Nach Yotam Ottolenghi und Sami Tamimi, Jerusalem.
 > Bei kleiner Hitze 8–10 Minuten sanft garen, bis das Eiweiß gestockt, die Eigelbe aber noch flüssig sind. Für schnelleres Stocken kann die Pfanne abgedeckt werden.
 >
 > Vom Herd nehmen und einige Minuten ruhen lassen.
->
 > Mit 120 g Labneh oder dickflüssigem Joghurt servieren.
 
 Passendes Brot: Weißbrot oder Fladenbrot.

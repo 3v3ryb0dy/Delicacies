@@ -31,7 +31,6 @@ note: Nach Sylvia Fountaine, Feasting at Home.
 > Zwiebel, Knoblauch und Chili sehr fein hacken. Koriander und Petersilie waschen, gut trocken tupfen und mit einem scharfen Messer fein schneiden.
 >
 > Alles mit Oregano, Limettensaft, Essig, Olivenöl, Salz und Pfeffer in einer Schüssel verrühren. Nach Belieben geräuchertes Paprikapulver und Zitrusabrieb zugeben. Die Sauce soll eine erkennbare Kräuterstruktur behalten.
->
 > Abschmecken und bei Bedarf mit etwas zusätzlichem Olivenöl lockern.
 >
 > Reste verschlossen im Kühlschrank bis zu 4 Tage aufbewahren. Vor dem Servieren rechtzeitig herausnehmen und umrühren. Für längere Aufbewahrung portionsweise einfrieren.

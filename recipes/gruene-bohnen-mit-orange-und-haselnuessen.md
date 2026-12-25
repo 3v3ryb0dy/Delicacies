@@ -33,12 +33,10 @@ ingredientTips: [zitrusschale-abreiben]
 >
 > Die leicht abgekühlten Haselnüsse in einem Küchentuch aneinanderreiben, bis sich der Großteil der Schale löst. Anschließend grob hacken.
 >
-> Von der halben Bio-Orange die Schale sehr dünn abreiben oder mit einem Zestenreißer feine Streifen abziehen. Darauf achten, möglichst nichts von der bitteren weißen Schicht zu verwenden. Orange auspressen.
->
+> Von der halben Bio-Orange die Schale sehr dünn abreiben oder mit einem Zestenreißer feine Streifen abziehen. Darauf achten, möglichst nichts von der bitteren weißen Schicht zu verwenden. Orange auspressen.\
 > 10 g Schnittlauch fein schneiden. Knoblauch sehr fein reiben.
 >
 > Haselnussöl, Olivenöl, 1 EL Orangensaft und Knoblauch miteinander verrühren.
 >
 > Bohnen mit Orangenschale, Schnittlauch, Haselnüssen und Dressing vermengen.
->
 > Kräftig mit Meersalz und frisch gemahlenem Pfeffer abschmecken. Bei Zimmertemperatur oder noch leicht lauwarm servieren.

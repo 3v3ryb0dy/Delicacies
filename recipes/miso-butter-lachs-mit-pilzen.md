@@ -49,7 +49,6 @@ note: Nach Namiko Hirasawa Chen, Just One Cookbook. Zubereitungszeit ca. 30 Minu
 > Lachs auf die Hautseite wenden. Pilze rundherum in der Pfanne verteilen und weitere 5 Minuten braten. Die Filets bei Bedarf auch an den Seiten jeweils etwa 1 Minute braten.
 >
 > 30 g Butter zugeben und die Pilze kurz darin schwenken.
->
 > Die vorbereitete Misosauce zugießen. Hitze reduzieren und den Lachs etwa 1 Minute wiederholt mit der Sauce übergießen.
 >
 > Lachs herausnehmen, sobald er innen gerade eben gar und noch saftig ist. Pilze und Sauce bei Bedarf noch 1–2 Minuten sanft einkochen lassen, bis die Sauce leicht andickt. Darauf achten, dass sie nicht anbrennt.

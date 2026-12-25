@@ -37,25 +37,19 @@ note: Nach Marian Burros, The New York Times. Zubereitungszeit ca. 15 Minuten pl
 ### Teig
 
 > Backofen auf 175 °C Ober-/Unterhitze vorheizen.
->
 > Eine Springform mit etwa 22 cm Durchmesser am Boden mit Backpapier auslegen. Den Rand mit etwas Butter einfetten.
 >
 > 115 g weiche Butter und 150 g Zucker etwa 2–3 Minuten cremig schlagen.
->
 > Eier einzeln unterrühren.
 >
 > 120 g Mehl, 1 TL Backpulver und 1 Prise Salz miteinander vermischen und nur kurz unter die Butter-Ei-Masse rühren, bis kein trockenes Mehl mehr sichtbar ist.
->
 > Den relativ festen Teig gleichmäßig in der Springform verstreichen.
 
 ### Belag
 
 > Zwetschgen halbieren und entsteinen.
->
-> Zwetschgen dicht nebeneinander mit der Hautseite nach oben auf dem Teig verteilen. Sie müssen nicht in den Teig gedrückt werden.
->
+> Dicht nebeneinander mit der Hautseite nach oben auf dem Teig verteilen. Sie müssen nicht in den Teig gedrückt werden.\
 > Mit 1–2 TL Zitronensaft beträufeln.
->
 > 1 EL Zucker und 1 TL Zimt vermischen und gleichmäßig über die Zwetschgen streuen.
 >
 > Im vorgeheizten Ofen etwa 45–55 Minuten backen. Ein Holzstäbchen, das zwischen den Früchten in den Teig gesteckt wird, sollte ohne rohen Teig herauskommen.

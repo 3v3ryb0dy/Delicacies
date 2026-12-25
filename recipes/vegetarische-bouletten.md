@@ -36,7 +36,6 @@ tags: [vegetarisch]
 > Mit Pfeffer würzen und vorsichtig salzen. Käse und Sojasauce bringen bereits Salz mit.
 >
 > Die Masse 20–30 Minuten quellen lassen.
->
 > Anschließend kräftig durchmischen. Die Masse sollte weich, aber problemlos formbar sein.
 >
 > Mit feuchten Händen Bouletten formen und leicht flach drücken.

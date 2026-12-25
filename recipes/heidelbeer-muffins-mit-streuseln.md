@@ -45,7 +45,8 @@ ingredientTips: [zitrusschale-abreiben]
 
 > Backofen auf 170 °C Ober-/Unterhitze vorheizen. Ein Muffinblech mit Papierförmchen auslegen.
 >
-> Mehl, Backpulver und Salz gemeinsam sieben und beiseitestellen.\
+> Mehl, Backpulver und Salz gemeinsam sieben und beiseitestellen.
+>
 > 140 g Butter schmelzen und etwas abkühlen lassen. Eier, Zucker und die geschmolzene, nicht mehr heiße Butter leicht verquirlen. 380 ml Milch und Zitronenschale einrühren. Apfelwürfel und 200 g Heidelbeeren vorsichtig unterheben.
 >
 > Die trockenen Zutaten nur kurz und behutsam unterheben. Der Teig sollte etwas klumpig und ungleichmäßig bleiben. Nicht glatt rühren.

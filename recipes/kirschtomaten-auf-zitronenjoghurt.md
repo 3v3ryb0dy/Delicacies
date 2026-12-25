@@ -39,8 +39,7 @@ ingredientTips: [zitrusschale-abreiben]
 
 > Backofen auf 200 °C Umluft vorheizen.
 >
-> Von der Bio-Zitrone mit einem Sparschäler 3 dünne Schalenstreifen abschälen. Dabei möglichst wenig von der weißen Schicht mitnehmen. Die Zitrone für den Joghurt beiseitelegen.
->
+> Von der Bio-Zitrone mit einem Sparschäler 3 dünne Schalenstreifen abschälen. Dabei möglichst wenig von der weißen Schicht mitnehmen. Die Zitrone für den Joghurt beiseitelegen.\
 > Von 5 g Oregano 3 Zweige abnehmen. Die übrigen Blätter zum Servieren beiseitelegen.
 >
 > Kirschtomaten mit 3 EL Olivenöl, ¾ TL Kreuzkümmelsamen, ½ TL braunem Zucker, Knoblauch, Thymian, den 3 Oreganozweigen, Zitronenschalenstreifen, ½ TL Meersalzflocken und reichlich schwarzem Pfeffer vermengen.
@@ -53,8 +52,7 @@ ingredientTips: [zitrusschale-abreiben]
 
 > Während die Tomaten rösten, die restliche Schale der Zitrone fein abreiben. Den kalten Joghurt mit 1 TL Zitronenabrieb und ¼ TL Meersalzflocken verrühren. Bis zum Servieren kalt stellen.
 >
-> Den Joghurt auf einer Platte oder in einer flachen Schüssel verstreichen und in der Mitte eine Mulde formen. Die heißen Tomaten direkt aus dem Ofen mit Knoblauch, Kräutern und dem gesamten Bratensaft daraufgeben.
->
+> Den Joghurt auf einer Platte oder in einer flachen Schüssel verstreichen und in der Mitte eine Mulde formen. Die heißen Tomaten direkt aus dem Ofen mit Knoblauch, Kräutern und dem gesamten Bratensaft daraufgeben.\
 > Mit den übrigen Oreganoblättern und 1 TL Urfa-Chiliflocken (alternativ ½ TL normale Chiliflocken) bestreuen. Sofort mit Sauerteigbrot oder Focaccia servieren.
 
 Passende Beilage: [Rosmarin-Focaccia](rosmarin-focaccia.md).

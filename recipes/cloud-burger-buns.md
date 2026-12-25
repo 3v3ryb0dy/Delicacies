@@ -39,7 +39,6 @@ wip: true
 > Tangzhong mit 475 g Mehl, 180 g Milch, Eigelb, Zucker und Hefe vermischen. 3–4 Minuten langsam kneten.\
 > 10 g Salz hinzugeben und weitere 7–10 Minuten kneten. Falls der Teig noch recht fest ist, die zurückgehaltenen 20 g Milch nach und nach hinzugeben.\
 > 35 g weiche Butter portionsweise einkneten. Weitere 5–8 Minuten kneten, bis der Teig sehr glatt, elastisch und weich ist und den Fenstertest besteht.
->
 > Kein zusätzliches Mehl einkneten, nur weil der Teig klebt.
 >
 > Abgedeckt 60–90 Minuten bei warmer Raumtemperatur gehen lassen, bis der Teig deutlich aufgegangen ist.

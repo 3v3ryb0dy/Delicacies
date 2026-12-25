@@ -47,6 +47,8 @@ note: Eigene Restaurant-Adaption mit Sahne und roter Currypaste. Inspiriert von 
 >
 > Hähnchen und Kirschtomaten zugeben. Wieder sanft zum Köcheln bringen und je nach Dicke der Streifen etwa 3–5 Minuten gar ziehen lassen, bis das Hähnchen vollständig durchgegart ist.
 >
-> Topf vom Herd nehmen. Zitronengras, Galgant und Limettenblätter herausnehmen. Sie werden nicht mitgegessen. Zunächst 2 TL Fischsauce einrühren. 1 EL Limettensaft zugeben. Mit 1 TL Fischsauce und bei Bedarf noch 1 EL Limettensaft abschmecken.
+> Topf vom Herd nehmen. Zitronengras, Galgant und Limettenblätter herausnehmen. Sie werden nicht mitgegessen. Zunächst 2 TL Fischsauce einrühren. 1 EL Limettensaft zugeben.
+>
+> Mit 1 TL Fischsauce und bei Bedarf noch 1 EL Limettensaft abschmecken.
 >
 > Mit Frühlingszwiebeln, Koriander und Thai-Basilikum bestreuen. Nach Belieben etwas fein geschnittene frische Chili zugeben.

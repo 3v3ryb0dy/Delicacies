@@ -31,7 +31,6 @@ tags: [grundrezept, vegetarisch]
 >
 > Gewürzgurken sehr fein hacken. Zwiebel auf einer feinen Reibe reiben, sodass fast ein Püree entsteht.\
 > Gewürzgurken, Zwiebel, Gurkensud, Weißweinessig, Zucker, Knoblauchpulver, Paprikapulver und Pfeffer unter die Sauce rühren.
->
 > Mit Salz und bei Bedarf etwas Gurkensud abschmecken.
 >
 > Vor dem Servieren idealerweise 30 Minuten im Kühlschrank durchziehen lassen.
