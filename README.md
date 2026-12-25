@@ -133,7 +133,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Maracuja-Limetten-Dressing](recipes/maracuja-limetten-dressing.md)
 - [Marinade (Grillfleisch)](recipes/marinade.md)
 - [Mayonnaise](recipes/mayonnaise.md)
-- [Nước chấm](recipes/nuoc-cham.md) _(Ungetestet)_
+- [Nước chấm](recipes/nuoc-cham.md)
 - [Orangen-Ahorn-Sauce mit Whisky](recipes/orangen-ahorn-sauce-mit-whisky.md) _(Ungetestet)_
 - [Remoulade](recipes/remoulade.md)
 - [Romesco](recipes/romesco.md) _(Ungetestet)_

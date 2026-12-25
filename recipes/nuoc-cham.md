@@ -6,7 +6,6 @@ imageAlt: Dünnflüssige bernsteinfarbene Nước chấm mit fein gehacktem Knob
 servings: 1 kleine Schale
 source: https://thewoksoflife.com/nuoc-cham-vietnamese/
 tags: [asiatisch]
-wip: true
 note: Nach The Woks of Life, mit weniger Zucker und Reisessig sowie Sambal Oelek als Chili-Alternative.
 ---
 
