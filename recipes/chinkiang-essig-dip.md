@@ -1,6 +1,8 @@
 ---
 title: Chinkiang-Essig-Dip
 category: saucen
+image: images/chinkiang-essig-dip
+imageAlt: Dunkler Chinkiang-Essig-Dip mit fein geschnittener roter Chili in einer kleinen Schale
 servings: 1 kleine Schale
 source: https://thewoksoflife.com/spring-roll-dipping-sauce/
 tags: [asiatisch]
@@ -17,6 +19,6 @@ note: Inspiriert von der Essig-Empfehlung von The Woks of Life. Eigene Mischung 
 
 ## Zubereitung
 
-> Alle Zutaten verrühren, bis sich der Zucker aufgelöst hat.
+> Chinkiang-Essig, Sojasauce, Zucker und etwas fein geschnittene Chili oder Chili Crisp verrühren, bis sich der Zucker aufgelöst hat.
 
-Passende Begleitung: Frittierte Frühlingsrollen.
+Passende Begleitung: Frittierte Frühlingsrollen oder [japanische Gyoza](japanische-gyoza.md).

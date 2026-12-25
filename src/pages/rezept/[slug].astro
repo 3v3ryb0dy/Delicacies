@@ -1,4 +1,6 @@
 ---
+import { recipeVariants } from '../../lib/recipe-variants'
+import { images as photoRecords } from '../../../docs/recipe-image-prompts.json'
 import { getImage, Image } from 'astro:assets'
 import { ArrowLeft, Heart, Lightbulb, TestTubeDiagonal, UtensilsCrossed } from '@lucide/astro'
 import { getCollection } from 'astro:content'
@@ -20,7 +22,7 @@ import { parseIngredientBrands } from '../../lib/ingredient-brands'
 import { parsePairingLinks, parseRecipeBody } from '../../lib/recipe-body'
 import { recipeSearchFields } from '../../lib/recipe-search'
 import { withBase } from '../../lib/url'
-import { resolveRecipePhoto } from '../../lib/recipe-photo'
+import { resolveRecipePhoto, variantPhoto } from '../../lib/recipe-photo'
 import { buildRecipeStructuredData, serializeRecipeStructuredData } from '../../lib/recipe-seo'
 
 export async function getStaticPaths() {
@@ -37,6 +39,20 @@ const categoryTitle = categoryMeta?.title ?? entry.data.category
 const categoryShort = categoryMeta?.short ?? entry.data.category
 
 const body = parseRecipeBody(entry.body ?? '')
+const variants = recipeVariants(body)
+const views = variants.length
+  ? variants.map(({ label, body: view }, index) => {
+      const slug = entry.data.variantImages[index]
+      return {
+        label,
+        body: view,
+        slug,
+        photo: variantPhoto(slug),
+        alt: photoRecords.find((row) => row.slug === slug)!.alt,
+        source: entry.data.variantSources[index]
+      }
+    })
+  : [{ label: undefined, body, slug: entry.id, photo: image, alt: imageAlt?.trim() || title, source }]
 const searchFields = recipeSearchFields(entry.data, body, categoryShort)
 const ingredientTipRows = resolveIngredientTips(
   body.ingredients,
@@ -44,6 +60,7 @@ const ingredientTipRows = resolveIngredientTips(
   ingredientTips,
   `recipes/${entry.id}.md`
 )
+const tipsByGroup = new Map(body.ingredients.map((group, i) => [group.items, ingredientTipRows[i]]))
 const hasIngredientTips = ingredientTipRows.some((group) => group.some((tips) => tips.length > 0))
 // Short introductions need less space beside the photo; longer content can grow naturally.
 const compactHero = title.length <= 40 && !note && !source && body.tips.length === 0
@@ -63,7 +80,6 @@ const siblings = recipes
   .filter((other) => other.data.category === entry.data.category && other.id !== entry.id)
   .sort((a, b) => a.data.title.localeCompare(b.data.title, 'de'))
 
-const alt = imageAlt?.trim() || title
 const description = imageAlt?.trim() || `${title}: Zutaten und Zubereitung aus dem Kochbuch der Delikatessen.`
 const socialImage = image
   ? await getImage({
@@ -78,7 +94,7 @@ const previewImage = socialImage
       src: socialImage.src,
       width: Number(socialImage.attributes.width),
       height: Number(socialImage.attributes.height),
-      alt,
+      alt: views[0].alt,
       type: 'image/jpeg'
     }
   : undefined
@@ -90,7 +106,7 @@ const structuredData = buildRecipeStructuredData({
   category: categoryTitle,
   servings,
   preparationPending,
-  body
+  body: views[0].body
 })
 ---
 
@@ -188,13 +204,21 @@ const structuredData = buildRecipeStructuredData({
           {(note || source) && (
             <p class='mt-4 text-sm text-ink-soft print:mt-2'>
               {note}
-              {source && (
-                <>
-                  {' '}
-                  <a href={source} class='text-accent underline decoration-dotted underline-offset-4' rel='noreferrer'>
-                    Quelle
-                  </a>
-                </>
+              {views.map(
+                (view) =>
+                  view.source && (
+                    <>
+                      {' '}
+                      <a
+                        data-variant={view.label}
+                        hidden={view !== views[0]}
+                        href={view.source}
+                        class='text-accent underline decoration-dotted underline-offset-4'
+                        rel='noreferrer'>
+                        Quelle
+                      </a>
+                    </>
+                  )
               )}
             </p>
           )}
@@ -226,18 +250,25 @@ const structuredData = buildRecipeStructuredData({
         {image && (
           <div class='recipe-hero-photo print:overflow-hidden print:rounded-md'>
             <div class='recipe-hero-photo-image'>
-              <Image
-                src={image}
-                alt={alt}
-                width={1440}
-                height={1080}
-                widths={[480, 720, 960, 1440, 1920]}
-                quality={80}
-                sizes='(min-width: 1200px) calc(50vw + 150px), (min-width: 960px) 65vw, (min-width: 600px) calc(100vw - 64px), calc(100vw - 40px)'
-                loading='eager'
-                decoding='async'
-                class='aspect-4/3 w-full object-cover'
-              />
+              {views.map(
+                (view) =>
+                  view.photo && (
+                    <Image
+                      data-variant={view.label}
+                      hidden={view !== views[0]}
+                      src={view.photo}
+                      alt={view.alt}
+                      width={1440}
+                      height={1080}
+                      widths={[480, 720, 960, 1440, 1920]}
+                      quality={80}
+                      sizes='(min-width: 1200px) calc(50vw + 150px), (min-width: 960px) 65vw, (min-width: 600px) calc(100vw - 64px), calc(100vw - 40px)'
+                      loading={view === views[0] ? 'eager' : 'lazy'}
+                      decoding='async'
+                      class='aspect-4/3 w-full object-cover'
+                    />
+                  )
+              )}
             </div>
             {isFavorite && <FavoriteHandwrittenNote variant='detail' recipeId={entry.id} text={favoriteText} />}
           </div>
@@ -245,59 +276,88 @@ const structuredData = buildRecipeStructuredData({
       </header>
     </div>
 
-    <div class='mt-10 grid gap-12 lg:grid-cols-[minmax(0,21rem)_minmax(0,1fr)] lg:gap-16 print:mt-5 print:grid-cols-1 print:gap-6'>
+    {variants.length > 0 && (
+      <div class='mt-8 print:hidden' data-variant-selector data-pagefind-ignore hidden>
+        <div
+          role='group'
+          aria-label='Rezeptvariante'
+          class='inline-flex max-w-full flex-wrap gap-0.5 rounded-full border border-rule p-0.5'>
+          {views.map((view, i) => (
+            <button
+              type='button'
+              data-variant-button={view.label}
+              value={view.slug}
+              aria-controls={`zutaten-${i} zubereitung-variant-${i}`}
+              aria-pressed={i === 0 ? 'true' : 'false'}
+              class='focus-ring cursor-pointer rounded-full px-3 py-2 text-sm font-semibold text-ink-soft transition-colors hover:text-ink aria-pressed:bg-ink aria-pressed:text-paper'>
+              {view.label}
+            </button>
+          ))}
+        </div>
+      </div>
+    )}
+    <div
+      class:list={[
+        variants.length ? 'mt-5' : 'mt-10',
+        'grid gap-12 lg:grid-cols-[minmax(0,21rem)_minmax(0,1fr)] lg:gap-16 print:mt-5 print:grid-cols-1 print:gap-6'
+      ]}>
       <section class='lg:sticky lg:top-28 lg:self-start print:static' aria-labelledby='zutaten'>
         <h2 id='zutaten' class='font-display text-section font-semibold print:break-after-avoid'>
           Zutaten
         </h2>
-        <div
-          class:list={[
-            'mt-5 grid grid-cols-1 gap-7 print:mt-3 print:gap-x-10 print:gap-y-5',
-            body.ingredients.length > 1 && 'print:grid-cols-2'
-          ]}>
-          {body.ingredients.map((group, index) => (
-            <div class='break-inside-avoid'>
-              {group.title && (
-                <h3 class='mb-2.5 text-xs font-bold tracking-[0.14em] text-ink-soft uppercase print:mb-1.5 print:break-after-avoid'>
-                  {groupLabel(index, group.title, body.ingredients.length > 1)}
-                </h3>
-              )}
-              <ul
-                class:list={[
-                  'border-t border-rule/70 tabular-nums',
-                  body.ingredients.length === 1 && 'print:columns-2 print:gap-10 print:border-t-0'
-                ]}>
-                {group.items.map((item, itemIndex) => (
-                  <li class='break-inside-avoid border-b border-rule/50 py-2.5 text-base leading-snug text-ink print:py-1 print:text-[0.9rem]'>
-                    {parseIngredientBrands(item, brandRecommendations).map((segment) =>
-                      segment.brandId ? (
-                        <a
-                          href={withBase(`marken/#${segment.brandId}`)}
-                          class='focus-ring rounded-full text-accent underline decoration-dotted underline-offset-4 hover:text-ink'
-                          set:text={segment.text}
-                        />
-                      ) : (
-                        segment.text
-                      )
-                    )}
-                    {ingredientTipRows[index][itemIndex].length > 0 && (
-                      <IngredientTip tips={ingredientTipRows[index][itemIndex]} ingredient={item} />
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-          {body.ingredients.length === 0 && (
-            <p class='rounded-2xl border border-dashed border-rule px-5 py-6 text-sm text-ink-soft'>
-              Zutaten werden noch ergänzt.
-            </p>
-          )}
-        </div>
+        {views.map((view, i) => (
+          <div
+            data-variant={view.label}
+            id={view.label ? 'zutaten-' + i : undefined}
+            class:list={[
+              'mt-5 grid grid-cols-1 gap-7 print:mt-3 print:gap-x-10 print:gap-y-5',
+              view.body.ingredients.length > 1 && 'print:grid-cols-2'
+            ]}>
+            {view.body.ingredients.map((group, index) => (
+              <div class='break-inside-avoid'>
+                {group.title && (
+                  <h3 class='mb-2.5 text-xs font-bold tracking-[0.14em] text-ink-soft uppercase print:mb-1.5 print:break-after-avoid'>
+                    {groupLabel(index, group.title, view.body.ingredients.length > 1)}
+                  </h3>
+                )}
+                <ul
+                  class:list={[
+                    'border-t border-rule/70 tabular-nums',
+                    view.body.ingredients.length === 1 && 'print:columns-2 print:gap-10 print:border-t-0'
+                  ]}>
+                  {group.items.map((item, itemIndex) => (
+                    <li class='break-inside-avoid border-b border-rule/50 py-2.5 text-base leading-snug text-ink print:py-1 print:text-[0.9rem]'>
+                      {parseIngredientBrands(item, brandRecommendations).map((segment) =>
+                        segment.brandId ? (
+                          <a
+                            href={withBase(`marken/#${segment.brandId}`)}
+                            class='focus-ring rounded-full text-accent underline decoration-dotted underline-offset-4 hover:text-ink'
+                            set:text={segment.text}
+                          />
+                        ) : (
+                          segment.text
+                        )
+                      )}
+                      {tipsByGroup.get(group.items)![itemIndex].length > 0 && (
+                        <IngredientTip tips={tipsByGroup.get(group.items)![itemIndex]} ingredient={item} />
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+            {view.body.ingredients.length === 0 && (
+              <p class='rounded-2xl border border-dashed border-rule px-5 py-6 text-sm text-ink-soft'>
+                Zutaten werden noch ergänzt.
+              </p>
+            )}
+          </div>
+        ))}
       </section>
 
       <section aria-labelledby='zubereitung'>
         <RecipePreparation
+          variants={variants}
           ingredients={body.ingredients}
           normal={body.preparation}
           thermomix={body.thermomixPreparation}
@@ -377,6 +437,9 @@ const structuredData = buildRecipeStructuredData({
 
   <script>
     import '../../scripts/recipe-back'
+    import { initRecipeVariants } from '../../lib/recipe-variants'
+    const article = document.querySelector<HTMLElement>('article[data-pagefind-body]')
+    if (article) initRecipeVariants(article)
 
     const printButton = document.getElementById('rezept-drucken')
     printButton?.addEventListener('click', () => window.print())
@@ -384,6 +447,10 @@ const structuredData = buildRecipeStructuredData({
 </BaseLayout>
 
 <style>
+  :global([data-variant][hidden]) {
+    display: none !important;
+  }
+
   /* Masks blend into either theme without tinting the food itself. */
   @media screen {
     .recipe-hero-photo {

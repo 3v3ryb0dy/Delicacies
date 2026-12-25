@@ -1,3 +1,4 @@
+import { site } from '../../src/config/site.ts'
 /**
  * Small HTML checks used by `scripts/verify-built-site.mjs`.
  *
@@ -42,4 +43,18 @@ export function pageIds(html) {
 /** True for anything a browser resolves without touching this site. */
 export function isExternalUrl(url) {
   return /^[a-z][a-z0-9+.-]*:/i.test(url) || url.startsWith('//') || url.startsWith('data:')
+}
+
+/** Astro emits static redirects without explicit head tags. Check the destination
+ * and its variant rather than treating the redirect as a second recipe. */
+export function checkRecipeRedirect(html, target, recipe) {
+  const url = new URL(target, site)
+  const variant = url.searchParams.get('variante')
+  return Boolean(
+    recipe &&
+    variant &&
+    recipe.variantImages?.includes(variant) &&
+    html.includes(`<meta http-equiv="refresh" content="0;url=${target}">`) &&
+    html.includes('<meta name="robots" content="noindex">')
+  )
 }

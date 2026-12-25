@@ -1,4 +1,5 @@
 import { isDeepStrictEqual } from 'node:util'
+import { recipeVariants } from '../../src/lib/recipe-variants.ts'
 import { parseRecipeBody } from '../../src/lib/recipe-body.ts'
 import { categoryById } from '../../src/config/taxonomy.ts'
 
@@ -96,7 +97,8 @@ export function checkRecipeSeo({ html, recipe, canonical, inSitemap, assets }) {
     failures.push('JSON-LD image must be an absolute URL')
   }
 
-  const body = parseRecipeBody(recipe.body)
+  const parsed = parseRecipeBody(recipe.body)
+  const body = recipeVariants(parsed)[0]?.body ?? parsed
   const ingredients = body.ingredients.flatMap((group) => group.items)
   if (!ingredients.length || !isDeepStrictEqual(data.recipeIngredient, ingredients)) {
     failures.push('JSON-LD ingredients do not match recipe content')

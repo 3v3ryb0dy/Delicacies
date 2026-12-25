@@ -30,4 +30,4 @@ note: Nach The Woks of Life, mit weniger Zucker und Reisessig sowie Sambal Oelek
 >
 > Chili bei Verwendung fein hacken. Kurz vor dem Servieren 1 EL frisch gepressten Limettensaft, Knoblauch und Chili oder ca. ½ TL Sambal Oelek zugeben und verrühren.
 
-Passende Begleitung: Frittierte Frühlingsrollen, Sommerrollen oder Reisnudelsalat.
+Passende Begleitung: Frittierte Frühlingsrollen, Sommerrollen oder [Vietnamesischer Reisnudelsalat](bun-bo-nam-bo.md).

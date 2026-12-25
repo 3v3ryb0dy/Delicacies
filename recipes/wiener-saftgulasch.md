@@ -27,8 +27,7 @@ note: Zubereitungszeit ca. 4–5 Stunden.
 - 1 EL Apfel- oder Weißweinessig
 - n.B. ½ TL Bio-Zitronenschale (fein abgerieben)
 - 300–400 ml Wasser
-- Salz
-- schwarzer Pfeffer
+- Salz, schwarzer Pfeffer
 - n.B. Wasser (zum Nachgießen)
 
 ## Zubereitung

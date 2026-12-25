@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { duplicateIds, findNestedTags, isExternalUrl, pageIds } from './built-site.mjs'
+import { checkRecipeRedirect, duplicateIds, findNestedTags, isExternalUrl, pageIds } from './built-site.mjs'
 
 test('nested anchors and buttons are reported, siblings are not', () => {
   assert.equal(findNestedTags('<a href="#a"><a href="#b">x</a></a>', 'a').length, 1)
@@ -33,4 +33,14 @@ test('external urls are recognised', () => {
   for (const url of ['/rezept/pizza/', '#zutaten', 'rezept/pizza/']) {
     assert.equal(isExternalUrl(url), false, url)
   }
+})
+
+test('redirects must be noindex and point to a real variant', () => {
+  const target = '/rezept/salat/?variante=huhn'
+  const html = `<meta http-equiv="refresh" content="0;url=${target}"><meta name="robots" content="noindex">`
+  const recipe = { variantImages: ['rind', 'huhn'] }
+  assert.ok(checkRecipeRedirect(html, target, recipe))
+  assert.equal(checkRecipeRedirect(html, target, { variantImages: ['rind'] }), false)
+  assert.equal(checkRecipeRedirect(html.replace('noindex', 'index'), target, recipe), false)
+  assert.equal(checkRecipeRedirect(html, target + 'x', recipe), false)
 })

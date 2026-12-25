@@ -17,3 +17,9 @@ export function resolveRecipePhoto(image: ImageMetadata | string | undefined): I
   if (typeof image !== 'string') return image
   return resolveRecipeImage(image, photos) ?? image
 }
+
+export function variantPhoto(slug: string): ImageMetadata {
+  const photo = photos[`images/${slug}.webp`]
+  if (!photo) throw new Error(`Missing photo for variant ${slug}`)
+  return photo
+}

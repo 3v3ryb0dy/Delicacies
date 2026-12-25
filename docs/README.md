@@ -303,6 +303,25 @@ available in expandable sections beneath the ingredient. There is no saved
 selection or separate knowledge page. Shared guides and their controls are
 excluded from print and recipe search; recipe-specific tips remain included.
 
+## Recipe variants
+
+For a single recipe with alternative ingredients, prefix the corresponding component heading in
+both Zutaten and Zubereitung with the same button label, e.g. `### [Rind] Bún Bò Nam Bộ` and
+`### [Hähnchen] Bún Gà Nướng`. Unmarked components are shared. Keep each choice complete,
+including the marinating time and when to prepare the common components. Use at least two
+labels, in the same order in both sections. Use one preparation method for these recipes.
+
+List `variantImages` (unique photo slugs, first the recipe slug) and `variantSources` (source
+URLs) in button order in frontmatter. Keep the primary photo, alt and source in the normal
+fields. Follow the photo workflow for each variant, including its own WebP and prompt record.
+See `bun-bo-nam-bo.md` for the full example. The variant photo slug is its shareable
+`?variante=` value. Add redirects for merged recipe URLs in `src/config/recipe-redirects.ts`.
+
+The ingredient check runs separately per choice. Search covers all choices. The first is the
+default for structured data. The selector switches photo, source, ingredients, instructions,
+Merkzettel and print output together. Without JavaScript all ingredient lists and methods
+remain readable. Check each option and any legacy links in addition to the editorial review.
+
 ## Alternative preparation methods
 
 Keep one shared ingredient list and a complete normal method under `## Zubereitung`.

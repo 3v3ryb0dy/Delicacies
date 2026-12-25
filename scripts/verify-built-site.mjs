@@ -2,7 +2,8 @@
 import { readFile, readdir, stat } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { duplicateIds, findNestedTags, isExternalUrl, pageIds } from './lib/built-site.mjs'
+import { recipeRedirects } from '../src/config/recipe-redirects.ts'
+import { checkRecipeRedirect, duplicateIds, findNestedTags, isExternalUrl, pageIds } from './lib/built-site.mjs'
 import { checkRecipeSeo, decodeMarkup, readSeoMetadata } from './lib/recipe-seo.mjs'
 import { readRecipes } from './lib/recipes.mjs'
 import { site } from '../src/config/site.ts'
@@ -89,10 +90,20 @@ try {
   failures.push(`sitemap: could not read sitemap (${error.message})`)
 }
 
+const redirects = new Set(Object.keys(recipeRedirects))
 for (const file of htmlFiles) {
   const page = relative(file)
   const html = await readFile(file, 'utf8')
   const canonical = new URL(page.replace(/index\.html$/, ''), site).href
+  const route = page.replace(/index\.html$/, '')
+  const target = recipeRedirects[route]
+  if (target) {
+    redirects.delete(route)
+    const destination = new URL(target, site)
+    const recipe = recipes.get(destination.pathname.split('/')[2])
+    if (!checkRecipeRedirect(html, target, recipe)) failures.push(`${page}: invalid recipe redirect to ${target}`)
+    continue
+  }
   const seo = readSeoMetadata(html)
   if (!seo.noindex) expectedSitemapUrls.add(canonical)
   const recipeSlug = /^\/rezept\/([^/]+)\/index\.html$/.exec(page)?.[1]
@@ -144,7 +155,11 @@ for (const url of sitemapUrls) {
   if (!expectedSitemapUrls.has(url)) failures.push(`sitemap: unexpected or noindex page "${url}"`)
 }
 
-const recipePages = htmlFiles.filter((file) => relative(file).startsWith('/rezept/'))
+for (const route of redirects) failures.push('Missing recipe redirect: ' + route)
+for (const slug of recipes.keys()) {
+  if (!assets.has('/rezept/' + slug + '/index.html')) failures.push('Missing recipe page: ' + slug)
+}
+const recipePages = [...recipes.keys()]
 const pagefindEntry = path.join(dist, 'pagefind', 'pagefind-entry.json')
 try {
   const entry = JSON.parse(await readFile(pagefindEntry, 'utf8'))

@@ -11,22 +11,28 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-107 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+125 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
-### Vorspeisen (6)
+### Vorspeisen (10)
 
 - [Auberginen mit Buttermilchsauce und Granatapfel](recipes/auberginen-mit-buttermilchsauce.md)
+- [Hähnchen-Satay mit Erdnusssauce](recipes/haehnchen-satay-mit-erdnusssauce.md) _(Ungetestet)_
+- [Heiße Kirschtomaten auf kaltem Zitronenjoghurt](recipes/kirschtomaten-auf-zitronenjoghurt.md) _(Ungetestet)_
+- [Japanische Gyoza](recipes/japanische-gyoza.md) _(Ungetestet)_
 - [Kaltes Thunfisch-Tataki mit Grapefruit und rosa Beeren](recipes/thunfisch-tataki.md) _(Ungetestet)_
 - [Mauritius-Garnelencocktail](recipes/mauritius-garnelencocktail.md) _(Ungetestet)_
 - [Räucherforellencreme mit Apfel und Meerrettich](recipes/raeucherforellencreme.md) _(Ungetestet)_
 - [Rote-Bete-Carpaccio mit Apfel und Walnüssen](recipes/rote-bete-carpaccio.md) _(Ungetestet)_
 - [Thymianpilze auf Zitronenjoghurt mit brauner Butter](recipes/thymianpilze-auf-zitronenricotta.md)
+- [Wontons in Chiliöl](recipes/wontons-in-chilioel.md) _(Ungetestet)_
 
-### Hauptgerichte (28)
+### Hauptgerichte (35)
 
+- [Bärlauch-Hähnchenrouladen mit Weißweinsauce](recipes/baerlauch-haehnchenrouladen-mit-weissweinsauce.md) _(Ungetestet)_
 - [Bouletten](recipes/bouletten.md)
 - [Bouletten (vegetarisch)](recipes/vegetarische-bouletten.md)
+- [Cremige Miso-Butter-Pasta](recipes/cremige-miso-butter-pasta.md) _(Ungetestet)_
 - [Dal Makhani](recipes/dal-makhani.md) _(Ungetestet)_
 - [Dicker Eierkuchen](recipes/dicker-eierkuchen.md)
 - [Dorade mit Zitronenthymian](recipes/dorade-mit-zitronenthymian.md) _(Ungetestet)_
@@ -38,6 +44,8 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Jakobsmuscheln mit brauner Kapernbutter auf Spargelrisotto](recipes/jakobsmuscheln-mit-spargelrisotto.md) _(Ungetestet)_
 - [Käsefondue Moitié-Moitié](recipes/kaesefondue-moitie-moitie.md)
 - [Kurz gebeizter Lachs aus der Pfanne](recipes/kurz-gebeizter-lachs.md)
+- [Malfatti mit brauner Salbeibutter](recipes/malfatti-mit-brauner-salbeibutter.md) _(Ungetestet)_
+- [Marokkanische Lammhackbällchen](recipes/marokkanische-lammhackbaellchen.md) _(Ungetestet)_
 - [Miso-Butter-Lachs mit Pilzen](recipes/miso-butter-lachs-mit-pilzen.md) _(Ungetestet)_
 - [Ochsenbäckchen in Rotweinsauce](recipes/ochsenbaeckchen.md)
 - [Pad Thai](recipes/pad-thai.md)
@@ -46,10 +54,13 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Rinderfilet mit Pfifferlingsrisotto und Cognac-Thymian-Jus](recipes/rinderfilet-mit-pfifferlingsrisotto.md)
 - [Rindfleisch in Zwiebel-Biersauce](recipes/rindfleisch-in-zwiebel-biersauce.md) _(Ungetestet)_
 - [Rotes Thai-Curry mit Hähnchen und Kürbis](recipes/rotes-thai-curry-mit-haehnchen-und-kuerbis.md) _(Ungetestet)_
+- [Schweinefilet mit Brombeer-Senf-Jus](recipes/schweinefilet-mit-brombeer-senf-jus.md) _(Ungetestet)_
 - [Shakshuka](recipes/shakshuka.md) _(Ungetestet)_
 - [Sticky Honey-Garlic-Wings aus dem Airfryer](recipes/sticky-honey-garlic-wings.md)
 - [Tarte mit karamellisiertem Knoblauch](recipes/tarte-mit-karamellisiertem-knoblauch.md) _(Ungetestet)_
 - [Tofu mit schwarzem Pfeffer](recipes/tofu-mit-schwarzem-pfeffer.md)
+- [Vietnamesischer Reisnudelsalat (Bún)](recipes/bun-bo-nam-bo.md) _(Ungetestet)_
+- [Vietnamesisches Karamell-Schweinefleisch](recipes/vietnamesisches-karamell-schweinefleisch.md) _(Ungetestet)_
 - [Wiener Saftgulasch](recipes/wiener-saftgulasch.md) _(Ungetestet)_
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
@@ -62,25 +73,29 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Pavlova-Roulade mit Pfirsichen und Brombeeren](recipes/pavlova-roulade.md) _(Ungetestet)_
 - [Zimt-Pavlova mit Pralinécreme und frischen Feigen](recipes/zimt-pavlova.md) _(Ungetestet)_
 
-### Suppen (9)
+### Suppen (11)
 
+- [Bärlauchcremesuppe mit knuspriger Chorizo und Croûtons](recipes/baerlauchcremesuppe-mit-chorizo.md) _(Ungetestet)_
 - [Karottensüppchen](recipes/karottensueppchen.md) _(Ungetestet)_
 - [Käse-Lauch-Suppe](recipes/kaese-lauch-suppe.md)
 - [Knoblauchsuppe mit geröstetem Knoblauch und Parmesan](recipes/knoblauchsuppe-mit-parmesan.md) _(Ungetestet)_
 - [Pastinakensuppe](recipes/pastinakensuppe.md)
 - [Pfifferlingscremesuppe](recipes/pfifferlingscremesuppe.md)
 - [Rosmarin-Kartoffel-Senf-Süppchen](recipes/rosmarin-kartoffel-senf-sueppchen.md) _(Ungetestet)_
+- [Soljanka nach Mama-Art](recipes/soljanka-nach-mama-art.md) _(Ungetestet)_
 - [Súp sữa dừa](recipes/sup-sua-dua.md) _(Ungetestet)_
 - [Tom Kha Gai](recipes/tom-kha-gai.md)
 - [Zwiebelsuppe](recipes/zwiebelsuppe.md) _(Ungetestet)_
 
-### Beilagen (11)
+### Beilagen (13)
 
 #### Gemüse
 
 - [Apfelrotkohl](recipes/rotkohl.md)
 - [Brokkoli (gebraten)](recipes/brokkoli.md)
 - [Butternut-Kürbis mit Chili-Joghurt und Koriandersauce](recipes/butternut-kuerbis-mit-chili-joghurt.md)
+- [Chinesische grüne Bohnen mit Knoblauch und Hackfleisch](recipes/chinesische-gruene-bohnen-mit-knoblauch-und-hackfleisch.md) _(Ungetestet)_
+- [Grüne Bohnen mit Orange und gerösteten Haselnüssen](recipes/gruene-bohnen-mit-orange-und-haselnuessen.md) _(Ungetestet)_
 - [Karotten](recipes/karotten.md)
 - [Rosenkohl (gebacken)](recipes/rosenkohl.md)
 - [Spitzkohl mit Senfrahm und Butterbröseln](recipes/spitzkohl-mit-senfrahm.md) _(Ungetestet)_
@@ -100,7 +115,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Farfallesalat (italienisch)](recipes/farfallesalat.md) _(In Arbeit, Ungetestet)_
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
-### Saucen / Dips / Dressings (21)
+### Saucen / Dips / Dressings (23)
 
 - [American Burger Sauce](recipes/american-burger-sauce.md)
 - [Balsamico-Honig-Dressing](recipes/balsamico-honig-dressing.md)
@@ -108,7 +123,9 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Big-Mac-Sauce](recipes/big-mac-sauce.md) _(Ungetestet)_
 - [Bohnen-Hummus mit Süßkartoffel](recipes/bohnen-hummus.md)
 - [Chimichurri](recipes/chimichurri.md) _(Ungetestet)_
+- [Chinkiang-Essig-Dip](recipes/chinkiang-essig-dip.md) _(Ungetestet)_
 - [Frankfurter Grüne Soße](recipes/frankfurter-gruene-sosse.md) _(Ungetestet)_
+- [Hoisin-Erdnuss-Limetten-Sauce](recipes/hoisin-erdnuss-limetten-sauce.md) _(Ungetestet)_
 - [House Sauce mit Meerrettich und Schalotte](recipes/house-sauce.md) _(Ungetestet)_
 - [Hummus](recipes/hummus.md) _(Ungetestet)_
 - [Joghurt-Ranch-Dressing](recipes/joghurt-dressing.md)
@@ -140,12 +157,13 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Schinkengipfeli](recipes/schinkengipfeli.md)
 - [Vanillekipferl](recipes/vanillekipferl.md)
 
-### Kuchen (9)
+### Kuchen (10)
 
 - [Apfel-Streuselkuchen](recipes/apfel-streuselkuchen.md) _(Ungetestet)_
 - [Hefekuchen (Bienenstich)](recipes/hefekuchen.md)
 - [Kirsch-Streuselkuchen](recipes/kirsch-streuselkuchen.md)
 - [Ovomaltine-Brownies](recipes/ovomaltine-brownies.md) _(Ungetestet)_
+- [Pflaumentorte](recipes/pflaumentorte.md) _(Ungetestet)_
 - [Pistazien-Rosen-Grießkuchen](recipes/pistazien-rosen-griesskuchen.md)
 - [Rohrzuckerkuchen mit Creme und Sumach-Erdbeeren](recipes/brown-sugar-kuchen.md)
 - [Schokoladenkuchen](recipes/schokoladenkuchen.md) _(Ungetestet)_

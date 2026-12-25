@@ -2,20 +2,28 @@
 import { Printer } from '@lucide/astro'
 import IngredientSheet from './IngredientSheet.astro'
 import { linkIngredients } from '../lib/ingredient-mentions'
+import type { RecipeVariant } from '../lib/recipe-variants'
 import type { IngredientGroup, PreparationGroup } from '../lib/recipe-body'
 
 type Props = {
   ingredients: IngredientGroup[]
+  variants?: RecipeVariant[]
   normal: PreparationGroup[]
   thermomix: PreparationGroup[]
   preparationPending?: boolean
 }
-const { ingredients, normal, thermomix, preparationPending = false } = Astro.props
-const methods = [
-  { id: 'normal', label: 'Normal', groups: linkIngredients(normal, ingredients) },
-  { id: 'thermomix', label: 'Thermomix', groups: linkIngredients(thermomix, ingredients) }
-].filter((method) => method.groups.length > 0)
-const hasAlternatives = !preparationPending && methods.length === 2
+const { ingredients, variants = [], normal, thermomix, preparationPending = false } = Astro.props
+const methods = variants.length
+  ? variants.map(({ label, body }, i) => ({
+      id: 'variant-' + i,
+      label,
+      groups: linkIngredients(body.preparation, body.ingredients)
+    }))
+  : [
+      { id: 'normal', label: 'Normal', groups: linkIngredients(normal, ingredients) },
+      { id: 'thermomix', label: 'Thermomix', groups: linkIngredients(thermomix, ingredients) }
+    ].filter((method) => method.groups.length > 0)
+const hasAlternatives = !preparationPending && !variants.length && methods.length === 2
 const showPendingCallout = preparationPending || methods.length === 0
 const GroupHeading = hasAlternatives ? 'h4' : 'h3'
 ---
@@ -67,6 +75,7 @@ const GroupHeading = hasAlternatives ? 'h4' : 'h3'
         <div
           id={`zubereitung-${method.id}`}
           data-method-panel={method.id}
+          data-variant={variants.length ? method.label : undefined}
           aria-labelledby={hasAlternatives ? `methode-${method.id}` : undefined}>
           {hasAlternatives && (
             <h3

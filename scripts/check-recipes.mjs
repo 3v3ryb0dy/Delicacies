@@ -7,6 +7,7 @@ import { ingredientTips } from '../src/config/ingredient-tips.ts'
 import { resolveIngredientTips } from '../src/lib/ingredient-tips.ts'
 import { resolveRecipeImage } from '../src/lib/recipe-image.ts'
 import { parseRecipeBody } from '../src/lib/recipe-body.ts'
+import { recipeVariants } from '../src/lib/recipe-variants.ts'
 import { reviewIngredients } from './lib/ingredient-review.mjs'
 import { reviewRecipe } from './lib/recipe-review.mjs'
 import { readRecipes, validateRecipes } from './lib/recipes.mjs'
@@ -37,7 +38,27 @@ for (const recipe of recipes) {
   const where = `recipes/${recipe.file}`
   const body = parseRecipeBody(recipe.body)
   for (const issue of reviewRecipe(recipe, body, images, recipeIds)) failures.push(`${where}: ${issue}`)
-  for (const issue of reviewIngredients(recipe, body)) failures.push(`${where}: ${issue}`)
+  const variants = recipeVariants(body)
+  if (variants.length || recipe.variantImages || recipe.variantSources) {
+    if (
+      variants.length !== recipe.variantImages?.length ||
+      variants.length !== recipe.variantSources?.length ||
+      recipe.variantImages?.[0] !== recipe.slug ||
+      new Set(recipe.variantImages).size !== variants.length
+    )
+      failures.push(`${where}: provide a distinct image and a source for each variant, starting with the main recipe.`)
+    for (const slug of recipe.variantImages ?? []) {
+      if (
+        !photos[`images/${slug}.webp`] ||
+        images.filter((row) => row.slug === slug && row.alt && row.prompt).length !== 1
+      )
+        failures.push(`${where}: missing variant photo or prompt for ${slug}`)
+    }
+  }
+  for (const view of variants.length ? variants : [{ label: '', body }]) {
+    for (const issue of reviewIngredients(recipe, view.body))
+      failures.push([where, view.label, issue].filter(Boolean).join(': '))
+  }
   const hasPreparation = body.preparation.length > 0 || body.thermomixPreparation.length > 0
 
   try {

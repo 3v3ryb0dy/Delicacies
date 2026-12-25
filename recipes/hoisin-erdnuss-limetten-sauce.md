@@ -1,6 +1,8 @@
 ---
 title: Hoisin-Erdnuss-Limetten-Sauce
 category: saucen
+image: images/hoisin-erdnuss-limetten-sauce
+imageAlt: Cremige hellbraune Hoisin-Erdnuss-Limetten-Sauce mit feinen Chilistückchen
 servings: 1 kleine Schale
 source: https://drivemehungry.com/3-classic-spring-roll-dipping-sauces/
 tags: [asiatisch]
@@ -10,7 +12,7 @@ note: Abgewandelt nach der Peanut Dipping Sauce von Drive Me Hungry. Weniger Erd
 
 ## Zutaten
 
-- 2 EL Erdnussmus
+- 3 EL Erdnussmus
 - 1½ EL Hoisinsauce
 - 1–1½ EL Limettensaft
 - 2–3 EL Wasser (heiß)

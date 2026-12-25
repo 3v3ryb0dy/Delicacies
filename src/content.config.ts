@@ -33,6 +33,8 @@ const recipes = defineCollection({
           (reference) => (typeof reference === 'string' ? resolveContentImageReference(reference, photos) : reference),
           image().optional()
         ),
+        variantImages: z.array(z.string()).default([]),
+        variantSources: z.array(z.url()).default([]),
         imageAlt: z.string().optional(),
         servings: z.string().optional(),
         source: z.url().optional(),

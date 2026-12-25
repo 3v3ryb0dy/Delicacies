@@ -1,3 +1,4 @@
+import { recipeRedirects } from './src/config/recipe-redirects.ts'
 import sitemap from '@astrojs/sitemap'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'astro/config'
@@ -11,6 +12,7 @@ const recipes = await readRecipes(fileURLToPath(new URL('./recipes', import.meta
 // Deployed to GitHub Pages with the custom domain https://cook.drng.me/.
 export default defineConfig({
   site,
+  redirects: recipeRedirects,
   // Match the noindex policy on unfinished recipe pages and the 404 page.
   integrations: [sitemap({ filter: createRecipeSitemapFilter(recipes, site) })],
   build: {

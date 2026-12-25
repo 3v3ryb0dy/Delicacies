@@ -91,7 +91,7 @@ import { ChevronDown, ChevronLeft, ChevronRight } from '@lucide/astro'
       z-index: 99;
       left: 50%;
       transform: translateX(-50%);
-      bottom: calc(14px + env(safe-area-inset-bottom));
+      bottom: calc(8px + env(safe-area-inset-bottom));
       width: calc(100% - 2.5rem);
       max-width: 42rem;
       background: var(--color-paper-raised);
@@ -99,7 +99,7 @@ import { ChevronDown, ChevronLeft, ChevronRight } from '@lucide/astro'
       border-radius: 12px;
       box-shadow: 0 6px 32px #32190022;
       --sheet-padding: 8px;
-      padding-inline: var(--sheet-padding);
+      padding: 4px calc(var(--sheet-padding) + 4px);
     }
     .sheet-head {
       display: flex;
