@@ -3,26 +3,51 @@ title: Vanillekipferl
 category: gebaeck
 image: images/vanillekipferl.webp
 imageAlt: Goldgelbe Vanillekipferl mit feinem Vanillepuderzucker
+servings: ca. 80–100 Stück
+source: https://www.chefkoch.de/rezepte/403911129675192/Uromas-Vanillekipferl.html
 tags: [vegetarisch, ofen, familienrezept]
-note: Kühlzeit, Backtemperatur und Backzeit anhand ähnlicher Rezepte ergänzt. Backzeit als Richtwert je nach Größe.
 ---
+
+## Tipp
+
+> Heiße Bleche vor dem nächsten Durchgang abkühlen lassen, sonst verlieren die Kipferl ihre Form.\
+> In einer Blechdose zwischen Butterbrotpapier halten sie sich etwa 3–4 Wochen.
 
 ## Zutaten
 
-- 180 g Mehl
-- 70 g Mandeln oder Haselnüsse (gemahlen)
-- 125 g Butter (zzgl. etwas für das Blech)
-- 1 Prise Salz
-- 50 g Zucker
-- 1 Ei
-- Vanillepuderzucker (zum Wälzen)
+### Teig
+
+- 250 g Weizenmehl Type 405
+- 210 g Butter (weich)
+- 100 g Mandeln (gemahlen)
+- 80 g Zucker oder Puderzucker
+- 2 Pck. Vanillezucker
+- n.B. 1 Vanilleschote (Mark)
+- n.B. 1 Prise Salz
+
+### Vanillepuderzucker
+
+- 1 Pck. Puderzucker
+- 2 Pck. Vanillezucker
+- n.B. 1 Vanilleschote (Mark)
 
 ## Zubereitung
 
-> Mehl, Mandeln oder Haselnüsse, Butter, Salz, Zucker und Ei rasch zu einem Mürbeteig verkneten. Abgedeckt etwa 30 Minuten kalt stellen.
+### Teig
+
+> Mehl, Butter, Mandeln, Zucker oder Puderzucker und Vanillezucker mit Salz und dem Mark der Vanilleschote nach Belieben gründlich verkneten.
 >
-> Ofen auf 180 °C Ober-/Unterhitze vorheizen. Den Teig in gleich große Stücke teilen und kleine Hörnchen daraus formen. Auf ein leicht gefettetes Backblech legen.
+> Den Teig zu Rollen von etwa 4 cm Durchmesser formen. In Folie oder Backpapier wickeln und 30–60 Minuten kalt stellen.
+
+### Vanillepuderzucker
+
+> Puderzucker in eine große, verschließbare Schüssel sieben. Mit Vanillezucker und nach Belieben dem Mark der Vanilleschote vermischen.
 >
-> Auf mittlerer Schiene etwa 12–15 Minuten goldgelb backen. Die Spitzen dürfen leicht Farbe annehmen.
+> Backofen auf 175 °C Umluft vorheizen. Backbleche mit Backpapier auslegen.
 >
-> Die noch heißen Kipferl vorsichtig in Vanillepuderzucker wälzen und auskühlen lassen.
+> Die Teigrollen nach und nach in 1–2 cm dicke Scheiben schneiden. Zu Kipferln formen und mit etwas Abstand auf die Bleche legen.
+>
+> Die Bleche einzeln jeweils etwa 10–15 Minuten backen, bis die Kipferl gerade beginnen zu bräunen.
+>
+> Etwa 3 Minuten abkühlen lassen, dann vorsichtig rundum im Vanillepuderzucker wenden. Zu heiß zerbrechen sie leicht, zu kalt haftet der Zucker nicht mehr. Zuerst mit einem Kipferl testen.\
+> Vollständig auskühlen lassen. Übrigen Vanillepuderzucker verschlossen für die nächste Portion aufheben.
