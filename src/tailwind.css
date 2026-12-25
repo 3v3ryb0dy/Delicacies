@@ -132,7 +132,8 @@
   }
 
   ::selection {
-    background-color: var(--color-accent-soft);
+    background-color: var(--color-accent);
+    color: var(--color-paper);
   }
 }
 

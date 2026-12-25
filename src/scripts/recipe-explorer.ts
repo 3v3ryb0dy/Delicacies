@@ -14,7 +14,8 @@
 // resolves extensions, unlike Vite).
 import { showWipPreferenceKey, untestedHiddenAttribute } from '../config/preferences.ts'
 import {
-  matchRecipeSearch,
+  rankRecipeSearch,
+  recipeSearchExcerpt,
   recipeSearchGroup,
   recipeSearchGroups,
   searchAllRecipeTerms,
@@ -43,6 +44,9 @@ export type PagefindAdapter = {
   ) => Promise<{ results: { id: string; matchedMetaFields?: string[]; data: () => Promise<PagefindResultData> }[] }>
 }
 
+/** 'keep' only scrolls when the view starts above the sticky bar, e.g. after typing mid-list. */
+type ResultsScroll = boolean | 'keep'
+
 export type RecipeExplorerOptions = {
   /**
    * Loads the Pagefind bundle for a URL, returning null when search is not
@@ -53,7 +57,7 @@ export type RecipeExplorerOptions = {
 
 export type RecipeExplorerHandle = {
   ready: Promise<void>
-  search: (query: string, options?: { scroll?: boolean }) => Promise<void>
+  search: (query: string, options?: { scroll?: ResultsScroll }) => Promise<void>
   activeFilters: () => Record<string, string[]>
 }
 
@@ -105,6 +109,9 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
   const resetButtons = Array.from(doc.querySelectorAll<HTMLButtonElement>('[data-reset-filters]'))
   const activeFilterBar = doc.querySelector<HTMLElement>('[data-active-filters]')
   const activeFilterChips = doc.querySelector<HTMLElement>('[data-active-filter-chips]')
+  const untestedHits = doc.querySelector<HTMLButtonElement>('[data-untested-hits]')
+  const untestedHitsLabel = doc.querySelector<HTMLElement>('[data-untested-hits-label]')
+  const clearSearch = doc.querySelector<HTMLButtonElement>('[data-clear-search]')
   const categoryPrevious = doc.querySelector<HTMLButtonElement>('[data-category-previous]')
   const categoryNext = doc.querySelector<HTMLButtonElement>('[data-category-next]')
   const emptyBlock = doc.querySelector<HTMLElement>('[data-empty-block]')
@@ -170,15 +177,20 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
   const updateAnchorOffset = () => {
     const padding = parseFloat(computedStyle(doc.documentElement).scrollPaddingTop) || 0
     doc.documentElement.style.setProperty('--recipe-focus-offset', resultsOffset() + 'px')
-    const effectivePadding = parseFloat(computedStyle(doc.documentElement).scrollPaddingTop) || padding
+    // The stylesheet drops the padding while focus is inside the bar; links still need it.
+    const effectivePadding = stickyBar.matches(':focus-within')
+      ? resultsOffset()
+      : parseFloat(computedStyle(doc.documentElement).scrollPaddingTop) || padding
     root.style.setProperty('--recipe-anchor-margin', Math.max(0, resultsOffset() - effectivePadding) + 'px')
   }
   updateAnchorOffset()
   new ResizeObserver(updateAnchorOffset).observe(stickyBar)
 
-  const scrollToResults = () => {
+  const scrollToResults = (mode: ResultsScroll = true) => {
+    if (!mode) return
     const target = searchArea.hidden ? cardList : searchArea
     const offset = resultsOffset()
+    if (mode === 'keep' && target.getBoundingClientRect().top >= offset - 1) return
     win.scrollTo({
       top: Math.max(0, win.scrollY + target.getBoundingClientRect().top - offset),
       behavior: 'instant'
@@ -287,14 +299,9 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
     })
   }
 
-  const matches = (card: HTMLElement) => {
-    if (!showWip && card.dataset.wip === 'true') return false
-    if (activeTags.size) {
-      const cardTags = (card.dataset.tags ?? '').split(/\s+/).filter(Boolean)
-      if (!cardTags.some((tag) => activeTags.has(tag))) return false
-    }
-    return true
-  }
+  const matchesTags = (card: HTMLElement) =>
+    !activeTags.size || (card.dataset.tags ?? '').split(/\s+/).some((tag) => activeTags.has(tag))
+  const matches = (card: HTMLElement) => (showWip || card.dataset.wip !== 'true') && matchesTags(card)
 
   const syncNavigation = (available: Set<string>) => {
     const searching = !searchArea.hidden
@@ -351,8 +358,6 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
       (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character] as string
     )
 
-  const fold = (value: string | undefined) => (value ?? '').toLowerCase()
-
   const fallbackCards: FallbackCard[] = cards.map((card) => ({
     title: card.dataset.title ?? 'Rezept',
     category: card.dataset.categoryLabel ?? '',
@@ -370,12 +375,34 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
         }
   }))
 
-  const excerpt = (text: string, token: string) => {
-    const index = fold(text).indexOf(token)
-    const start = index === -1 ? 0 : Math.max(0, index - 60)
-    const end = index === -1 ? 140 : Math.min(text.length, index + 90)
-    return (start > 0 ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '')
+  const pathOf = (url: string) => new URL(url, win.location.href).pathname
+  const cardsByPath = new Map(fallbackCards.map((entry) => [pathOf(entry.url), entry.card]))
+  const categoryIcons = new Map(
+    categoryLinks.map((link) => [link.dataset.categoryLabel, link.querySelector('svg')?.outerHTML ?? ''])
+  )
+
+  // One image element per recipe moves between renders, so photos do not blink on each letter.
+  const thumbnails = new Map<HTMLElement, HTMLImageElement>()
+  const thumbnail = (card: HTMLElement) => {
+    let image = thumbnails.get(card)
+    const source = card.querySelector('img')
+    if (!image && source) {
+      image = doc.createElement('img')
+      // The overview photos are reused. The title is next to the image, so it needs no alt text.
+      image.alt = ''
+      image.sizes = '7rem'
+      image.srcset = source.getAttribute('srcset') ?? ''
+      image.src = source.getAttribute('src') ?? ''
+      image.className = 'h-full w-full object-cover'
+      thumbnails.set(card, image)
+    }
+    return image
   }
+
+  const excerptHtml = (text: string, query: string) =>
+    recipeSearchExcerpt(text, query)
+      .map((part) => (part.match ? '<mark>' + escapeHtml(part.text) + '</mark>' : escapeHtml(part.text)))
+      .join('')
 
   // Pagefind already prefixes result URLs with the site base (it derives it
   // from where its bundle is served), so only add the base when it is absent.
@@ -400,18 +427,18 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
     excerptHtml: string,
     matchGroup: RecipeSearchGroup
   ) => {
-    const path = new URL(url, win.location.href).pathname
-    const recipe = cards.find(
-      (card) => path === new URL(card.querySelector('a')?.getAttribute('href') ?? '', win.location.href).pathname
-    )
-    meta ||= recipe?.dataset.categoryLabel ?? ''
-    const categoryIcon =
-      categoryLinks.find((button) => button.dataset.categoryLabel === meta)?.querySelector('svg')?.outerHTML ?? ''
+    const card = cardsByPath.get(pathOf(url))
+    meta ||= card?.dataset.categoryLabel ?? ''
+    const categoryIcon = categoryIcons.get(meta) ?? ''
     const item = doc.createElement('li')
     item.innerHTML =
       '<a href="' +
       escapeHtml(url) +
-      '" class="focus-ring border-rule bg-paper-raised hover:border-ink/25 flex flex-col gap-1 rounded-2xl border px-5 py-4 transition-colors">' +
+      '" class="focus-ring border-rule bg-paper-raised hover:border-ink/25 flex items-center gap-4 rounded-2xl border p-3 transition-colors sm:gap-5">' +
+      '<span data-thumbnail aria-hidden="true" class="bg-paper-sunken text-accent/60 font-display grid aspect-4/3 w-24 shrink-0 place-items-center overflow-hidden rounded-xl text-2xl font-semibold sm:w-28">' +
+      escapeHtml(title.slice(0, 1)) +
+      '</span>' +
+      '<span class="flex min-w-0 flex-col gap-1">' +
       '<span class="font-display text-lg font-semibold tracking-tight">' +
       escapeHtml(title) +
       '</span>' +
@@ -419,10 +446,17 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
         ? '<span class="text-accent inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em]">' +
           categoryIcon +
           escapeHtml(meta) +
+          (card?.dataset.wip === 'true'
+            ? '<span class="text-ink-soft font-normal normal-case tracking-normal">· Ungetestet</span>'
+            : '') +
           '</span>'
         : '') +
-      (excerptHtml ? '<span class="text-ink-soft text-sm leading-relaxed">' + excerptHtml + '</span>' : '') +
-      '</a>'
+      (excerptHtml
+        ? '<span class="text-ink-soft line-clamp-2 text-sm leading-relaxed">' + excerptHtml + '</span>'
+        : '') +
+      '</span></a>'
+    const image = card && thumbnail(card)
+    if (image) item.querySelector('[data-thumbnail]')?.replaceChildren(image)
     let group = searchGroups.get(matchGroup.id)
     if (!group) {
       const section = doc.createElement('section')
@@ -470,17 +504,31 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
     syncNavigation(new Set(searchGroups.keys()))
   }
 
-  const runLocalSearch = (query: string) => {
-    beginSearchRender()
-    const tokens = fold(query).split(/\s+/).filter(Boolean)
-    const hits = fallbackCards
+  /** Matches the switch currently hides. */
+  const countUntestedHits = (query: string) =>
+    showWip
+      ? 0
+      : fallbackCards.filter(
+          ({ card, fields }) => card.dataset.wip === 'true' && matchesTags(card) && rankRecipeSearch(fields, query)
+        ).length
+  const paintUntestedHits = (count: number, visible: number) => {
+    searchEmpty.textContent = count ? 'Kein Treffer bei den bewährten Rezepten.' : 'Keine Rezepte gefunden.'
+    if (!untestedHits || !untestedHitsLabel) return
+    untestedHits.hidden = !count
+    untestedHitsLabel.textContent = (visible ? '+' + count : count + ' Treffer') + ' in der Versuchsküche anzeigen'
+  }
+
+  const localHits = (query: string) =>
+    fallbackCards
       .filter((entry) => matches(entry.card))
       .flatMap((entry) => {
-        const group = matchRecipeSearch(entry.fields, query)
-        return group ? [{ ...entry, group }] : []
+        const match = rankRecipeSearch(entry.fields, query)
+        return match ? [{ ...entry, ...match }] : []
       })
-      .sort((a, b) => a.title.localeCompare(b.title, 'de'))
+      .sort((a, b) => a.rank - b.rank || a.title.localeCompare(b.title, 'de'))
 
+  const renderLocalSearch = (query: string, hits: ReturnType<typeof localHits>) => {
+    beginSearchRender()
     if (hits.length === 0) {
       searchEmpty.hidden = false
       status.textContent = 'Keine Treffer'
@@ -492,15 +540,28 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
         entry.group.field === 'title'
           ? entry.fields.ingredients || entry.fields.recipeText
           : entry.fields[entry.group.field]
-      const term = tokens.find((token) => fold(detail).includes(token)) ?? tokens[0]
-      appendResult(entry.url, entry.title, entry.category, escapeHtml(excerpt(detail, term)), entry.group)
+      appendResult(entry.url, entry.title, entry.category, excerptHtml(detail, query), entry.group)
     })
 
     status.textContent = hits.length === 1 ? '1 Treffer' : hits.length + ' Treffer'
   }
 
-  const runSearch = async (query: string, { scroll = true }: { scroll?: boolean } = {}) => {
+  const runSearch = async (query: string, { scroll = true }: { scroll?: ResultsScroll } = {}) => {
     const token = ++searchToken
+    const untested = countUntestedHits(query)
+    const showLocal = (hits: ReturnType<typeof localHits>) => {
+      paintUntestedHits(untested, hits.length)
+      renderLocalSearch(query, hits)
+      finishSearch()
+      scrollToResults(scroll)
+    }
+    // The page already contains every searchable text, so matches appear without
+    // a request. Pagefind only helps when nothing matches, e.g. with a typo.
+    const hits = localHits(query)
+    if (hits.length || untested || pagefindFailed) {
+      showLocal(hits)
+      return
+    }
     searchArea.setAttribute('aria-busy', 'true')
 
     if (!pagefind && !pagefindFailed) {
@@ -510,9 +571,7 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
     }
 
     if (!pagefind) {
-      runLocalSearch(query)
-      finishSearch()
-      if (scroll) scrollToResults()
+      showLocal(hits)
       return
     }
 
@@ -531,19 +590,18 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
       if (token !== searchToken) return
       pagefindFailed = true
       pagefind = null
-      runLocalSearch(query)
-      finishSearch()
-      if (scroll) scrollToResults()
+      showLocal(hits)
       return
     }
     if (token !== searchToken) return
 
+    paintUntestedHits(0, results.length)
     beginSearchRender()
     if (results.length === 0) {
       searchEmpty.hidden = false
       status.textContent = 'Keine Treffer'
       finishSearch()
-      if (scroll) scrollToResults()
+      scrollToResults(scroll)
       return
     }
 
@@ -556,7 +614,7 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
 
     finishSearch()
     status.textContent = results.length === 1 ? '1 Treffer' : results.length + ' Treffer'
-    if (scroll) scrollToResults()
+    scrollToResults(scroll)
   }
 
   const overviewUrl = new URL(basePath, win.location.href).href
@@ -635,21 +693,18 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
       })
       activeFilterChips.appendChild(button)
     }
-    if (stateQuery)
-      addChip('Suche: ' + stateQuery, () => {
-        stateQuery = ''
-        input.value = ''
-      })
+    // The query is already visible in its field. Repeating it here would make the
+    // sticky bar grow, and push the page down, on the first letter.
     activeTags.forEach((tag) => addChip(tag, () => activeTags.delete(tag)))
-    activeFilterBar.hidden = !stateQuery && activeTags.size === 0
+    activeFilterBar.hidden = activeTags.size === 0
     updateAnchorOffset()
   }
-  const updateFilteredResults = ({ scroll = true }: { scroll?: boolean } = {}) => {
+  const updateFilteredResults = ({ scroll = true }: { scroll?: ResultsScroll } = {}) => {
     paintButtons()
     paintActiveFilters()
     if (stateQuery.trim().length >= 2) return runSearch(stateQuery.trim(), { scroll })
     showSections()
-    if (scroll) scrollToResults()
+    scrollToResults(scroll)
     return undefined
   }
   const onQueryChange = () => {
@@ -658,19 +713,105 @@ export function initRecipeExplorer(options: RecipeExplorerOptions = {}): RecipeE
     stateQuery = input.value
     writeUrl(editingSearch ? 'replace' : 'push')
     editingSearch = true
-    paintActiveFilters()
-    debounce = setTimeout(() => {
+    // Typing updates the results in place and only keeps their start in view.
+    // Enter, a filter click or a group link requests a scroll to the results.
+    const update = () => {
       debounce = undefined
-      // Typing updates the results in place. Only an explicit action such as
-      // Enter, a filter click or a group link requests a scroll to the results.
-      void updateFilteredResults({ scroll: false })
-    }, 180)
+      // A single letter leaves the overview, and the reading position, as they are.
+      const unchanged = searchArea.hidden && stateQuery.trim().length < 2
+      void updateFilteredResults({ scroll: unchanged ? false : 'keep' })
+    }
+    const query = stateQuery.trim()
+    if (query.length < 2 || pagefindFailed || localHits(query).length || countUntestedHits(query)) update()
+    else {
+      // Wait for a pause before asking Pagefind about a word the page does not contain.
+      paintActiveFilters()
+      debounce = setTimeout(update, 180)
+    }
   }
+  const clearQuery = () => {
+    if (!input.value) return
+    input.value = ''
+    editingSearch = false
+    onQueryChange()
+    editingSearch = false
+    // A short ring confirms the reset; the button itself fades out in CSS.
+    if (!win.matchMedia?.('(prefers-reduced-motion: reduce)').matches)
+      input.animate?.(
+        [
+          { boxShadow: '0 0 0 1px var(--color-accent), 0 0 0 0 var(--color-accent)' },
+          { boxShadow: '0 0 0 1px var(--color-accent), 0 0 0 10px transparent' }
+        ],
+        { duration: 450, easing: 'ease-out' }
+      )
+  }
+  // Keep the field focused while pressing the button, so its ring does not flicker.
+  clearSearch?.addEventListener('mousedown', (event) => event.preventDefault())
+  clearSearch?.addEventListener('click', () => {
+    clearQuery()
+    input.focus({ preventScroll: true })
+  })
+  untestedHits?.addEventListener('click', (event) => {
+    wipToggle.checked = true
+    // The button disappears. From the keyboard continue in the field, one arrow key
+    // before the results. A tap must not open the on-screen keyboard, so it moves to the switch.
+    ;(event.detail === 0 ? input : wipToggle).focus({ preventScroll: true })
+    wipToggle.dispatchEvent(new Event('change'))
+  })
+
+  const focusSearch = () => {
+    input.focus({ preventScroll: true })
+    input.select()
+    const { top, bottom } = input.getBoundingClientRect()
+    if (top < (parseFloat(computedStyle(stickyBar).top) || 0) || bottom > win.innerHeight) scrollToResults()
+  }
+  const resultLinks = () => Array.from(searchList.querySelectorAll<HTMLAnchorElement>('a'))
+  doc.addEventListener('keydown', (event) => {
+    // Shift is allowed: "/" is Shift+7 on a German keyboard.
+    if (event.key !== '/' || event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return
+    const target = event.target as HTMLElement | null
+    if (target?.closest?.('input:not([type=checkbox]), textarea, select, [contenteditable], dialog')) return
+    event.preventDefault()
+    focusSearch()
+  })
+  searchArea.addEventListener('keydown', (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+    if (event.key === 'Escape') {
+      event.preventDefault()
+      focusSearch()
+      return
+    }
+    const step = event.key === 'ArrowDown' ? 1 : event.key === 'ArrowUp' ? -1 : 0
+    if (event.key === 'ArrowUp' && event.target === untestedHits) {
+      event.preventDefault()
+      focusSearch()
+      return
+    }
+    const links = resultLinks()
+    const index = links.indexOf(event.target as HTMLAnchorElement)
+    if (!step || index === -1) return
+    event.preventDefault()
+    if (index + step < 0) focusSearch()
+    else links[index + step]?.focus()
+  })
   input.addEventListener('input', onQueryChange)
   input.addEventListener('blur', () => {
     editingSearch = false
   })
   input.addEventListener('keydown', (event) => {
+    // Input methods use the same keys to choose a suggestion.
+    if (event.isComposing) return
+    if (event.key === 'Escape' && input.value) {
+      event.preventDefault()
+      clearQuery()
+    }
+    if (event.key === 'ArrowDown' && !searchArea.hidden) {
+      const first = resultLinks()[0] ?? (untestedHits?.hidden === false ? untestedHits : undefined)
+      if (first) {
+        event.preventDefault()
+        first.focus()
+      }
+    }
     if (event.key === 'Enter') {
       editingSearch = false
       clearTimeout(debounce)

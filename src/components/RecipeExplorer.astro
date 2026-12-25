@@ -1,5 +1,5 @@
 ---
-import { Search, TestTubeDiagonal, ChevronLeft, ChevronRight } from '@lucide/astro'
+import { Search, TestTubeDiagonal, ChevronLeft, ChevronRight, X } from '@lucide/astro'
 import { categories, tagVocabulary } from '../config/taxonomy'
 import { withBase } from '../lib/url'
 import TagChip from './TagChip.astro'
@@ -29,8 +29,10 @@ const chipClass =
     class='sticky top-18 z-20 -mx-5 border-b border-rule/80 bg-paper/85 px-5 py-3 backdrop-blur-md sm:-mx-8 sm:px-8'>
     <div class='flex flex-col gap-3'>
       <div class='grid grid-cols-2 items-center gap-x-3 gap-y-2 sm:grid-cols-[minmax(0,28rem)_1fr_auto]'>
-        <label class='relative col-span-2 min-w-0 sm:col-span-1'>
-          <span class='sr-only'>Rezepte durchsuchen</span>
+        <div class='relative col-span-2 min-w-0 sm:col-span-1'>
+          <label for='rezept-suche' class='sr-only'>
+            Rezepte durchsuchen
+          </label>
           <Search
             size={16}
             class='pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-ink-soft'
@@ -42,9 +44,26 @@ const chipClass =
             type='search'
             autocomplete='off'
             placeholder='Zutat oder Gericht suchen …'
-            class='focus-ring w-full rounded-full border border-rule bg-paper-raised py-2.5 pr-4 pl-10 text-sm text-ink transition-colors placeholder:text-ink-soft/70 focus:border-accent'
+            aria-keyshortcuts='/'
+            class='w-full rounded-full border border-rule bg-paper-raised py-2.5 pr-11 pl-10 text-base text-ink outline-none transition-colors placeholder:text-ink-soft/70 focus:border-accent focus:ring-1 focus:ring-accent sm:text-sm [&::-webkit-search-cancel-button]:appearance-none'
           />
-        </label>
+          <button
+            type='button'
+            data-clear-search
+            aria-label='Suche leeren'
+            title='Suche leeren (Esc)'
+            class='focus-ring group absolute top-1/2 right-0.5 flex size-10 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full'>
+            <span class='flex size-7 items-center justify-center rounded-full bg-rule/60 text-ink-soft transition duration-150 group-hover:bg-rule group-hover:text-ink group-active:scale-85 group-active:bg-accent group-active:text-paper'>
+              <X size={15} stroke-width={2.5} aria-hidden='true' focusable='false' />
+            </span>
+          </button>
+          <kbd
+            data-search-key
+            aria-hidden='true'
+            class='pointer-events-none absolute top-1/2 right-3.5 flex size-6 -translate-y-1/2 items-center justify-center rounded-md border border-rule font-sans text-xs text-ink-soft transition-opacity'>
+            /
+          </kbd>
+        </div>
         <p id='rezept-status' class='text-sm text-ink-soft tabular-nums whitespace-nowrap' aria-live='polite'>
           {total} Rezepte
         </p>
@@ -141,7 +160,17 @@ const chipClass =
   </div>
 
   <div id='suche-bereich' class='mt-8' hidden>
-    <h2 class='font-display text-section font-semibold'>Suchergebnisse</h2>
+    <div class='flex min-h-10 flex-wrap items-center justify-between gap-x-6 gap-y-3'>
+      <h2 class='font-display text-section font-semibold'>Suchergebnisse</h2>
+      <button
+        type='button'
+        data-untested-hits
+        hidden
+        class='focus-ring inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-accent/40 bg-accent-pale px-4 py-1.5 text-sm font-semibold text-accent transition-colors hover:border-accent'>
+        <TestTubeDiagonal size={16} class='shrink-0' aria-hidden='true' focusable='false' />
+        <span data-untested-hits-label></span>
+      </button>
+    </div>
     <div id='suche-liste' class='mt-6 flex flex-col gap-10'></div>
     <p id='suche-leer' class='mt-6 text-sm text-ink-soft' hidden>
       Keine Rezepte gefunden.
@@ -163,6 +192,55 @@ const chipClass =
   html:has(#rezepte) {
     scroll-behavior: auto;
     scroll-padding-top: var(--recipe-focus-offset, 15rem);
+  }
+
+  /* The bar itself sits inside that padding. Browsers would otherwise scroll the
+     page up on every typed letter to bring the focused field below it. */
+  html:has(#rezepte [data-sticky-bar]:focus-within) {
+    scroll-padding-top: 0;
+  }
+
+  /* Keep the page tall enough for the bar to stay put with only a few results. */
+  #suche-bereich {
+    min-height: calc(100svh - var(--recipe-focus-offset, 15rem));
+  }
+
+  #suche-liste mark {
+    border-radius: 0.2em;
+    background-color: var(--color-accent-soft);
+    color: var(--color-ink);
+    font-weight: 600;
+  }
+
+  /* The button fades and turns away instead of vanishing. Hidden visibility also
+     takes it out of the tab order while the field is empty. */
+  [data-clear-search] {
+    transition:
+      opacity 200ms ease-out,
+      rotate 200ms ease-out,
+      scale 200ms ease-out,
+      visibility 200ms;
+  }
+  #rezept-suche:placeholder-shown ~ [data-clear-search] {
+    visibility: hidden;
+    opacity: 0;
+    rotate: 90deg;
+    scale: 0.4;
+  }
+
+  /* The shortcut hint shares the button's place, and only helps with a keyboard. */
+  #rezept-suche:is(:focus, :not(:placeholder-shown)) ~ [data-search-key] {
+    opacity: 0;
+  }
+  @media not ((hover: hover) and (pointer: fine)) {
+    [data-search-key] {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-clear-search] {
+      transition: none;
+    }
   }
 
   /* Untested recipes are rendered visible so they stay reachable without

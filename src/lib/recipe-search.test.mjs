@@ -3,7 +3,14 @@ import { readFile } from 'node:fs/promises'
 import { test } from 'node:test'
 import { parseFrontmatter } from '../../scripts/lib/recipes.mjs'
 import { parseRecipeBody } from './recipe-body.ts'
-import { matchRecipeSearch, recipeSearchFields, recipeSearchGroup, searchAllRecipeTerms } from './recipe-search.ts'
+import {
+  matchRecipeSearch,
+  rankRecipeSearch,
+  recipeSearchExcerpt,
+  recipeSearchFields,
+  recipeSearchGroup,
+  searchAllRecipeTerms
+} from './recipe-search.ts'
 
 test('search fields keep ingredients, recipe prose and pairing labels separate', () => {
   const body = parseRecipeBody(`## Tipp
@@ -86,4 +93,52 @@ test('multiword search intersects stable IDs, forwards filters and keeps full-qu
     ['Lachs Pfifferling', 'lachs', 'pfifferling']
   )
   assert.ok(calls.every(([, options]) => options === filters))
+})
+
+const fieldsWith = (ingredients, title = 'Gericht') => ({ title, ingredients, recipeText: '', pairings: '' })
+
+test('accents, umlaut spellings and plurals do not prevent a match', () => {
+  for (const [text, query] of [
+    ['Nước chấm', 'nuoc cham'],
+    ['Bún Bò Nam Bộ', 'bun bo'],
+    ['Hähnchenbrust', 'haehnchen'],
+    ['Hähnchenbrust', 'hahnchen'],
+    ['Hühnerbrühe', 'huhn'],
+    ['Crème fraîche', 'creme'],
+    ['1 Kartoffel', 'Kartoffeln'],
+    ['Haselnuss', 'Haselnüsse'],
+    ['Weißwein', 'weisswein'],
+    ['Süßkartoffel', 'Kartoffel']
+  ])
+    assert.equal(matchRecipeSearch(fieldsWith(text), query)?.field, 'ingredients', `${query} in ${text}`)
+  assert.equal(matchRecipeSearch(fieldsWith('Butter'), 'Buttermilch'), undefined)
+  // Two letters would otherwise match inside almost every recipe.
+  assert.equal(matchRecipeSearch(fieldsWith('Reis'), 'ei'), undefined)
+  assert.equal(matchRecipeSearch(fieldsWith('2 Eier'), 'ei')?.field, 'ingredients')
+})
+
+test('words starting with the term rank before matches inside compounds', () => {
+  assert.equal(rankRecipeSearch(fieldsWith('500 g Kartoffeln'), 'kartoffel').rank, 0)
+  assert.equal(rankRecipeSearch(fieldsWith('500 g Süßkartoffeln'), 'kartoffel').rank, 1)
+})
+
+test('extracts highlight the original spelling and lose no text', () => {
+  const marked = (text, query) =>
+    recipeSearchExcerpt(text, query)
+      .filter((part) => part.match)
+      .map((part) => part.text)
+  assert.deepEqual(marked('4 EL Nước chấm', 'nuoc cham'), ['Nước', 'chấm'])
+  assert.deepEqual(marked('Hähnchen und Haehnchen', 'hähnchen'), ['Hähnchen', 'Haehnchen'])
+  assert.deepEqual(marked('Süßkartoffel · Kartoffeln', 'kartoffeln'), ['kartoffel', 'Kartoffeln'])
+  const short = '200 g Mehl · 2 Eier · Salz'
+  assert.equal(
+    recipeSearchExcerpt(short, 'eier')
+      .map((part) => part.text)
+      .join(''),
+    short
+  )
+  const long = 'Wort '.repeat(60) + 'Zimt ' + 'Wort '.repeat(60)
+  const parts = recipeSearchExcerpt(long, 'zimt')
+  assert.deepEqual([parts[0].text, parts.at(-1).text, parts.filter((part) => part.match).length], ['…', '…', 1])
+  assert.ok(parts.map((part) => part.text).join('').length < 200)
 })

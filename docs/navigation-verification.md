@@ -41,25 +41,48 @@ view before activation, changing the position legitimately recorded by the appli
 | Pastinakensuppe → related Käse-Lauch-Suppe → Zurück → Zurück.                                 | First returns to Pastinakensuppe, second to the original search.                                                       |
 | Click vegetarisch on Pastinakensuppe.                                                         | Opens `/?tag=vegetarisch`, showing matching recipes and a removable tag.                                               |
 | Activate In den Zutaten with Enter during search, or Suppen without search.                   | The visible section receives keyboard focus below the sticky bar.                                                      |
-| Search `quantum spaceship`, then reset.                                                       | Shows Keine Treffer and Keine Rezepte gefunden; reset restores the overview and focuses search.                        |
+| Search `quantum spaceship`, then clear it.                                                    | Shows Keine Treffer and Keine Rezepte gefunden; clearing restores the overview and keeps focus.                        |
 | Open Pastinakensuppe directly in a fresh tab.                                                 | Both controls say Zur Übersicht and lead to `/#rezept-pastinakensuppe`.                                                |
-| Phone width: scroll the field row using its arrow, choose Passt dazu, remove the search chip. | Overflow is discoverable; heading is visible; chip removal restores ordinary browsing with focus retained.             |
+| Phone width: scroll the field row using its arrow, choose Passt dazu, clear the search field. | Overflow is discoverable; heading is visible; clearing restores ordinary browsing with focus retained.                 |
 | Toggle Versuchsküche and inspect related suggestions.                                         | Off excludes untested suggestions; on permits them.                                                                    |
 
-Pagefind and the local fallback use the same four fields and group priorities. All query
-terms must match somewhere in a recipe, but any matching title term puts it in Im Titel.
-Pagefind keeps its relevance order within a group; the fallback uses German title order.
-Their token matching still differs (German stemming versus case-insensitive substrings).
-Pagefind 1.5 can return partial metadata matches for multiword queries, so the explorer
-intersects per-term result IDs while retaining the full query's ordering and excerpts.
-The fallback data is included on overview cards in both development and production,
-including pairing labels without Markdown destinations, tips and notes.
+The overview already contains every searchable text, so matches come from the page itself
+on each letter, without a pause or a request. Matching ignores case, accents and umlaut
+spellings (`nuoc cham`, `haehnchen`), finds the singular for a plural and looks inside
+compounds. One- and two-letter words only match at the start of a word. Within a group,
+words starting with the term come first, then German title order.
 
-Typing (including deletion and the one-character threshold) updates results without
-requesting a scroll. The previous list and navigation remain visible until the new
-results and their fragments are loaded; the new groups replace the old ones in one DOM
-operation. Enter and explicit filter/group actions still scroll to their destination.
-The navigation row keeps its height even when there are no matching groups.
+Pagefind is only asked when the page has no match, after a 180 ms pause, e.g. for the
+misspelled `zitronne`. It uses the same four fields and group priorities and keeps its
+relevance order. Pagefind 1.5 can return partial metadata matches for multiword queries,
+so the explorer intersects per-term result IDs while retaining the full query's ordering
+and excerpts. All query terms must match somewhere in a recipe, but any matching title
+term puts it in Im Titel. The page's search data includes pairing labels without Markdown
+destinations, tips and notes. `astro dev` has no Pagefind index and shows no typo matches.
+
+Typing must never move the search field. Three things ensure this:
+
+- The page's scroll padding is removed while focus is inside the sticky bar. Browsers
+  otherwise scroll the page up on every letter to bring the field below that padding.
+- The query is not repeated as a chip, so the bar keeps its height. Only tags appear there.
+- The results area fills the viewport. If the results would start above the bar, the page
+  moves to their start in the same step. A single letter leaves the overview untouched.
+
+With Versuchsküche off, a button next to the results heading counts the matches it hides
+and turns the switch on. A query that only matches there does not ask Pagefind. Results
+reuse the overview photos and mark untested recipes once they are shown.
+
+| Key             | Action                                                               |
+| --------------- | -------------------------------------------------------------------- |
+| `/`             | Focuses the search field and selects its text.                       |
+| Arrow down / up | Moves from the field through the results and back.                   |
+| Enter           | In the field scrolls to the results; on a result opens the recipe.   |
+| Escape          | In the results returns to the field; in the field clears the search. |
+
+While Pagefind is loading, the previous list and navigation remain visible. The new groups
+replace the old ones in one DOM operation. Enter and explicit filter/group actions still
+scroll to their destination. The navigation row keeps its height even when there are no
+matching groups.
 
 ## Automated coverage
 
@@ -69,8 +92,10 @@ The navigation row keeps its height even when there are no matching groups.
   history coalescing; category Back restoration; reset behavior; category visibility.
 - Asynchronous search cancellation, layout restoration, cancellation by user interaction,
   Pagefind failure fallback, and temporary reveal of directly linked untested cards.
-- Debounced typing/deletion without scrolling, Enter scrolling, and retaining the current
+- Immediate results while typing, one Pagefind request after a pause for unknown words,
+  a stable position while typing and deleting, Enter scrolling, and retaining the current
   list/navigation through delayed searches and fragment loading before an atomic replacement.
+- Accent, umlaut and plural matching, word-start ranking and highlighted extracts.
 - Search-field extraction and priority, multiword AND across fields, recipe deduplication,
   group counts/order, field navigation and legacy search anchors. A real in-memory Pagefind
   index checks metadata matches, German compounds/inflections and partial-match exclusion.

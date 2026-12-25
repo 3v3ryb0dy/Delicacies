@@ -41,6 +41,12 @@ function explorer({
     focus() {
       this.focused = true
     },
+    select() {
+      this.selected = true
+    },
+    dispatchEvent(event) {
+      return this.listeners[event.type]?.(event)
+    },
     matches() {
       return false
     },
@@ -139,7 +145,10 @@ function explorer({
       '[data-sticky-bar]',
       '[data-wip-control]',
       '[data-category-nav]',
-      '[data-navigation-label]'
+      '[data-navigation-label]',
+      '[data-clear-search]',
+      '[data-untested-hits]',
+      '[data-untested-hits-label]'
     ].map((id) => [id, element()])
   )
   singles['#rezept-suche'] = ids['rezept-suche']
@@ -300,6 +309,24 @@ function explorer({
       windowListeners.wheel?.forEach((callback) => callback())
     },
     nav: singles['[data-category-nav]'],
+    clearButton: singles['[data-clear-search]'],
+    untestedHits: singles['[data-untested-hits]'],
+    untestedHitsLabel: singles['[data-untested-hits-label]'],
+    press(key, target = {}, options = {}) {
+      const event = {
+        key,
+        target,
+        defaultPrevented: false,
+        preventDefault() {
+          this.defaultPrevented = true
+        },
+        ...options
+      }
+      const scope = target === ids['rezept-suche'] ? target : target.isResult ? ids['suche-bereich'] : null
+      if (scope) scope.listeners.keydown(event)
+      else documentListeners.keydown(event)
+      return event.defaultPrevented
+    },
     flushFrames,
     scroll() {
       windowListeners.scroll.forEach((callback) => callback())
@@ -514,6 +541,7 @@ test('WIP toggles do not scroll and category links use the measured header offse
 test('WIP toggles refresh fallback search without scrolling', async () => {
   const ui = explorer()
   ui.input('Cloud')
+  ui.scrollCalls.length = 0
   await ui.enter()
   assert.equal(ui.scrollCalls.length, 1)
   ui.scrollCalls.length = 0
@@ -536,6 +564,7 @@ test('WIP toggles refresh Pagefind matches and empty results without scrolling',
     }
   })
   ui.input('Cloud')
+  ui.scrollCalls.length = 0
   await ui.toggle(true)
   assert.equal(ui.ids['rezept-status'].textContent, '1 Treffer')
   await ui.toggle(false)
@@ -568,11 +597,11 @@ test('Pagefind receives the WIP filter with other filters and stale searches can
     }
   })
   ui.category('brot')
-  const oldSearch = ui.search('Burger')
+  const oldSearch = ui.search('Burgerr')
   await flush()
   assert.deepEqual(JSON.parse(JSON.stringify(pending[0].options.filters)), { wip: ['false'] })
   ui.toggle(true)
-  const newSearch = ui.search('Burger')
+  const newSearch = ui.search('Burgerr')
   await flush()
   assert.deepEqual(pending[1].options, undefined)
   pending[1].resolve({
@@ -616,7 +645,7 @@ test('a reconstructed history entry restores filters and exact scroll position i
 test('restored search waits for results before restoring position', async () => {
   let resolveSearch
   const ui = explorer({
-    snapshot: { ...savedOverview, url: 'https://cook.test/?q=Cloud#brot', query: 'Cloud' },
+    snapshot: { ...savedOverview, url: 'https://cook.test/?q=Clowd#brot', query: 'Clowd' },
     navigationType: 'reload',
     pagefind: {
       init: async () => {},
@@ -628,7 +657,7 @@ test('restored search waits for results before restoring position', async () => 
   })
   await flush()
   ui.flushFrames()
-  assert.equal(ui.ids['rezept-suche'].value, 'Cloud')
+  assert.equal(ui.ids['rezept-suche'].value, 'Clowd')
   assert.equal(ui.ids['rezept-liste'].hidden, false)
   assert.equal(ui.scrollCalls.length, 0)
   resolveSearch({
@@ -816,7 +845,7 @@ test('field navigation cancels the automatic scroll of an older search', async (
     }
   })
   await ui.settled()
-  ui.input('Burger')
+  ui.input('Burgerr')
   await ui.enter()
   const jump = ui.fundstelle('suche-titel')
   await flush()
@@ -834,7 +863,7 @@ test('field navigation cancels the automatic scroll of an older search', async (
   pending[0](result)
   await flush()
   assert.equal(ui.win.location.hash, '#suche-titel')
-  assert.equal(ui.ids['rezept-suche'].value, 'Burger')
+  assert.equal(ui.ids['rezept-suche'].value, 'Burgerr')
   assert.equal(ui.scrollCalls.length, scrollCount, 'the older search must not jump back to the results heading')
 })
 
@@ -910,7 +939,7 @@ test('Pagefind metadata determines groups while preserving relevance within each
       })
     }
   })
-  await ui.search('Pfifferling')
+  await ui.search('Pfiferling')
   assert.deepEqual(ui.groups().map(resultTitles), [
     ['Rinderfilet mit Pfifferlingsrisotto', 'Pfifferlingscremesuppe'],
     ['Pilzpfanne'],
@@ -994,6 +1023,9 @@ test('typing and deleting update results without scrolling; Enter still scrolls 
   const ui = explorer()
   await ui.settled()
   t.mock.timers.enable({ apis: ['setTimeout'] })
+  // The page is at the top: results begin below the bar.
+  for (const id of ['rezept-liste', 'suche-bereich'])
+    ui.ids[id].getBoundingClientRect = () => ({ top: 400, bottom: 3000 })
   for (const query of ['B', 'Bu', 'Bur', 'Burger', 'Burgers', 'Burger', 'B', '']) {
     ui.input(query)
     t.mock.timers.tick(180)
@@ -1020,7 +1052,9 @@ test('asynchronous search retains the list and navigation until a complete repla
   })
   await ui.settled()
   t.mock.timers.enable({ apis: ['setTimeout'] })
-  ui.input('Bu')
+  for (const id of ['rezept-liste', 'suche-bereich'])
+    ui.ids[id].getBoundingClientRect = () => ({ top: 400, bottom: 3000 })
+  ui.input('Bx')
   t.mock.timers.tick(180)
   await flush()
   assert.equal(ui.ids['rezept-liste'].hidden, false, 'Keep the overview while the first query is loading')
@@ -1042,7 +1076,7 @@ test('asynchronous search retains the list and navigation until a complete repla
   assert.equal(ui.scrollCalls.length, 0)
   const firstGroup = ui.groups()[0]
   const replacements = t.mock.method(ui.ids['suche-liste'], 'replaceChildren')
-  ui.input('Bur')
+  ui.input('Bxr')
   t.mock.timers.tick(180)
   await flush()
   assert.equal(ui.ids['suche-bereich'].attributes['aria-busy'], 'true')
@@ -1075,7 +1109,7 @@ test('asynchronous search retains the list and navigation until a complete repla
   assert.equal(ui.ids['suche-bereich'].attributes['aria-busy'], undefined)
   assert.equal(ui.scrollCalls.length, 0)
 
-  ui.input('Burg')
+  ui.input('Bxrg')
   t.mock.timers.tick(180)
   await flush()
   ui.input('')
@@ -1087,4 +1121,123 @@ test('asynchronous search retains the list and navigation until a complete repla
   await flush()
   assert.equal(ui.ids['rezept-liste'].hidden, false, 'Cancelled search cannot replace the restored overview')
   assert.equal(ui.scrollCalls.length, 0)
+})
+
+test('typing shows matches from the page at once, without a pause or a request', async (t) => {
+  const search = t.mock.fn(async () => ({ results: [] }))
+  const ui = explorer({ pagefind: { init: async () => {}, search } })
+  await ui.settled()
+  t.mock.timers.enable({ apis: ['setTimeout'] })
+  for (const query of ['Bu', 'Bur', 'Burger']) {
+    ui.input(query)
+    assert.equal(ui.ids['rezept-liste'].hidden, true, query)
+    assert.equal(ui.ids['rezept-status'].textContent, '1 Treffer', query)
+  }
+  t.mock.timers.tick(1000)
+  await flush()
+  assert.equal(search.mock.callCount(), 0)
+  // An unknown word asks Pagefind once, after a pause.
+  ui.input('Burgerx')
+  ui.input('Burgerxy')
+  t.mock.timers.tick(179)
+  await flush()
+  assert.equal(search.mock.callCount(), 0)
+  t.mock.timers.tick(1)
+  await flush()
+  assert.deepEqual(
+    search.mock.calls.map((call) => call.arguments[0]),
+    ['Burgerxy']
+  )
+})
+
+test('typing in the middle of the list brings the start of the results below the bar', async () => {
+  const ui = explorer()
+  await ui.settled()
+  ui.input('B')
+  assert.equal(ui.scrollCalls.length, 0, 'one letter keeps the reading position')
+  ui.ids['suche-bereich'].getBoundingClientRect = () => ({ top: -500, bottom: 3000 })
+  ui.input('Burger')
+  assert.deepEqual(ui.scrollCalls, [{ top: 284, behavior: 'instant' }])
+  ui.ids['suche-bereich'].getBoundingClientRect = () => ({ top: 16, bottom: 3000 })
+  ui.input('Burger B')
+  assert.equal(ui.scrollCalls.length, 1, 'later letters keep the position')
+})
+
+test('matches hidden by the switch are counted and can be shown at once', async () => {
+  const search = async () => assert.fail('known recipes must not ask Pagefind')
+  const ui = explorer({ pagefind: { init: async () => {}, search } })
+  await ui.settled()
+  ui.input('Burger')
+  assert.equal(ui.untestedHits.hidden, false)
+  assert.equal(ui.untestedHitsLabel.textContent, '+1 in der Versuchsküche anzeigen')
+  ui.input('Cloud')
+  assert.equal(ui.ids['rezept-status'].textContent, 'Keine Treffer')
+  assert.equal(ui.ids['suche-leer'].textContent, 'Kein Treffer bei den bewährten Rezepten.')
+  assert.equal(ui.untestedHitsLabel.textContent, '1 Treffer in der Versuchsküche anzeigen')
+  ui.press('ArrowDown', ui.ids['rezept-suche'])
+  assert.equal(ui.untestedHits.focused, true, 'without visible results the arrow key leads to the hint')
+  ui.untestedHits.listeners.click({ detail: 1 })
+  assert.equal(ui.ids['show-wip'].checked, true)
+  assert.equal(ui.ids['show-wip'].focused, true)
+  assert.equal(ui.ids['rezept-status'].textContent, '1 Treffer')
+  assert.equal(ui.untestedHits.hidden, true)
+  await ui.toggle(false)
+  // A tag filter applies to the hidden matches as well.
+  ui.tag()
+  await flush()
+  assert.equal(ui.untestedHits.hidden, true)
+})
+
+test('the search works from the keyboard: slash, arrows and Escape', async () => {
+  const ui = explorer()
+  await ui.settled()
+  const input = ui.ids['rezept-suche']
+  assert.equal(ui.press('/', {}, { ctrlKey: true }), false)
+  assert.equal(ui.press('/', { closest: () => ({}) }), false, 'typing a slash in a field stays possible')
+  assert.equal(input.focused, undefined)
+  assert.equal(ui.press('/', {}, { shiftKey: true }), true, 'Shift+7 types a slash on a German keyboard')
+  assert.ok(input.focused && input.selected)
+
+  assert.equal(ui.press('ArrowDown', input), false, 'without results the key keeps its meaning')
+  ui.input('Burger')
+  const links = [0, 1].map(() => ({
+    isResult: true,
+    focus() {
+      this.focused = true
+    }
+  }))
+  ui.ids['suche-liste'].querySelectorAll = () => links
+  assert.equal(ui.press('ArrowDown', input, { isComposing: true }), false)
+  ui.press('ArrowDown', input)
+  assert.equal(links[0].focused, true)
+  ui.press('ArrowDown', links[0])
+  assert.equal(links[1].focused, true)
+  assert.equal(ui.press('ArrowDown', links[1]), true, 'the last result keeps focus')
+  input.focused = false
+  ui.press('ArrowUp', links[0])
+  assert.equal(input.focused, true)
+  input.focused = false
+  ui.press('Escape', links[1])
+  assert.equal(input.focused, true)
+  assert.equal(input.value, 'Burger', 'Escape first returns to the field')
+  ui.press('Escape', input)
+  assert.equal(input.value, '')
+  assert.equal(ui.ids['rezept-liste'].hidden, false)
+})
+
+test('clearing keeps the field focused and creates one history entry', async () => {
+  const ui = explorer()
+  await ui.settled()
+  ui.input('Burger')
+  const entries = ui.history.length
+  let prevented = false
+  ui.clearButton.listeners.mousedown({ preventDefault: () => (prevented = true) })
+  assert.ok(prevented, 'pressing the button must not blur the field')
+  ui.clearButton.listeners.click()
+  assert.equal(ui.ids['rezept-suche'].value, '')
+  assert.equal(ui.ids['rezept-suche'].focused, true)
+  assert.equal(ui.win.location.search, '')
+  assert.equal(ui.history.length, entries + 1)
+  ui.clearButton.listeners.click()
+  assert.equal(ui.history.length, entries + 1)
 })
