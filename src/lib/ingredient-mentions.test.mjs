@@ -115,3 +115,58 @@ test('links explicit amounts during assembly but does not guess another componen
     ['20 g']
   )
 })
+
+test('keeps the mushroom choice in the ingredient list and uses a short sheet label', () => {
+  const [mushrooms] = mentions(
+    ['400 g Champignons oder eine Mischung mit Austernpilzen'],
+    'Pilze in Scheiben schneiden.'
+  )
+  assert.deepEqual([mushrooms.text, mushrooms.name, mushrooms.amount], ['Pilze', 'Pilze', '400 g'])
+})
+
+test('uses short preparation nouns for alternatives with a shared measure', () => {
+  const parts = mentions(
+    [
+      '40 g Weißbrot oder Toastbrot',
+      '150 g Gouda oder Emmentaler',
+      '150 g Carnaroli- oder Arborio-Reis',
+      '1 EL Rotweinessig oder Sherryessig'
+    ],
+    'Brot, Käse, Reis und Essig bereitstellen.'
+  )
+  assert.deepEqual(
+    parts.map((m) => [m.amount, m.name]),
+    [
+      ['40 g', 'Brot'],
+      ['150 g', 'Käse'],
+      ['150 g', 'Reis'],
+      ['1 EL', 'Essig']
+    ]
+  )
+})
+test('keeps alternative quantities, countable nouns and distinguishing qualifiers', () => {
+  const parts = mentions(
+    [
+      '5 g Trockenhefe oder ca. 15 g Frischhefe',
+      '2 kleine Romana-Salatherzen oder etwas Blattsalat',
+      '1 TL helle Sojasauce',
+      '1 TL dunkle Sojasauce'
+    ],
+    'Hefe und Salat bereitstellen. 1 TL helle Sojasauce und 1 TL dunkle Sojasauce verrühren.'
+  )
+  assert.deepEqual(
+    parts.map((m) => m.name),
+    ['Trockenhefe oder ca. 15 g Frischhefe', 'Romana-Salatherzen', 'helle Sojasauce', 'dunkle Sojasauce']
+  )
+})
+test('labels optional alternatives separately at their point of use', () => {
+  const parts = mentions(
+    ['n.B. Kakaopulver oder Rosinen'],
+    'Rosinen hinzugeben.',
+    'Für die andere Variante mit Kakaopulver verrühren.'
+  )
+  assert.deepEqual(
+    parts.map((m) => m.name),
+    ['Rosinen', 'Kakaopulver']
+  )
+})

@@ -215,6 +215,10 @@ line break stays on the same page. This also applies to the Thermomix method.
 - For repeated names, distinguish the ingredients and state the amounts in the prose.
   Check the rendered labels, particularly for alternatives, divided quantities and assembly.
   Unresolved wording remains plain text. Add aliases only for unambiguous equivalents.
+- For alternatives with a shared amount, the Merkzettel uses the short noun from the method
+  when unambiguous (e.g. `Käse` for `Gouda oder Emmentaler`). Keep the full choice in the list.
+  Preserve separate measures for alternatives such as dry and fresh yeast. Check countable nouns,
+  distinguishing qualifiers and optional alternatives used at different stages.
 - Salt and pepper to taste, including white and black pepper, stay plain in the instructions
   and off the Merkzettel. Still list and check them. Fixed amounts, including pinches,
   remain highlighted.

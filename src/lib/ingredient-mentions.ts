@@ -3,7 +3,6 @@ import type { IngredientGroup, PreparationGroup } from './recipe-body.ts'
 // Only aliases of ingredients present in this component can match.
 const aliases: Record<string, string[]> = {
   'Weizenmehl Type 405': ['Mehl', 'Weizenmehl'],
-  'Champignons oder eine Mischung mit Austernpilzen': ['Pilze'],
   'Shiitake und Shimeji': ['Pilze'],
   'Thunfischloin am Stück': ['Thunfisch'],
   'Rinderschulter, Rindernacken oder ausgelöste Short Ribs': ['Rindfleisch'],
@@ -120,7 +119,7 @@ const explicit = new RegExp(
 )
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
-type Use = { amount: string; stated?: string; total?: string }
+type Use = { word: string; amount: string; stated?: string; total?: string }
 type Ingredient = { item: string; uses: Use[]; name: string; amount: string; names: string[] }
 export type Mention = { text: string; name?: string; amount?: string; prefix?: string }
 
@@ -191,6 +190,24 @@ function chooseEntry(candidates: Ingredient[], amount: string | undefined, modif
   return undefined
 }
 
+// Shorten only the label. Matching and quantity checks still use the full ingredient.
+function sheetName(entry: Ingredient | undefined, word: string, counted: boolean, ambiguous: boolean) {
+  if (!entry) return word === 'Wassers' ? 'Wasser' : word
+  const { name, amount } = entry
+  if (counted) return word === name + 'n' ? name : word
+  if (word === 'Korinthen') return word
+  if (ambiguous) return name
+  const [first, alternative] = name.split(' oder ')
+  if (!alternative) return name
+  // Different measures belong to their respective alternatives (e.g. dry vs fresh yeast).
+  if (quantity.test(alternative) || /^(?:mindestens|höchstens) /.test(alternative)) return name
+  // A piece count needs its countable noun, even when the prose just says “Salat”.
+  if (amount && !amount.includes(' ') && alternative.startsWith('etwas ')) return first
+  if (word.includes(' oder ')) return aliases[name]?.[0] ?? name
+  if (word === first + 'n') return first
+  return word
+}
+
 function annotate(
   group: PreparationGroup,
   entries: Ingredient[],
@@ -245,13 +262,22 @@ function annotate(
       // Only a new addition or a stated remainder reopens an already used ingredient.
       const count =
         before.match(/(?:^| )([0-9]+) $/)?.[1] ?? (match[1] === 'Ei' && /[Ee]in $/.test(before) ? '1' : undefined)
-      const counted = count && !local
+      const counted = Boolean(count && !local)
+      const word = match[1]
+      // Optional alternatives can be used in different paragraphs of the same method.
+      const newAlternative =
+        entry &&
+        !entry.amount &&
+        entry.name.includes(' oder ') &&
+        entry.name.split(' oder ').includes(word) &&
+        !entry.uses.some((use) => use.word === word)
       if (
         !local &&
         entry &&
         entry.uses.length &&
         !remainder &&
         !counted &&
+        !newAlternative &&
         !/^ (?:und [^.!?]+ )?(?:unterrühren|unterheben|hinzufügen|zugeben)\b/.test(after)
       )
         continue
@@ -269,18 +295,17 @@ function annotate(
         local && /[Vv]on(?: den)? $/.test(before.slice(0, exact!.index))
           ? after.match(/^ (?:zunächst |etwa )?([\d¼½¾]+ (?:ml|EL|TL|g)) /)?.[1]
           : undefined
-      const amount = portion ?? local ?? (counted ? count : remainder ? 'Rest' : (entry?.amount ?? ''))
-      if (entry) entry.uses.push({ amount, stated: local ?? count, total: portion ? local : undefined })
+      const amount = portion ?? local ?? count ?? (remainder ? 'Rest' : (entry?.amount ?? ''))
+      if (entry) entry.uses.push({ word, amount, stated: local ?? count, total: portion ? local : undefined })
       else unresolved.push({ word: match[1], amount })
       // Keep seasoning in the editorial audit, but leave it as plain text in the recipe.
       if (!amount && /^(?:Salz|Pfeffer|weißer Pfeffer|[Ss]alzen|pfeffern)$/.test(match[1])) continue
-      const name =
-        counted || match[1] === 'Korinthen' ? match[1] : (entry?.name ?? (match[1] === 'Wassers' ? 'Wasser' : match[1]))
+      const name = sheetName(entry, word, counted, candidates.length > 1)
       const detail = exact?.[2].trim()
       const qualifier =
         detail && /^(?:zarte|kernige|edelsüßes|rosenscharfes)$/.test(detail)
           ? detail
-          : detail && /^(?:weichen|gereiften|weißen)(?:,|$)/.test(detail)
+          : detail && /^(?:weichen|gereiften|weißen|groben)(?:,|$)/.test(detail)
             ? detail.split(',')[0].replace(/en$/, 'er')
             : ''
       const display = qualifier && !name.startsWith(qualifier + ' ') ? qualifier + ' ' + name : name
