@@ -36,4 +36,6 @@ tags: [fleisch, deutsch]
 
 Passendes Gemüse: [Karotten](karotten.md), [Brokkoli](brokkoli.md)
 
+Passende Salate: [Krautsalat](krautsalat.md), [Möhrensalat mit Zitrone und Dijonsenf](moehrensalat.md)
+
 Passende Beilage: Kartoffelstampf.

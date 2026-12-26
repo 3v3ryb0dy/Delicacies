@@ -11,15 +11,16 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-143 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+147 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
-### Vorspeisen (13)
+### Vorspeisen (14)
 
 - [Auberginen mit Buttermilchsauce und Granatapfel](recipes/auberginen-mit-buttermilchsauce.md)
 - [Chinesische Potstickers mit Schweinefleisch und Shiitake](recipes/chinesische-potstickers.md) _(Ungetestet)_
 - [Hähnchen-Satay mit Erdnusssauce](recipes/haehnchen-satay-mit-erdnusssauce.md) _(Ungetestet)_
 - [Hähnchen-Shiso-Gyoza mit Ponzu](recipes/haehnchen-shiso-gyoza.md) _(Ungetestet)_
+- [Halloumi mit heißen Trauben und Chilihonig](recipes/halloumi-mit-heissen-trauben-und-chilihonig.md) _(Ungetestet)_
 - [Heiße Kirschtomaten auf kaltem Zitronenjoghurt](recipes/kirschtomaten-auf-zitronenjoghurt.md) _(Ungetestet)_
 - [Japanische Gyoza](recipes/japanische-gyoza.md) _(Ungetestet)_
 - [Kaltes Thunfisch-Tataki mit Grapefruit und rosa Beeren](recipes/thunfisch-tataki.md) _(Ungetestet)_
@@ -101,7 +102,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Tom Kha Gai](recipes/tom-kha-gai.md)
 - [Zwiebelsuppe](recipes/zwiebelsuppe.md) _(Ungetestet)_
 
-### Beilagen (13)
+### Beilagen (14)
 
 #### Gemüse
 
@@ -109,6 +110,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Brokkoli (gebraten)](recipes/brokkoli.md)
 - [Butternut-Kürbis mit Chili-Joghurt und Koriandersauce](recipes/butternut-kuerbis-mit-chili-joghurt.md)
 - [Chinesische grüne Bohnen mit Knoblauch und Hackfleisch](recipes/chinesische-gruene-bohnen-mit-knoblauch-und-hackfleisch.md) _(Ungetestet)_
+- [Frisches Kimchi (Geotjeori)](recipes/frisches-kimchi.md) _(Ungetestet)_
 - [Grüne Bohnen mit Orange und gerösteten Haselnüssen](recipes/gruene-bohnen-mit-orange-und-haselnuessen.md) _(Ungetestet)_
 - [Karotten](recipes/karotten.md)
 - [Rosenkohl (gebacken)](recipes/rosenkohl.md)
@@ -122,13 +124,15 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Mejadra](recipes/mejadra.md) _(Ungetestet)_
 - [Sushireis](recipes/sushireis.md) _(Ungetestet)_
 
-### Salate (6)
+### Salate (8)
 
 - [Blumenkohlsalat mit Granatapfel und Pistazien](recipes/blumenkohlsalat-mit-granatapfel.md)
 - [Bohnensalat](recipes/bohnensalat.md)
 - [Farfallesalat (italienisch)](recipes/farfallesalat.md) _(Ungetestet)_
 - [Fattoush](recipes/fattoush.md) _(Ungetestet)_
 - [Gurkensalat mit Joghurt und Dill](recipes/gurkensalat-mit-joghurt-und-dill.md)
+- [Krautsalat](recipes/krautsalat.md) _(Ungetestet)_
+- [Möhrensalat mit Zitrone und Dijonsenf](recipes/moehrensalat.md) _(Ungetestet)_
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
 ### Saucen / Dips / Dressings (24)
