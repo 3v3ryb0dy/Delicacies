@@ -141,7 +141,8 @@ function ingredients(group: IngredientGroup) {
       const names = [name, noun, ...(aliases[noun] ?? [])]
       if (/^Zitronen?$/.test(noun) && item.includes('Schale')) names.push('Zitronenschale', 'Zitronenabrieb')
       if (item.includes('(alt. Korinthen)')) names.push('Korinthen')
-      if (part.includes('grober brauner Zucker') || item.includes('(alt. brauner Zucker)')) names.push('Zucker')
+      if (part.includes('grober brauner Zucker') || /\(alt\. (?:\d+ g )?(?:brauner|weißer) Zucker\)/.test(item))
+        names.push('Zucker')
       if (noun === 'Zitrone' && item.includes('Abrieb')) names.push('Zitronenabrieb')
       if (noun.includes(' oder ')) names.push(...(aliases[noun.split(' oder ')[0]] ?? []))
       if (name.includes(' oder ') && !name.includes('- oder ')) {

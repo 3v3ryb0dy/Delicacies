@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-138 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+143 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (13)
@@ -30,11 +30,12 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Vegetarische Dumplings mit Shiitake](recipes/vegetarische-dumplings-mit-shiitake.md) _(Ungetestet)_
 - [Wontons in Chiliöl](recipes/wontons-in-chilioel.md) _(Ungetestet)_
 
-### Hauptgerichte (36)
+### Hauptgerichte (40)
 
 - [Bärlauch-Hähnchenrouladen mit Weißweinsauce](recipes/baerlauch-haehnchenrouladen-mit-weissweinsauce.md) _(Ungetestet)_
 - [Bouletten](recipes/bouletten.md)
 - [Bouletten (vegetarisch)](recipes/vegetarische-bouletten.md)
+- [Burger-Patties (vegan)](recipes/vegane-burger-patties.md) _(Ungetestet)_
 - [Cremige Miso-Butter-Pasta](recipes/cremige-miso-butter-pasta.md) _(Ungetestet)_
 - [Dal Makhani](recipes/dal-makhani.md) _(Ungetestet)_
 - [Dicker Eierkuchen](recipes/dicker-eierkuchen.md)
@@ -46,6 +47,8 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Halloumi auf lauwarmem Süßkartoffel-Avocado-Salat](recipes/halloumi-auf-ofengemuese.md)
 - [Jakobsmuscheln mit brauner Kapernbutter auf Spargelrisotto](recipes/jakobsmuscheln-mit-spargelrisotto.md) _(Ungetestet)_
 - [Käsefondue Moitié-Moitié](recipes/kaesefondue-moitie-moitie.md)
+- [Königsberger Klopse](recipes/koenigsberger-klopse.md)
+- [Krustenbraten mit Dunkelbiersauce](recipes/krustenbraten.md) _(Ungetestet)_
 - [Kurz gebeizter Lachs aus der Pfanne](recipes/kurz-gebeizter-lachs.md)
 - [Malfatti mit brauner Salbeibutter](recipes/malfatti-mit-brauner-salbeibutter.md) _(Ungetestet)_
 - [Marokkanische Lammhackbällchen](recipes/marokkanische-lammhackbaellchen.md) _(Ungetestet)_
@@ -54,6 +57,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Ochsenbäckchen in Rotweinsauce](recipes/ochsenbaeckchen.md)
 - [Pad Thai](recipes/pad-thai.md)
 - [Pizza (Basis)](recipes/pizza.md) _(Ungetestet)_
+- [Ragout fin (Würzfleisch)](recipes/ragout-fin.md)
 - [Rendang mit Rindfleisch](recipes/rinderrendang.md) _(Ungetestet)_
 - [Rinderfilet mit Pfifferlingsrisotto und Cognac-Thymian-Jus](recipes/rinderfilet-mit-pfifferlingsrisotto.md)
 - [Rindfleisch in Zwiebel-Biersauce](recipes/rindfleisch-in-zwiebel-biersauce.md) _(Ungetestet)_
@@ -69,10 +73,11 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
 
-### Desserts (9)
+### Desserts (10)
 
 - [Cheesecake im Glas](recipes/cheesecake-im-glas.md) _(Ungetestet)_
 - [Chia-Pudding mit Apfel-Kiwi-Kompott](recipes/kokos-chia-pudding.md) _(Ungetestet)_
+- [Crème brûlée](recipes/creme-brulee.md)
 - [Grand-Marnier-Parfait](recipes/grand-marnier-parfait.md) _(Ungetestet)_
 - [Himbeertraum](recipes/himbeertraum.md) _(Ungetestet)_
 - [Kaiserschmarrn](recipes/kaiserschmarrn.md) _(Ungetestet)_

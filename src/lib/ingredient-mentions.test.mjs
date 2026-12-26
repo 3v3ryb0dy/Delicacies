@@ -182,3 +182,13 @@ test('recognizes jars in singular and plural as a unit', () => {
     )
   }
 })
+test('recognizes sugar when a measured refined alternative is given in parentheses', () => {
+  const parts = mentions(
+    ['80 g Muscovadozucker oder Palmzucker (alt. 60 g weißer Zucker)'],
+    'Zucker unter Rühren auflösen.'
+  )
+  assert.deepEqual(
+    parts.map((m) => [m.text, m.amount]),
+    [['Zucker', '80 g']]
+  )
+})

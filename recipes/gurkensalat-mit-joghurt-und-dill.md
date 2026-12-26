@@ -23,4 +23,4 @@ tags: [vegetarisch]
 >
 > Die Gurkenscheiben unterheben. Mit Pfeffer und bei Bedarf noch etwas Salz abschmecken.
 
-Passende Hauptgerichte: [Bouletten](bouletten.md).
+Passende Hauptgerichte: [Bouletten](bouletten.md), [Königsberger Klopse](koenigsberger-klopse.md).

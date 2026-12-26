@@ -10,7 +10,7 @@ tags: [asiatisch]
 
 ## Tipp
 
-> Süß, salzig und sauer sollen ausgewogen sein. Reichlich Sprossen untermischen. Schalotten, Knoblauch, getrocknete Garnelen, Erdnüsse und Thai-Schnittlauch sorgen für Geschmack und Biss.
+> Einweichen vergessen? Nudeln genau 3 Minuten in frisch aufgekochtem Wasser ziehen lassen, dann sofort kalt abschrecken. Sonst werden sie zu weich.
 
 ## Zutaten
 
@@ -18,7 +18,7 @@ tags: [asiatisch]
 
 - 20 g Tamarindenpaste
 - 50 g Fischsauce
-- 80 g Palmzucker (alt. brauner Zucker)
+- 80 g Muscovadozucker oder Palmzucker (alt. 60 g weißer Zucker)
 - 100 ml Wasser
 
 ### Nudeln und Einlagen
@@ -38,7 +38,7 @@ tags: [asiatisch]
 
 ### Sauce
 
-> Tamarindenpaste, Fischsauce, Palmzucker oder braunen Zucker und Wasser verrühren, bis sich der Zucker aufgelöst hat.
+> Tamarindenpaste, Fischsauce, Muscovadozucker oder Palmzucker und Wasser verrühren, bis sich der Zucker aufgelöst hat.
 
 ### Nudeln und Einlagen
 
