@@ -170,3 +170,15 @@ test('labels optional alternatives separately at their point of use', () => {
     ['Rosinen', 'Kakaopulver']
   )
 })
+test('recognizes jars in singular and plural as a unit', () => {
+  for (const amount of ['1 Glas', '2 Gläser']) {
+    const parts = mentions(
+      [amount + ' Sauerkirschen (mit Kirschsaft)'],
+      'Sauerkirschen abgießen und den Saft auffangen.'
+    )
+    assert.deepEqual(
+      parts.map((m) => [m.amount, m.name]),
+      [[amount, 'Sauerkirschen']]
+    )
+  }
+})

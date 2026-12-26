@@ -105,7 +105,7 @@ const aliases: Record<string, string[]> = {
 
 const number = /[\d¼½¾⅓⅔⅛]+(?:,\d+)?(?:–[\d¼½¾⅓⅔⅛]+)?/.source
 const unit =
-  /(?:kg|g|ml|l|cm|EL|TL|Pck\.|Päckchen|Prisen?|Tassen?|Bund|Dose[n]?|Glas|Flasche|Handvoll|Stangen?|Stängel|Scheiben|Stück|Würfel|Zweige?|Spritzer)/
+  /(?:kg|g|ml|l|cm|EL|TL|Pck\.|Päckchen|Prisen?|Tassen?|Bund|Dose[n]?|Glas|Gläser|Flasche|Handvoll|Stangen?|Stängel|Scheiben|Stück|Würfel|Zweige?|Spritzer)/
     .source
 const measure = '(?:(?:kleine[rn]?|dünne|gestrichener) )?' + unit
 const quantity = new RegExp('^(?:ca\\. )?' + number + '(?: ' + measure + ')? ')
