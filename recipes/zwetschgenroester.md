@@ -1,6 +1,8 @@
 ---
 title: Zwetschgenröster
 category: desserts
+image: images/zwetschgenroester
+imageAlt: Zwetschgenröster mit weich gekochten Zwetschgenhälften in dunkelrotem Saft
 servings: 5 Portionen
 source: https://www.chefkoch.de/rezepte/1396481244563065/Zwetschgenroester.html
 tags: [vegetarisch, vegan]

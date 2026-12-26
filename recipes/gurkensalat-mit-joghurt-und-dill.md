@@ -1,8 +1,10 @@
 ---
 title: Gurkensalat mit Joghurt und Dill
 category: salate
+image: images/gurkensalat-mit-joghurt-und-dill
+imageAlt: Dünne Gurkenscheiben in cremigem Joghurtdressing mit gehacktem Dill
+servings: 2–3 Portionen
 tags: [vegetarisch]
-wip: true
 ---
 
 ## Zutaten

@@ -1,11 +1,13 @@
 ---
 title: Samtige Fischsuppe mit Lachs, Garnelen und Zucchini
 category: suppen
+image: images/fischsuppe-mit-lachs-und-garnelen
+imageAlt: Samtige orangefarbene Fischsuppe mit Lachsstücken, Garnelen, Zucchiniwürfeln und Dill
 servings: 4 Portionen
 source: https://www.chefkoch.de/rezepte/1632631270841651/Garnelenschaumsuppe.html
 tags: [fisch, meeresfrüchte]
 wip: true
-note: Eigene Annäherung an die Fischsuppe vom Alten Fritz in Rheinsberg. Gerösteter Garnelenfond nach der Garnelenschaumsuppe von Mathias56 auf Chefkoch, hier mit Wasser statt Hummerfond. Suppe nach Geschmackserinnerung: fein passiert, lieblich und ohne Anisnote.
+note: 'Eigene Annäherung an die Fischsuppe vom Alten Fritz in Rheinsberg. Gerösteter Garnelenfond nach der Garnelenschaumsuppe von Mathias56 auf Chefkoch, hier mit Wasser statt Hummerfond. Suppe nach Geschmackserinnerung: fein passiert, lieblich und ohne Anisnote.'
 ---
 
 ## Tipp

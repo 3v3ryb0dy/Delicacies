@@ -1,6 +1,8 @@
 ---
 title: Kokos-Panna-cotta mit Maracuja
 category: desserts
+image: images/kokos-panna-cotta-mit-maracuja
+imageAlt: Zwei kleine Gläser Kokos-Panna-cotta mit goldgelber Maracujasauce und dunklen Kernen
 servings: 8 kleine Gläser (je ca. 80 ml)
 source: https://www.chefkoch.de/rezepte/1344831239268572/Kokos-Panna-cotta-mit-Maracujasauce.html
 tags: [italienisch]

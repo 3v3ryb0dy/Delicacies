@@ -1,6 +1,8 @@
 ---
 title: Miesmuscheln mit Fenchel und Pastis
 category: hauptgerichte
+image: images/miesmuscheln-mit-fenchel-und-pastis
+imageAlt: Geöffnete Miesmuscheln im cremigen Fenchel-Pastis-Sud mit Fenchelgrün und Zitronenabrieb
 servings: 2 Portionen
 source: https://www.chefkoch.de/rezepte/3007661453642825/Miesmuscheln-mit-Fenchel-und-Pastis.html
 tags: [meeresfrüchte]

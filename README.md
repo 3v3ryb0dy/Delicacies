@@ -11,13 +11,15 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-125 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+138 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
-### Vorspeisen (10)
+### Vorspeisen (13)
 
 - [Auberginen mit Buttermilchsauce und Granatapfel](recipes/auberginen-mit-buttermilchsauce.md)
+- [Chinesische Potstickers mit Schweinefleisch und Shiitake](recipes/chinesische-potstickers.md) _(Ungetestet)_
 - [Hähnchen-Satay mit Erdnusssauce](recipes/haehnchen-satay-mit-erdnusssauce.md) _(Ungetestet)_
+- [Hähnchen-Shiso-Gyoza mit Ponzu](recipes/haehnchen-shiso-gyoza.md) _(Ungetestet)_
 - [Heiße Kirschtomaten auf kaltem Zitronenjoghurt](recipes/kirschtomaten-auf-zitronenjoghurt.md) _(Ungetestet)_
 - [Japanische Gyoza](recipes/japanische-gyoza.md) _(Ungetestet)_
 - [Kaltes Thunfisch-Tataki mit Grapefruit und rosa Beeren](recipes/thunfisch-tataki.md) _(Ungetestet)_
@@ -25,9 +27,10 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Räucherforellencreme mit Apfel und Meerrettich](recipes/raeucherforellencreme.md) _(Ungetestet)_
 - [Rote-Bete-Carpaccio mit Apfel und Walnüssen](recipes/rote-bete-carpaccio.md) _(Ungetestet)_
 - [Thymianpilze auf Zitronenjoghurt mit brauner Butter](recipes/thymianpilze-auf-zitronenricotta.md)
+- [Vegetarische Dumplings mit Shiitake](recipes/vegetarische-dumplings-mit-shiitake.md) _(Ungetestet)_
 - [Wontons in Chiliöl](recipes/wontons-in-chilioel.md) _(Ungetestet)_
 
-### Hauptgerichte (35)
+### Hauptgerichte (36)
 
 - [Bärlauch-Hähnchenrouladen mit Weißweinsauce](recipes/baerlauch-haehnchenrouladen-mit-weissweinsauce.md) _(Ungetestet)_
 - [Bouletten](recipes/bouletten.md)
@@ -46,6 +49,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Kurz gebeizter Lachs aus der Pfanne](recipes/kurz-gebeizter-lachs.md)
 - [Malfatti mit brauner Salbeibutter](recipes/malfatti-mit-brauner-salbeibutter.md) _(Ungetestet)_
 - [Marokkanische Lammhackbällchen](recipes/marokkanische-lammhackbaellchen.md) _(Ungetestet)_
+- [Miesmuscheln mit Fenchel und Pastis](recipes/miesmuscheln-mit-fenchel-und-pastis.md) _(Ungetestet)_
 - [Miso-Butter-Lachs mit Pilzen](recipes/miso-butter-lachs-mit-pilzen.md) _(Ungetestet)_
 - [Ochsenbäckchen in Rotweinsauce](recipes/ochsenbaeckchen.md)
 - [Pad Thai](recipes/pad-thai.md)
@@ -65,15 +69,19 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
 
-### Desserts (5)
+### Desserts (9)
 
 - [Cheesecake im Glas](recipes/cheesecake-im-glas.md) _(Ungetestet)_
+- [Chia-Pudding mit Apfel-Kiwi-Kompott](recipes/kokos-chia-pudding.md) _(Ungetestet)_
 - [Grand-Marnier-Parfait](recipes/grand-marnier-parfait.md) _(Ungetestet)_
 - [Himbeertraum](recipes/himbeertraum.md) _(Ungetestet)_
+- [Kaiserschmarrn](recipes/kaiserschmarrn.md) _(Ungetestet)_
+- [Kokos-Panna-cotta mit Maracuja](recipes/kokos-panna-cotta-mit-maracuja.md) _(Ungetestet)_
 - [Pavlova-Roulade mit Pfirsichen und Brombeeren](recipes/pavlova-roulade.md) _(Ungetestet)_
 - [Zimt-Pavlova mit Pralinécreme und frischen Feigen](recipes/zimt-pavlova.md) _(Ungetestet)_
+- [Zwetschgenröster](recipes/zwetschgenroester.md) _(Ungetestet)_
 
-### Suppen (11)
+### Suppen (12)
 
 - [Bärlauchcremesuppe mit knuspriger Chorizo und Croûtons](recipes/baerlauchcremesuppe-mit-chorizo.md) _(Ungetestet)_
 - [Karottensüppchen](recipes/karottensueppchen.md) _(Ungetestet)_
@@ -82,6 +90,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Pastinakensuppe](recipes/pastinakensuppe.md)
 - [Pfifferlingscremesuppe](recipes/pfifferlingscremesuppe.md)
 - [Rosmarin-Kartoffel-Senf-Süppchen](recipes/rosmarin-kartoffel-senf-sueppchen.md) _(Ungetestet)_
+- [Samtige Fischsuppe mit Lachs, Garnelen und Zucchini](recipes/fischsuppe-mit-lachs-und-garnelen.md) _(Ungetestet)_
 - [Soljanka nach Mama-Art](recipes/soljanka-nach-mama-art.md) _(Ungetestet)_
 - [Súp sữa dừa](recipes/sup-sua-dua.md) _(Ungetestet)_
 - [Tom Kha Gai](recipes/tom-kha-gai.md)
@@ -104,18 +113,20 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 
 - [Kartoffelgratin](recipes/kartoffelgratin.md) _(Ungetestet)_
 - [Kretische Kartoffeln](recipes/kretische-kartoffeln.md) _(Ungetestet)_
-- [Lockerer Basmatireis](recipes/basmatireis.md) _(Ungetestet)_
+- [Lockerer Basmatireis](recipes/basmatireis.md)
 - [Mejadra](recipes/mejadra.md) _(Ungetestet)_
 - [Sushireis](recipes/sushireis.md) _(Ungetestet)_
 
-### Salate (4)
+### Salate (6)
 
 - [Blumenkohlsalat mit Granatapfel und Pistazien](recipes/blumenkohlsalat-mit-granatapfel.md)
 - [Bohnensalat](recipes/bohnensalat.md)
-- [Farfallesalat (italienisch)](recipes/farfallesalat.md) _(In Arbeit, Ungetestet)_
+- [Farfallesalat (italienisch)](recipes/farfallesalat.md) _(Ungetestet)_
+- [Fattoush](recipes/fattoush.md) _(Ungetestet)_
+- [Gurkensalat mit Joghurt und Dill](recipes/gurkensalat-mit-joghurt-und-dill.md)
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
-### Saucen / Dips / Dressings (23)
+### Saucen / Dips / Dressings (24)
 
 - [American Burger Sauce](recipes/american-burger-sauce.md)
 - [Balsamico-Honig-Dressing](recipes/balsamico-honig-dressing.md)
@@ -133,13 +144,14 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Maracuja-Limetten-Dressing](recipes/maracuja-limetten-dressing.md)
 - [Marinade (Grillfleisch)](recipes/marinade.md)
 - [Mayonnaise](recipes/mayonnaise.md)
+- [Muhammara](recipes/muhammara.md) _(Ungetestet)_
 - [Nước chấm](recipes/nuoc-cham.md)
 - [Orangen-Ahorn-Sauce mit Whisky](recipes/orangen-ahorn-sauce-mit-whisky.md) _(Ungetestet)_
 - [Remoulade](recipes/remoulade.md)
-- [Romesco](recipes/romesco.md) _(Ungetestet)_
 - [Schnelle Bratensauce](recipes/schnelle-bratensauce.md) _(Ungetestet)_
 - [Senfbutter](recipes/senfbutter.md) _(Ungetestet)_
 - [Süßliche Sushi-Mayo](recipes/sushi-mayo.md) _(Ungetestet)_
+- [Tsatsiki](recipes/tsatsiki.md)
 
 ### Brot / Brötchen (6)
 
@@ -170,9 +182,10 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Selterswasserkuchen](recipes/selterswasserkuchen.md)
 - [Zitronen-Mohn-Kuchen](recipes/zitronen-mohn-kuchen.md) _(Ungetestet)_
 
-### Torten (1)
+### Torten (2)
 
 - [Honig-Joghurt-Cheesecake](recipes/honig-joghurt-cheesecake.md) _(Ungetestet)_
+- [Spekulatiustorte](recipes/spekulatiustorte.md) _(Ungetestet)_
 
 ### Getränke (1)
 

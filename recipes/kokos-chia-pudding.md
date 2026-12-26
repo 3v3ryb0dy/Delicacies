@@ -1,24 +1,25 @@
 ---
-title: Kokos-Chia-Pudding mit Apfel-Kiwi-Kompott
+title: Chia-Pudding mit Apfel-Kiwi-Kompott
 category: desserts
+image: images/kokos-chia-pudding
+imageAlt: Chia-Pudding im Glas mit stückigem Apfel-Kiwi-Kompott
 servings: 4 Portionen
 source: https://www.chefkoch.de/rezepte/3413151508580722/Chiapudding-mit-Beeren.html
 tags: [vegetarisch, vegan]
 wip: true
-note: Chia-Verhältnis nach ChristinaDuvinage auf Chefkoch, hier mit Kokosdrink statt Milch, Ahornsirup statt Honig und ohne Zimt und Kardamom. Kompott nach Küchengötter, auf Topping-Menge verkleinert.
+note: Chia-Verhältnis nach ChristinaDuvinage auf Chefkoch, hier mit Kokos- oder Mandeldrink statt Milch, Ahornsirup statt Honig und ohne Zimt und Kardamom. Kompott nach Küchengötter, auf Topping-Menge verkleinert.
 ---
 
 ## Tipp
 
-> Für eine cremigere Variante mit mehr Kokosgeschmack 100 ml Kokosdrink durch Kokosmilch ersetzen.\
-> Mit Mandeldrink wird der Pudding milder und schmeckt nicht nach Kokos.
+> Für eine cremigere Kokosvariante 100 ml des Kokosdrinks durch Kokosmilch ersetzen.
 
 ## Zutaten
 
 ### Chia-Pudding
 
 - 80 g Chiasamen
-- 400 ml Kokosdrink (ungesüßt)
+- 400 ml Kokosdrink oder Mandeldrink (ungesüßt)
 - 1 EL Ahornsirup
 - ½ TL Vanillepaste
 
@@ -35,7 +36,7 @@ note: Chia-Verhältnis nach ChristinaDuvinage auf Chefkoch, hier mit Kokosdrink 
 
 ### Chia-Pudding
 
-> Kokosdrink, Ahornsirup und Vanillepaste in einer Schüssel verrühren. Chiasamen gründlich einrühren.
+> Je nach Geschmack Kokosdrink oder Mandeldrink mit Ahornsirup und Vanillepaste in einer Schüssel verrühren. 80 g Chiasamen gründlich einrühren.
 >
 > 10 Minuten quellen lassen und dabei mehrmals umrühren, damit keine Klümpchen entstehen. Abgedeckt über Nacht kalt stellen.
 

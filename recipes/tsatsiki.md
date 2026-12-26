@@ -1,8 +1,10 @@
 ---
 title: Tsatsiki
 category: saucen
+image: images/tsatsiki
+imageAlt: Cremiges Tsatsiki mit fein geraspelter Gurke und Pfeffer in einer kleinen Keramikschale
+servings: 4 Portionen als Dip
 tags: [griechisch, vegetarisch]
-wip: true
 ---
 
 ## Zutaten

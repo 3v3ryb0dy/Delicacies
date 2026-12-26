@@ -1,6 +1,8 @@
 ---
 title: Kaiserschmarrn
 category: desserts
+image: images/kaiserschmarrn
+imageAlt: Goldbrauner Kaiserschmarrn mit Rosinen und einer feinen Schicht Puderzucker
 servings: 4–6 Portionen
 source: https://www.chefkoch.de/rezepte/1031841208350942/Kaiserschmarrn-Tiroler-Landgasthofrezept.html
 tags: [vegetarisch]

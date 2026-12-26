@@ -24,4 +24,4 @@ ingredientTips: [knoblauch-braten]
 
 Passende Hauptgerichte: [Bouletten](bouletten.md).
 
-Passende Sauce: [Romesco](romesco.md).
+Passende Sauce: [Muhammara](muhammara.md).

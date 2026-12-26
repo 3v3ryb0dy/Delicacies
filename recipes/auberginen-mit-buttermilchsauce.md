@@ -33,13 +33,16 @@ ingredientTips: [aubergine-salzen]
 
 ### Auberginen
 
-> Backofen auf 200 °C Ober-/Unterhitze vorheizen.\
 > Auberginen längs halbieren. Der grüne Stiel kann zur Optik dranbleiben, wird aber nicht mitgegessen.\
 > Die Schnittflächen mit einem scharfen Messer drei- bis viermal parallel einschneiden, ohne die Haut zu durchtrennen. Anschließend schräg in Gegenrichtung einschneiden, sodass ein Rautenmuster entsteht.
 >
+> Die Schnittflächen leicht salzen, auch in den Einschnitten, und 30 Minuten ziehen lassen.\
+> Währenddessen den Backofen auf 200 °C Ober-/Unterhitze vorheizen.\
+> Die ausgetretene Flüssigkeit mit Küchenpapier gründlich abtupfen und dabei leicht andrücken.
+>
 > Auberginen mit der Schnittfläche nach oben auf ein mit Backpapier belegtes Blech legen.\
 > Nach und nach mit den gesamten 80 ml Olivenöl bestreichen. Immer wieder warten, bis das Fruchtfleisch das Öl aufgenommen hat.\
-> Mit 1½ TL Zitronenthymianblättchen, Salz und schwarzem Pfeffer bestreuen.\
+> Mit 1½ TL Zitronenthymianblättchen, wenig Salz und schwarzem Pfeffer bestreuen.\
 > 35–40 Minuten rösten, bis das Fruchtfleisch sehr weich und die Oberfläche kräftig gebräunt ist.\
 > Aus dem Ofen nehmen und vollständig abkühlen lassen.
 >

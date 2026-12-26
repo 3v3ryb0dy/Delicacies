@@ -1,6 +1,8 @@
 ---
 title: Fattoush
 category: salate
+image: images/fattoush
+imageAlt: Fattoush mit Gurken, Tomaten, Radieschen, Petersilie und knusprigen Pitastücken mit Sumach
 servings: 6 Portionen
 source: https://www.themediterraneandish.com/fattoush-salad/
 tags: [vegetarisch, vegan]

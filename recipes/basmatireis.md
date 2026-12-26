@@ -7,7 +7,6 @@ imageAlt: Lockerer weißer Basmatireis mit langen, einzelnen Körnern in einer f
 servings: 2–3 Portionen als Beilage
 source: https://www.latimes.com/archives/la-xpm-1999-may-12-fo-36249-story.html
 tags: [asiatisch, vegetarisch, vegan, grundrezept]
-wip: true
 note: Nach Julie Sahnis Quellmethode.
 ingredientTips: [reis-waschen]
 ---
