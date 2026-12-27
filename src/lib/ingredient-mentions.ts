@@ -195,6 +195,9 @@ function chooseEntry(candidates: Ingredient[], amount: string | undefined, modif
 function sheetName(entry: Ingredient | undefined, word: string, counted: boolean, ambiguous: boolean) {
   if (!entry) return word === 'Wassers' ? 'Wasser' : word
   const { name, amount } = entry
+  if (name === 'Pfefferkörner' || name === 'Pfefferbeeren') {
+    return entry.item.match(/(?:schwarze|grüne|rote) (?:Pfefferkörner|Pfefferbeeren)/u)?.[0] ?? name
+  }
   if (counted) return word === name + 'n' ? name : word
   if (word === 'Korinthen') return word
   if (ambiguous) return name

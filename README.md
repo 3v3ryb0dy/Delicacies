@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-147 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+151 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (14)
@@ -74,7 +74,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
 
-### Desserts (10)
+### Desserts (11)
 
 - [Cheesecake im Glas](recipes/cheesecake-im-glas.md) _(Ungetestet)_
 - [Chia-Pudding mit Apfel-Kiwi-Kompott](recipes/kokos-chia-pudding.md) _(Ungetestet)_
@@ -84,6 +84,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Kaiserschmarrn](recipes/kaiserschmarrn.md) _(Ungetestet)_
 - [Kokos-Panna-cotta mit Maracuja](recipes/kokos-panna-cotta-mit-maracuja.md) _(Ungetestet)_
 - [Pavlova-Roulade mit Pfirsichen und Brombeeren](recipes/pavlova-roulade.md) _(Ungetestet)_
+- [Topfenknödel mit Haselnussbröseln](recipes/topfenknoedel.md) _(Ungetestet)_
 - [Zimt-Pavlova mit Pralinécreme und frischen Feigen](recipes/zimt-pavlova.md) _(Ungetestet)_
 - [Zwetschgenröster](recipes/zwetschgenroester.md) _(Ungetestet)_
 
@@ -102,7 +103,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Tom Kha Gai](recipes/tom-kha-gai.md)
 - [Zwiebelsuppe](recipes/zwiebelsuppe.md) _(Ungetestet)_
 
-### Beilagen (14)
+### Beilagen (16)
 
 #### Gemüse
 
@@ -119,9 +120,11 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 #### Sättigungsbeilagen
 
 - [Kartoffelgratin](recipes/kartoffelgratin.md) _(Ungetestet)_
+- [Kartoffelknödel](recipes/kartoffelknoedel.md) _(Ungetestet)_
 - [Kretische Kartoffeln](recipes/kretische-kartoffeln.md) _(Ungetestet)_
 - [Lockerer Basmatireis](recipes/basmatireis.md)
 - [Mejadra](recipes/mejadra.md) _(Ungetestet)_
+- [Serviettenknödel](recipes/serviettenknoedel.md) _(Ungetestet)_
 - [Sushireis](recipes/sushireis.md) _(Ungetestet)_
 
 ### Salate (8)
@@ -135,7 +138,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Möhrensalat mit Zitrone und Dijonsenf](recipes/moehrensalat.md) _(Ungetestet)_
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
-### Saucen / Dips / Dressings (24)
+### Saucen / Dips / Dressings (25)
 
 - [American Burger Sauce](recipes/american-burger-sauce.md)
 - [Balsamico-Honig-Dressing](recipes/balsamico-honig-dressing.md)
@@ -156,6 +159,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Muhammara](recipes/muhammara.md) _(Ungetestet)_
 - [Nước chấm](recipes/nuoc-cham.md)
 - [Orangen-Ahorn-Sauce mit Whisky](recipes/orangen-ahorn-sauce-mit-whisky.md) _(Ungetestet)_
+- [Pfeffersauce](recipes/pfeffersauce.md)
 - [Remoulade](recipes/remoulade.md)
 - [Schnelle Bratensauce](recipes/schnelle-bratensauce.md) _(Ungetestet)_
 - [Senfbutter](recipes/senfbutter.md) _(Ungetestet)_

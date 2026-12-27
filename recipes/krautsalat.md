@@ -2,21 +2,21 @@
 title: Krautsalat
 category: salate
 image: images/krautsalat
-imageAlt: Fein geschnittener Weißkohlsalat mit Zwiebelwürfeln und ganzem Kümmel in klarem Essig-Öl-Dressing
+imageAlt: Fein geschnittener Krautsalat mit Zwiebelwürfeln und ganzem Kümmel in klarem Essig-Öl-Dressing
 servings: 4 Portionen als Beilage
 tags: [deutsch, vegetarisch, vegan]
 wip: true
 source: https://www.lecker.de/klassischer-krautsalat-77673.html
-note: Klassisch mit Essig und Öl, nach Lecker. Mit Kräuteressig statt Weißweinessig. Ca. 20 Minuten Arbeit und mindestens 30 Minuten Ziehzeit.
+note: Nach Lecker, hier mit Spitzkohl und Kräuteressig statt Weißkohl und Weißweinessig. Ca. 20 Minuten Arbeit und mindestens 30 Minuten Ziehzeit.
 ---
 
 ## Tipp
 
-> Am besten am Vortag zubereiten und abgedeckt kalt stellen. Der Kohl wird dann zarter und nimmt mehr Geschmack an.
+> Mit Spitzkohl den Salat am selben Tag zubereiten, damit er Biss behält. Mit Weißkohl lässt er sich gut am Vortag vorbereiten und abgedeckt im Kühlschrank aufbewahren.
 
 ## Zutaten
 
-- 600 g Weißkohl (ca. ½ kleiner Kopf)
+- 600 g Spitzkohl (alternativ Weißkohl)
 - 4 EL Kräuteressig (alternativ Weißweinessig)
 - 1 TL Salz
 - 1 TL Zucker
@@ -27,11 +27,11 @@ note: Klassisch mit Essig und Öl, nach Lecker. Mit Kräuteressig statt Weißwei
 
 ## Zubereitung
 
-> Äußere Blätter vom Weißkohl entfernen und den Strunk keilförmig herausschneiden. Weißkohl in 2–3 mm feine Streifen hobeln oder schneiden.
+> Äußere Blätter vom Kohl entfernen und den Strunk keilförmig herausschneiden. Kohl in 2–3 mm breite Streifen hobeln oder schneiden.
 >
-> Weißkohl in einer großen Schüssel mit 2 EL Kräuteressig, 1 TL Salz und 1 TL Zucker bestreuen. Etwa 5 Minuten kräftig mit den Händen kneten, bis er weicher wird und Saft austritt.
+> Kohl in einer großen Schüssel mit 2 EL Kräuteressig, 1 TL Salz und 1 TL Zucker mischen. Spitzkohl 1–2 Minuten sanft mit den Händen kneten, bis er etwas nachgibt. Weißkohl etwa 5 Minuten kräftig kneten, bis er weicher wird und Saft austritt.
 >
-> Zwiebel fein würfeln. Mit den restlichen 2 EL Kräuteressig und 1½ EL Sonnenblumenöl verrühren. Zusammen mit 1 TL Kümmel unter den Weißkohl mischen.
+> Zwiebel fein würfeln. Mit den restlichen 2 EL Kräuteressig und 1½ EL Sonnenblumenöl verrühren. Zusammen mit 1 TL Kümmel unter den Kohl mischen.
 >
 > Mindestens 30 Minuten ziehen lassen. Mit Salz, schwarzem Pfeffer, Kräuteressig und Zucker abschmecken.
 

@@ -29,4 +29,4 @@ note: Nach gabipan auf Chefkoch.
 >
 > Zimtstange und Gewürznelken herausnehmen. Den Röster warm oder kalt servieren.
 
-Passt dazu: [Kaiserschmarrn](kaiserschmarrn.md).
+Passt dazu: [Kaiserschmarrn](kaiserschmarrn.md) oder [Topfenknödel](topfenknoedel.md).

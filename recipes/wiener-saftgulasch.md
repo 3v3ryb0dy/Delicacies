@@ -51,4 +51,4 @@ note: Zubereitungszeit ca. 4–5 Stunden.
 >
 > Zum Aufbewahren zügig abkühlen lassen und zugedeckt im Kühlschrank kalt stellen. Am nächsten Tag langsam wieder erhitzen und bei Bedarf einen kleinen Schluck Wasser ergänzen.
 
-Passende Beilagen: Kaisersemmeln, Salzkartoffeln oder Semmelknödel.
+Passende Beilagen: Kaisersemmeln, Salzkartoffeln, Semmelknödel oder [Serviettenknödel](serviettenknoedel.md).

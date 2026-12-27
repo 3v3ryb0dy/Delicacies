@@ -192,3 +192,15 @@ test('recognizes sugar when a measured refined alternative is given in parenthes
     [['Zucker', '80 g']]
   )
 })
+
+test('the Merkzettel distinguishes equal amounts of black and green peppercorns', () => {
+  const parts = mentions(
+    ['1 TL schwarze Pfefferkörner (grob zerstoßen)', '1 TL grüne Pfefferkörner'],
+    '1 TL grob zerstoßene schwarze Pfefferkörner mitrösten.',
+    '1 TL grüne Pfefferkörner einrühren.'
+  )
+  assert.deepEqual(
+    parts.map((part) => part.name),
+    ['schwarze Pfefferkörner', 'grüne Pfefferkörner']
+  )
+})

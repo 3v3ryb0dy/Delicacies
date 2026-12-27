@@ -31,4 +31,4 @@ tags: [fleisch, ofen, deutsch]
 
 Passendes Gemüse: [Apfelrotkohl](rotkohl.md), [Rosenkohl](rosenkohl.md)
 
-Passende Beilagen: Kartoffelstampf, Herzoginkartoffeln, Kartoffelklöße
+Passende Beilagen: Kartoffelstampf, Herzoginkartoffeln, [Kartoffelknödel](kartoffelknoedel.md) oder [Serviettenknödel](serviettenknoedel.md).

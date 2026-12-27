@@ -54,4 +54,4 @@ note: Krustenmethode nach Nagi Maehashi, RecipeTin Eats. Mit Kümmel statt Fench
 >
 > Braten mit einem Sägemesser in Scheiben schneiden. Die Sauce neben das Fleisch geben, nicht über die Kruste.
 
-Passende Beilagen: [Apfelrotkohl](rotkohl.md), [Krautsalat](krautsalat.md), Kartoffelklöße.
+Passende Beilagen: [Apfelrotkohl](rotkohl.md), [Krautsalat](krautsalat.md), [Kartoffelknödel](kartoffelknoedel.md) oder [Serviettenknödel](serviettenknoedel.md).
