@@ -2,7 +2,7 @@
 title: Dicker Eierkuchen
 category: hauptgerichte
 image: images/dicker-eierkuchen.webp
-imageAlt: Dicker Eierkuchen mit Weißbrot, Schinkenspeck und goldbrauner Oberfläche
+imageAlt: Dicker Eierkuchen mit Schinken und Salami unter goldbraun gebackenen Brötchenscheiben
 tags: [familienrezept, fleisch, ofen]
 servings: etwa 4 Personen
 ---

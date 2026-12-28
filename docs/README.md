@@ -6,11 +6,13 @@ When asked to add a recipe, complete the whole workflow:
    [`src/config/taxonomy.ts`](../src/config/taxonomy.ts); follow an existing recipe for optional fields.
 2. Follow the [writing guide](#recipe-writing-style) and keep the supplied recipe accurate. Use ingredient bullets, preparation blockquotes, and `###` headings for
    components such as dough or sauce. Inside a blockquote, prefix blank lines with `>` so markdownlint remains happy.
-3. Create the photo with the canonical prompt template in
+3. Create the standalone photo or the reference for a set of variants with the canonical prompt template in
    [`image-generation.md`](image-generation.md): copy that template, replace its placeholders, and add only necessary
-   dish-specific constraints. Do not substitute a generic or differently structured image prompt. Save the reviewed
-   result under `recipes/images/` and run `npm run images:webp` to create the WebP; only the WebP is committed, the
-   PNG or JPEG source stays out of the repository. Then add `image` and a useful German `imageAlt`. Prefer
+   dish-specific constraints. For the other variants, follow [Variant photos](image-generation.md#variant-photos)
+   and edit the same original JPEG. Save the reviewed
+   WebP under `recipes/images/`. Use [Gemini color correction](image-generation.md#gemini-color-correction)
+   for original Gemini JPEGs and `npm run images:webp` for other sources. Keep the original outside
+   the repository. Then add `image` and a useful German `imageAlt`. Prefer
    `image: images/<slug>` without an extension, which uses whichever supported format exists; a named extension must
    match the file on disk.
 4. Save the exact prompt actually submitted, together with its slug and alt text, in
@@ -315,7 +317,9 @@ labels, in the same order in both sections. Use one preparation method for these
 
 List `variantImages` (unique photo slugs, first the recipe slug) and `variantSources` (source
 URLs) in button order in frontmatter. Keep the primary photo, alt and source in the normal
-fields. Follow the photo workflow for each variant, including its own WebP and prompt record.
+fields. Follow [Variant photos](image-generation.md#variant-photos) for the full set. Use one original JPEG
+as the reference, apply the same color correction and crop to every variant, and keep a separate WebP
+and prompt record for each. The reference does not determine the button order.
 See `bun-bo-nam-bo.md` for the full example. The variant photo slug is its shareable
 `?variante=` value. Add redirects for merged recipe URLs in `src/config/recipe-redirects.ts`.
 

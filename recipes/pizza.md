@@ -2,7 +2,7 @@
 title: Pizza (Basis)
 category: hauptgerichte
 image: images/pizza.webp
-imageAlt: Rustikaler Pizzaboden mit Tomaten-Kräuter-Sauce
+imageAlt: Pizza mit luftigem, gebräuntem Rand und Tomatensauce auf einem hellen Teller
 tags: [ofen, italienisch, grundrezept, vegetarisch]
 servings: 6 große Pizzen
 wip: true

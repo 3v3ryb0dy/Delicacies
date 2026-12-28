@@ -1,7 +1,11 @@
 import { parsePairingLinks } from '../../src/lib/recipe-body.ts'
+import { reviewVariantPhotos } from './gemini-image.mjs'
 
 export function reviewRecipe(recipe, body, images, recipeIds) {
   const issues = []
+  if (recipe.variantImages?.length) {
+    issues.push(...reviewVariantPhotos(images.filter((entry) => recipe.variantImages.includes(entry.slug))))
+  }
   const records = images.filter((entry) => entry.slug === recipe.slug)
   if (!recipe.image?.trim() || !recipe.imageAlt?.trim()) issues.push('Provide image and imageAlt.')
   if (records.length !== 1 || !records[0].prompt?.trim() || !records[0].alt?.trim()) {

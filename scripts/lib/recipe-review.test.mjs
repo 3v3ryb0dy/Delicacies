@@ -21,6 +21,25 @@ test('photo and prompt are required independently', () => {
   assert.match(review(source, images, { imageAlt: ' ' })[0], /imageAlt/)
 })
 
+test('Gemini variants share the original JPEG regardless of button order', () => {
+  const settings = { mode: 'Gemini – Nano Banana 3', crop: 10, center: 50 }
+  const base = { ...images[0], ...settings, slug: 'pork', originalJpeg: 'pork.jpeg' }
+  const edit = { ...images[0], ...settings, referenceImages: ['pork.jpeg', 'chicken.jpg'] }
+  const check = (changes = {}, reference = base) =>
+    review(source, [{ ...edit, ...changes }, reference], { variantImages: ['test', 'pork'] })
+
+  assert.deepEqual(check(), [])
+  assert.match(check({ referenceImages: ['chicken.jpg', 'pork.jpeg'] })[0], /first reference/)
+  assert.match(check({ referenceImages: undefined })[0], /first reference/)
+  assert.match(check({}, { ...base, originalJpeg: 'pork.webp' })[0], /originalJpeg/)
+  assert.match(check({ originalJpeg: 'chicken.jpeg' })[0], /originalJpeg/)
+  assert.match(check({ mode: undefined })[0], /Gemini mode/)
+  for (const change of [{ crop: 8 }, { center: 48 }, { crop: undefined }, { center: undefined }]) {
+    assert.match(check(change)[0], /crop and center/)
+  }
+  assert.match(check({ crop: 14 }, { ...base, crop: 14 })[0], /crop and center/)
+})
+
 test('checks headings in each method and rejects duplicate sections', () => {
   assert.match(review(source.replace('### Teig', '### Creme'))[0], /component/)
   assert.match(review(source + '\n## Zubereitung (Thermomix)\n### Creme\n> Mischen.')[0], /Thermomix/)

@@ -68,7 +68,7 @@ Zuerst die [Anleitung für Rezepte und redaktionelle Prüfung](docs/README.md) l
 1. Neue Datei \`recipes/mein-rezept.md\` anlegen, Dateiname bestimmt die Adresse.
 2. Kopf ausfüllen: \`title\`, \`category\` (siehe oben), \`tags\` sowie \`image\` und \`imageAlt\`.
 3. \`## Zutaten\` und \`## Zubereitung\` schreiben, Bilder nach \`recipes/images/\` (Prompt-Vorlage: [Image Generation](docs/image-generation.md)).
-   PNG, JPG und JPEG sind möglich, ausgeliefert wird WebP (\`npm run images:webp\`); im Repo liegt nur die WebP-Datei.
+   Für Original-JPEGs von Gemini die [Farbkorrektur](docs/image-generation.md#gemini-color-correction) mit \`npm run images:gemini\` nutzen. Andere PNG- oder JPEG-Dateien mit \`npm run images:webp\` umwandeln. Nur die WebP-Datei einchecken.
    \`image: images/mein-rezept\` funktioniert ohne Dateiendung; mit Dateiendung muss die Datei genau so existieren.
    Ungetestete Rezepte mit \`wip: true\` markieren: Sie sind standardmäßig ausgeblendet und lassen sich über „Ungetestete Rezepte anzeigen“ einblenden. Die Auswahl wird im Browser gespeichert. Nach dem Testen \`wip\` entfernen oder auf \`false\` setzen.
 4. \`npm run readme\` und danach \`npm run ci\` ausführen. Übersicht und README entstehen automatisch. Der Check prüft
