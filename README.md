@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-171 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+172 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (15)
@@ -157,7 +157,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Möhrensalat mit Zitrone und Dijonsenf](recipes/moehrensalat.md) _(Ungetestet)_
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
-### Saucen / Dips / Dressings (25)
+### Saucen / Dips / Dressings (26)
 
 - [American Burger Sauce](recipes/american-burger-sauce.md)
 - [Balsamico-Honig-Dressing](recipes/balsamico-honig-dressing.md)
@@ -166,6 +166,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Bohnen-Hummus mit Süßkartoffel](recipes/bohnen-hummus.md)
 - [Chimichurri](recipes/chimichurri.md) _(Ungetestet)_
 - [Chinkiang-Essig-Dip](recipes/chinkiang-essig-dip.md) _(Ungetestet)_
+- [Dillsauce](recipes/dillsauce.md) _(Ungetestet)_
 - [Frankfurter Grüne Soße](recipes/frankfurter-gruene-sosse.md) _(Ungetestet)_
 - [Hoisin-Erdnuss-Limetten-Sauce](recipes/hoisin-erdnuss-limetten-sauce.md) _(Ungetestet)_
 - [House Sauce mit Meerrettich und Schalotte](recipes/house-sauce.md) _(Ungetestet)_
