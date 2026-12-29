@@ -94,11 +94,15 @@ note: Rind nach Delightful Plate, Hähnchen und Schwein nach RecipeTin Eats.
 
 > Vom Zitronengras die harten äußeren Blätter entfernen. Das untere weiße Drittel mit dem Messerrücken anquetschen und in grobe Stücke schneiden.
 >
-> 2 Knoblauchzehen fein hacken und mit Zitronengras, 2 EL Limettensaft, 2 EL Fischsauce, Sojasauce, braunem Zucker und 1 EL Pflanzenöl verrühren. Hähnchenoberkeulen oder Hähnchenbrustfilets darin wenden und zugedeckt 1–24 Stunden im Kühlschrank marinieren. Vor dem Braten das Dressing und die Reisnudeln mit den Kräutern vorbereiten.
+> 2 Knoblauchzehen fein hacken und mit Zitronengras, 2 EL Limettensaft, 2 EL Fischsauce, 1 EL heller Sojasauce, 2 EL braunem Zucker und 1 EL Pflanzenöl verrühren.
 >
-> Hähnchen aus der Marinade nehmen und die Zitronengrasstücke abstreifen. In einer großen Pfanne ½ EL Pflanzenöl bei mittlerer Hitze erhitzen. Das Fleisch auf beiden Seiten dunkelgoldbraun braten. Je nach Dicke dauert das insgesamt etwa 6–8 Minuten. An der dicksten Stelle soll es mindestens 2 Minuten lang 70 °C oder mehr erreichen.
+> Hähnchenoberkeulen oder Hähnchenbrustfilets quer zur Faser in etwa 1 cm breite Streifen schneiden. Mit der Marinade vermengen und zugedeckt 1–4 Stunden im Kühlschrank marinieren. Vor dem Braten das Dressing und die Reisnudeln mit den Kräutern vorbereiten.
 >
-> Hähnchen aus der Pfanne nehmen, 5 Minuten ruhen lassen und in dünne Scheiben schneiden.
+> Hähnchenstreifen abtropfen lassen und die Zitronengrasstücke entfernen. In einer großen Pfanne ½ EL Pflanzenöl bei mittlerer bis hoher Hitze erhitzen.
+>
+> Die Streifen in drei Portionen braten. Jeweils nebeneinander in die Pfanne legen und anbraten, bis die Unterseite goldbraun ist. Wenden und unter gelegentlichem Schwenken durchbraten. Wird die Marinade zu schnell dunkel, die Hitze reduzieren. Die Streifen müssen im Kern mindestens 2 Minuten lang 70 °C oder mehr erreichen.
+>
+> Fertige Streifen auf einem Teller warm halten. Dunkle Bratrückstände vor der nächsten Portion entfernen.
 
 ### [Schwein] Bún Thịt Nướng
 
