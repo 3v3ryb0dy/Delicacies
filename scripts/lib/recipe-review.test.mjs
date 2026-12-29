@@ -56,3 +56,21 @@ test('pairings accept plain suggestions and sibling links, reject self and malfo
 test('catches recipe links swallowed by a preparation paragraph', () => {
   assert.match(review(source + '\nPasst zu [Reis](reis.md).')[0], /outside/)
 })
+
+test('ingredient and component recipe links resolve only to other cookbook recipes', () => {
+  const withItem = (item) => review(source.replace('- 1 Ei', '- ' + item))
+  assert.deepEqual(withItem('100 g [Reis](reis.md)'), [])
+  assert.deepEqual(review(source.replace('### Teig', '### [Teig](reis.md)')), [])
+  assert.match(withItem('[Ei](test.md)')[0], /itself/)
+  assert.match(withItem('[Reis](unknown.md)')[0], /missing/)
+  for (const bad of ['[Ei](../test.md)', '[Ei](https://example.org)', '[Ei](test.md', '[](reis.md)'])
+    assert.match(withItem(bad)[0], /malformed/)
+})
+
+test('component alternatives preserve method headings and require valid sibling targets', () => {
+  const alternate = (id) => review(source.replace('### Teig', `### Teig (alternativ [Reis](${id}.md))`))
+  assert.deepEqual(alternate('reis'), [])
+  assert.match(alternate('test')[0], /itself/)
+  assert.match(alternate('unknown')[0], /missing/)
+  assert.ok(alternate('../reis').some((issue) => issue.includes('malformed')))
+})

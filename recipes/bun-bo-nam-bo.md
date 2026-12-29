@@ -53,7 +53,7 @@ note: Rind nach Delightful Plate, Hähnchen und Schwein nach RecipeTin Eats.
 - 6 EL Rapsöl (je 3 EL für Marinade und Pfanne)
 - ¾ TL Natron
 
-### Nước chấm
+### [Nước chấm](nuoc-cham.md)
 
 - 4 EL Wasser (warm)
 - 4–5 TL Zucker
@@ -125,5 +125,3 @@ note: Rind nach Delightful Plate, Hähnchen und Schwein nach RecipeTin Eats.
 > Reisnudeln, Salat, Gemüse, Sprossen und Kräuter auf vier Schalen verteilen. 40 g Erdnüsse grob hacken.
 >
 > Das frisch gebratene Fleisch auf die Schalen verteilen. Mit Erdnüssen und 4 EL Röstschalotten bestreuen. Etwas Nước chấm darüberträufeln und den Rest dazu reichen.
-
-Passendes Dressing: [Nước chấm](nuoc-cham.md).

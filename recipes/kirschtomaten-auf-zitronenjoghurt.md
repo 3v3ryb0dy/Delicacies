@@ -25,7 +25,7 @@ ingredientTips: [zitrusschale-abreiben]
 - 1 TL Urfa-Chiliflocken (alternativ ½ TL normale Chiliflocken)
 - ½ TL Meersalzflocken
 - schwarzer Pfeffer
-- Sauerteigbrot oder Focaccia
+- Sauerteigbrot oder [Focaccia](rosmarin-focaccia.md)
 
 ### Zitronenjoghurt
 
@@ -54,5 +54,3 @@ ingredientTips: [zitrusschale-abreiben]
 >
 > Den Joghurt auf einer Platte oder in einer flachen Schüssel verstreichen und in der Mitte eine Mulde formen. Die heißen Tomaten direkt aus dem Ofen mit Knoblauch, Kräutern und dem gesamten Bratensaft daraufgeben.\
 > Mit den übrigen Oreganoblättern und 1 TL Urfa-Chiliflocken (alternativ ½ TL normale Chiliflocken) bestreuen. Sofort mit Sauerteigbrot oder Focaccia servieren.
-
-Passende Beilage: [Rosmarin-Focaccia](rosmarin-focaccia.md).

@@ -18,7 +18,7 @@ ingredientTips: [pilze-braten, knoblauch-braten, zitrusschale-abreiben]
 - ½ Bio-Zitrone (Abrieb und Saft)
 - Olivenöl
 - Salz, Pfeffer
-- 4 kleine Brotscheiben
+- 4 kleine Brotscheiben (z. B. [Rosmarin-Focaccia](rosmarin-focaccia.md))
 
 ## Zubereitung
 

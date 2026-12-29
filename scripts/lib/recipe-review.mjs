@@ -32,13 +32,31 @@ export function reviewRecipe(recipe, body, images, recipeIds) {
       issues.push(name + ': match the component headings and order in Zutaten.')
     }
   }
+  for (const group of body.ingredients) {
+    const title = group.title?.replace(/^\[[^\]]+\]\s+/, '') ?? ''
+    if ([title, ...group.items].some((text) => /[\[\]]|\.md\b/.test(text))) {
+      issues.push('malformed ingredient recipe link: ' + (group.title ?? recipe.slug))
+    }
+    const ids = [
+      group.titleRecipeId,
+      group.alternative?.recipeId,
+      ...Object.values(group.itemLinks ?? {})
+        .flat()
+        .map((part) => part.recipeId)
+    ]
+    for (const id of ids) {
+      if (!id) continue
+      if (id === recipe.slug) issues.push('ingredient links to itself: ' + id)
+      else if (!recipeIds.has(id)) issues.push('missing ingredient recipe: ' + id)
+    }
+  }
   const prose = [
     ...body.tips,
     ...body.preparation.flatMap((group) => group.paragraphs),
     ...body.thermomixPreparation.flatMap((group) => group.paragraphs)
   ]
   if (prose.some((text) => /\.md\)/.test(text))) {
-    issues.push('Recipe link outside "Passt dazu". Put pairings in a separate paragraph after preparation.')
+    issues.push('Recipe link outside Zutaten or "Passt dazu". Put pairings in a separate paragraph after preparation.')
   }
 
   for (const line of body.pairings) {

@@ -17,7 +17,7 @@ wip: true
 - 500 g Kartoffeln
 - Öl (zum Braten oder Frittieren)
 - 200 ml Sahne
-- 150 g Mayonnaise
+- 150 g [Mayonnaise](mayonnaise.md)
 - 50 g Kräuterschmelzkäse
 - 100 g Crème fraîche
 - 50 g Emmentaler (gerieben)

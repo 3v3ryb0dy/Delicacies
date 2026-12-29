@@ -11,7 +11,7 @@ note: Hausvariante mit mittelscharfem Senf, angelehnt an Fox Valley Foodie.
 
 ## Zutaten
 
-- 120 ml Mayonnaise
+- 120 ml [Mayonnaise](mayonnaise.md)
 - 4 TL süßes Gurkenrelish (Sweet Pickle Relish)
 - 2 TL Gewürzgurken (fein gehackt)
 - ¼ TL Weißweinessig

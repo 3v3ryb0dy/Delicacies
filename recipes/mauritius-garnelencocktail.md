@@ -16,7 +16,7 @@ wip: true
 
 ## Zutaten
 
-### Dressing
+### Dressing (alternativ [Maracuja-Limetten-Dressing](maracuja-limetten-dressing.md))
 
 - 3 EL Maracujasaft oder Maracujamark
 - 2 EL Mangopüree

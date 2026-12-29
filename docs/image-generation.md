@@ -5,23 +5,35 @@ calm look across all recipes: warm, natural, homemade, and without commercial or
 
 ## Workflow
 
-For a recipe with selectable variants, start with [Variant photos](#variant-photos).
+Only Gemini photos receive color correction and optional cropping, including [variant photos](#variant-photos).
 
-1. Copy the prompt below.
-2. Replace the placeholders: `[DISH NAME]` and `[KEY INGREDIENTS / APPEARANCE]`.
-3. Generate the image.
-4. Review the result: are all ingredients plausible and recognizable? Does the portion look realistic?
-5. For Gemini, follow [Gemini color correction](#gemini-color-correction). For ChatGPT and other sources,
-   place the PNG or JPEG under `recipes/images/` and run `npm run images:webp`. This creates or updates
-   the same-name WebP without color correction and retains the source file.
-6. Review the finished WebP. Set `image` and German `imageAlt` in the recipe frontmatter. Save the slug,
-   alt text and exact submitted prompt in [recipe-image-prompts.json](recipe-image-prompts.json).
-   For Nano Banana 3, include `"mode": "Gemini – Nano Banana 3"` on the image record.
+### Gemini in Zen
+
+1. Fill all three placeholders in the [4:3 prompt template](#prompt-template) before opening Gemini.
+   Describe one realistic serving. Leave out sides listed only under “Passt dazu”.
+2. In Zen, open a fresh [Gemini image chat](https://gemini.google.com/image) for each dish.
+   Confirm **Nano Banana 3** and submit once. If interrupted, check the existing chat before retrying.
+3. Check portions, cuts and doneness against the recipe. If several versions exist, compare them
+   and keep the user's preferred one. Download the original JPEG at full size to `~/Downloads/`.
+4. Run [Gemini color correction](#gemini-color-correction) from the original for each crop.
+   Review the WebP at card size, then copy the chosen file to `recipes/images/<slug>.webp`.
+5. Set `image` and German `imageAlt` in the recipe. Save the slug, alt text, exact submitted prompt,
+   `"mode": "Gemini – Nano Banana 3"`, `originalJpeg`, `crop` and `center` in
+   [recipe-image-prompts.json](recipe-image-prompts.json).
+
+### ChatGPT and other sources
+
+Keep the original framing and colors for every image, including variants. Place the PNG or JPEG
+under `recipes/images/` and run `npm run images:webp` for WebP conversion only, without cropping
+or color correction. Review the result and record the slug, prompt and German alt text.
 
 ## Variant photos
 
 Use one photograph as the visual reference for the entire recipe. Switching variants
 should change the food that differs while the rest of the scene stays in place.
+
+The following steps apply to Gemini sets. For ChatGPT, use the same reference for each variant
+and follow [ChatGPT and other sources](#chatgpt-and-other-sources) for conversion.
 
 1. Choose the most useful view of the dish. It can be any variant, even if another
    variant appears first on the page. Generate the reference with the cookbook prompt

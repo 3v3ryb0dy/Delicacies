@@ -13,7 +13,7 @@ ingredientTips: [avocado-schneiden]
 
 ## Zutaten
 
-### Chimichurri
+### Chimichurri (alternativ [Chimichurri mit Koriander und Limette](chimichurri.md))
 
 - 10 g Petersilie
 - 1 Knoblauchzehe

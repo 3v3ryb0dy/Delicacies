@@ -8,7 +8,7 @@ tags: [grundrezept, vegetarisch]
 
 ## Zutaten
 
-- 200 ml Mayonnaise
+- 200 ml [Mayonnaise](mayonnaise.md)
 - ¼ Karotte (klein)
 - 20 g Gewürzgurken
 - ⅛ Apfel

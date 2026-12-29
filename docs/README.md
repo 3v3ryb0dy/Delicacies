@@ -9,9 +9,9 @@ When asked to add a recipe, complete the whole workflow:
 3. Create the standalone photo or the reference for a set of variants with the canonical prompt template in
    [`image-generation.md`](image-generation.md): copy that template, replace its placeholders, and add only necessary
    dish-specific constraints. For the other variants, follow [Variant photos](image-generation.md#variant-photos)
-   and edit the same original JPEG. Save the reviewed
+   and edit the same original image. Save the reviewed
    WebP under `recipes/images/`. Use [Gemini color correction](image-generation.md#gemini-color-correction)
-   for original Gemini JPEGs and `npm run images:webp` for other sources. Keep the original outside
+   for original Gemini JPEGs. Convert ChatGPT and other images with `npm run images:webp` without cropping or color correction. Keep the original outside
    the repository. Then add `image` and a useful German `imageAlt`. Prefer
    `image: images/<slug>` without an extension, which uses whichever supported format exists; a named extension must
    match the file on disk.
@@ -184,6 +184,11 @@ Pairings:
 
 Ingredients:
 
+- Link prepared ingredients to sibling recipes directly in the list, e.g. `- 4 [Burger Buns](burger-buns.md)` or `- ½ Portion [Tempura-Teig](tempura-teig.md)`. Keep amounts outside links. Link only an appropriate recipe, never automatically by name.
+- For a component made from scratch, link its entire ingredient heading, e.g. `### [Nước chấm](nuoc-cham.md)`. Use a plain matching heading in preparation. Keep the actual quantities and steps in the current recipe. Keep variant markers separate and use plain headings for labelled variants.
+- For a different version of a component, append `(alternativ [Krautsalat mit Kümmel](krautsalat.md))` to the ingredient heading. Keep the plain component name in preparation. The alternative appears beneath the heading and stays separate from the quantities.
+- Only valid sibling targets are allowed. The check rejects missing, self-referential and malformed links. Ingredient matching, search and structured data use the plain label. Keep serving suggestions in the final pairing line.
+
 - One bullet per ingredient, quantity first: `- 70 g Butter (weich)`. Use `g`, `ml`, `EL` and `TL`.
 - When setting or scaling the number of servings, prefer quantities that use common package sizes sensibly and avoid awkward leftovers. Treat this as a soft preference: preserve the supplied recipe and its ratios, and do not force package use by introducing unusual serving counts or unnecessarily precise ingredient amounts.
 - Put short details in parentheses. Use `n.B.` for optional additions within the relevant component; small optional additions do not need their own heading.
@@ -317,9 +322,9 @@ labels, in the same order in both sections. Use one preparation method for these
 
 List `variantImages` (unique photo slugs, first the recipe slug) and `variantSources` (source
 URLs) in button order in frontmatter. Keep the primary photo, alt and source in the normal
-fields. Follow [Variant photos](image-generation.md#variant-photos) for the full set. Use one original JPEG
-as the reference, apply the same color correction and crop to every variant, and keep a separate WebP
-and prompt record for each. The reference does not determine the button order.
+fields. Follow [Variant photos](image-generation.md#variant-photos) for the full set. Use one original
+as the reference and keep a separate WebP and prompt record for each variant. Only Gemini sets
+use a shared color correction and crop. The reference does not determine the button order.
 See `bun-bo-nam-bo.md` for the full example. The variant photo slug is its shareable
 `?variante=` value. Add redirects for merged recipe URLs in `src/config/recipe-redirects.ts`.
 

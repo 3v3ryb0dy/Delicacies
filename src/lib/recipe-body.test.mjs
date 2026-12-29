@@ -162,3 +162,29 @@ test('Passt zu suggestions render separately from the last preparation step', ()
     assert.deepEqual(body.preparation, [{ paragraphs: ['Abschmecken.'] }])
   }
 })
+
+test('ingredient and heading links keep plain names for quantities, variants, search and structured data', () => {
+  const {
+    ingredients: [group]
+  } = parseRecipeBody(
+    '## Zutaten\n### [Nước chấm](nuoc-cham.md)\n- 2 EL Wasser\n- 1 [Bun](burger-buns.md) oder [Focaccia](rosmarin-focaccia.md)'
+  )
+  assert.equal(group.title, 'Nước chấm')
+  assert.equal(group.titleRecipeId, 'nuoc-cham')
+  assert.deepEqual(group.items, ['2 EL Wasser', '1 Bun oder Focaccia'])
+  assert.deepEqual(
+    group.itemLinks[1].map((s) => s.recipeId),
+    [undefined, 'burger-buns', undefined, 'rosmarin-focaccia']
+  )
+})
+
+test('a component alternative is separate from the title and ingredient quantities', () => {
+  const [group] = parseRecipeBody(
+    '## Zutaten\n### Salat (alternativ [Krautsalat](krautsalat.md))\n- 200 g Kohl'
+  ).ingredients
+  assert.deepEqual(group, {
+    title: 'Salat',
+    alternative: { text: 'Krautsalat', recipeId: 'krautsalat' },
+    items: ['200 g Kohl']
+  })
+})

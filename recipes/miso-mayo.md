@@ -16,7 +16,7 @@ note: Annäherung an die liebliche Miso-Mayo bei Kōji in Berlin, auf Basis des 
 
 ## Zutaten
 
-- 5 EL Mayonnaise (mild)
+- 5 EL [Mayonnaise](mayonnaise.md) (mild)
 - 1 EL Misopaste (weiß)
 - 1 EL Honig (mild, flüssig)
 

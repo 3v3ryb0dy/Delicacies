@@ -16,7 +16,7 @@ note: Nach Lindsay Ostrom, Pinch of Yum.
 
 ## Zutaten
 
-- 120 ml Mayonnaise
+- 120 ml [Mayonnaise](mayonnaise.md)
 - 2 EL Ketchup
 - 1 TL Meerrettich (gerieben, aus dem Glas, kein Sahnemeerrettich)
 - 1 TL Worcestersauce

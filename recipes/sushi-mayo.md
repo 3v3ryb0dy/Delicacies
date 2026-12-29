@@ -16,7 +16,7 @@ note: Nach der schnellen Variante mit fertiger Mayonnaise von Namiko Hirasawa Ch
 
 ## Zutaten
 
-- 120 ml Mayonnaise (mild)
+- 120 ml [Mayonnaise](mayonnaise.md) (mild)
 - 1 EL Reisessig (ungesüßt, ersatzweise ½ EL Weißweinessig)
 - 1½ TL Zucker
 

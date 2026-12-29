@@ -13,7 +13,7 @@ tags: [grundrezept, vegetarisch]
 
 ## Zutaten
 
-- 150 g Mayonnaise
+- 150 g [Mayonnaise](mayonnaise.md)
 - 40 g Ketchup
 - 20 g Senf (mittelscharf)
 - 30 g Gewürzgurken (sehr fein gehackt)

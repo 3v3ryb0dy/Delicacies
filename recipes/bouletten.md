@@ -25,10 +25,13 @@ tags: [fleisch, deutsch]
 
 ## Zubereitung
 
-> Brot mit 50 ml Milch vermengen und 5 Minuten ziehen lassen. Mit einer Gabel zu einer weichen Masse zerdrücken.\
-> Zwiebel sehr fein würfeln.
+> Zwiebel sehr fein würfeln und in wenig Butterschmalz oder Öl bei mittlerer Hitze 3–4 Minuten glasig dünsten. Auf einem Teller abkühlen lassen.
+>
+> Inzwischen das Brot mit 50 ml Milch vermengen und 5 Minuten ziehen lassen. Mit einer Gabel zu einer weichen Masse zerdrücken.
 >
 > Brot, Zwiebel, Ei, 1 EL Senf, 1 TL Majoran, Salz, Pfeffer und nach Belieben Petersilie vermengen. Hackfleisch dazugeben und nur kurz mit den Händen mischen, bis alles gleichmäßig verteilt ist.
+>
+> Eine kleine Probeboulette formen, in der Pfanne vollständig durchbraten und probieren. Die übrige Masse bei Bedarf nachwürzen.
 >
 > Mit feuchten Händen 8–10 Bouletten locker formen. Nicht fest zusammendrücken.
 >
@@ -36,6 +39,6 @@ tags: [fleisch, deutsch]
 
 Passendes Gemüse: [Karotten](karotten.md), [Brokkoli](brokkoli.md)
 
-Passende Salate: [Krautsalat](krautsalat.md), [Möhrensalat mit Zitrone und Dijonsenf](moehrensalat.md)
+Passende Salate: [Warmer Kartoffelsalat](warmer-kartoffelsalat.md), [Gurkensalat mit Joghurt und Dill](gurkensalat-mit-joghurt-und-dill.md), [Krautsalat](krautsalat.md), [Möhrensalat mit Zitrone und Dijonsenf](moehrensalat.md)
 
 Passende Beilage: Kartoffelstampf.

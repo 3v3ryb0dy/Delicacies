@@ -7,31 +7,34 @@ servings: 8–12 Stücke
 source: https://www.gimmesomeoven.com/rosemary-focaccia-bread/
 tags: [vegetarisch, vegan, italienisch, ofen]
 wip: true
-note: Nach Ali Martin, Gimme Some Oven.
+note: Eigene Variante nach Ali Martin und Brot mit Ei. Mehr Wasser, weniger Hefe und drei Faltgänge statt Kneten.
 ---
 
 ## Zutaten
 
-- 315 ml Wasser (handwarm, ca. 40 °C)
-- 2 TL Zucker
-- 7 g Trockenhefe
-- 440 g Weizenmehl (Type 550, zzgl. etwas zum Kneten)
-- 60 ml Olivenöl (für den Teig)
-- 1 TL Salz (fein)
-- 2 EL Olivenöl (zum Beträufeln, zzgl. etwas für Schüssel und Form)
+- 440 g Weizenmehl (Type 550, möglichst proteinreich)
+- 345 g Wasser (lauwarm)
+- 4 g Trockenhefe
+- 9 g Salz
+- 25 g Olivenöl (für den Teig)
+- 2 EL Olivenöl (zum Beträufeln, zzgl. etwas für die Form)
 - 2 Zweige Rosmarin
 - Meersalzflocken (zum Bestreuen)
 
 ## Zubereitung
 
-> Wasser, Zucker und Hefe verrühren. 5–10 Minuten stehen lassen, bis sich Schaum bildet. 440 g Weizenmehl, 60 ml Olivenöl und 1 TL feines Salz zugeben. Etwa 5 Minuten zu einem glatten, weichen Teig kneten. Nur bei Bedarf wenig zusätzliches Mehl einarbeiten.
+> Weizenmehl, Wasser, Trockenhefe und Salz in einer großen Schüssel verrühren, bis keine trockenen Mehlstellen mehr zu sehen sind. Den weichen Teig abgedeckt 20 Minuten ruhen lassen.
 >
-> Schüssel leicht einölen. Teig hineingeben und abgedeckt an einem warmen Ort 45–60 Minuten gehen lassen, bis er sich etwa verdoppelt hat.
+> 25 g Olivenöl über den Teig geben. Mit feuchten Händen an einer Seite unter den Teig greifen, ihn vorsichtig hochziehen und zur Mitte falten. Die Schüssel jeweils um eine Vierteldrehung drehen und den Teig von allen vier Seiten falten.
 >
-> Eine Form von ca. 23 × 33 cm einölen. Teig etwa 1–1,5 cm dick hineindrücken. Abgedeckt weitere 20 Minuten gehen lassen. Backofen auf 200 °C Ober-/Unterhitze vorheizen.
+> Nach 20 und nach 40 Minuten erneut rundum dehnen und falten. Dazwischen den Teig abdecken. Nach dem letzten Falten abgedeckt etwa 30–60 Minuten gehen lassen, bis der Teig deutlich aufgegangen ist und Blasen zeigt.
 >
-> Rosmarinnadeln abzupfen. Mit den Fingerspitzen tiefe Mulden bis zum Boden in den Teig drücken. 2 EL Olivenöl darüber verteilen. Mit Rosmarin und Meersalzflocken bestreuen.
+> Eine Metallform (ca. 23 × 33 cm) großzügig einölen. Teig hineingleiten lassen und mit öligen Fingern behutsam zu den Ecken ziehen. Zieht er sich zurück, 10 Minuten entspannen lassen und erneut ausbreiten.
 >
-> Etwa 20–25 Minuten backen, bis die Oberfläche goldbraun und die Unterseite gebacken ist. Aus der Form nehmen und auf einem Gitter kurz abkühlen lassen. Warm oder lauwarm anschneiden.
+> Abgedeckt 45–75 Minuten gehen lassen, bis der Teig luftig ist und beim Rütteln an der Form leicht wackelt. Rechtzeitig den Ofen auf 225 °C Ober-/Unterhitze vorheizen.
+>
+> 2 EL Olivenöl auf dem Teig verteilen. Mit den Fingerspitzen tiefe Mulden bis zum Boden drücken. Rosmarinnadeln abzupfen und mit den Meersalzflocken darüberstreuen.
+>
+> Im unteren Drittel 20–25 Minuten backen, bis die Oberfläche goldbraun und der Boden knusprig ist. Aus der Form heben und auf einem Gitter kurz abkühlen lassen.
 
 Passende Dips: [Chimichurri](chimichurri.md), [Hummus](hummus.md), [Muhammara](muhammara.md).

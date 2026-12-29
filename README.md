@@ -11,12 +11,13 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-151 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+171 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
-### Vorspeisen (14)
+### Vorspeisen (15)
 
 - [Auberginen mit Buttermilchsauce und Granatapfel](recipes/auberginen-mit-buttermilchsauce.md)
+- [Champignon-Pfanne mit Knoblauchdip](recipes/champignon-pfanne.md) _(Ungetestet)_
 - [Chinesische Potstickers mit Schweinefleisch und Shiitake](recipes/chinesische-potstickers.md) _(Ungetestet)_
 - [Hähnchen-Satay mit Erdnusssauce](recipes/haehnchen-satay-mit-erdnusssauce.md) _(Ungetestet)_
 - [Hähnchen-Shiso-Gyoza mit Ponzu](recipes/haehnchen-shiso-gyoza.md) _(Ungetestet)_
@@ -31,40 +32,56 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Vegetarische Dumplings mit Shiitake](recipes/vegetarische-dumplings-mit-shiitake.md) _(Ungetestet)_
 - [Wontons in Chiliöl](recipes/wontons-in-chilioel.md) _(Ungetestet)_
 
-### Hauptgerichte (40)
+### Hauptgerichte (56)
 
 - [Bärlauch-Hähnchenrouladen mit Weißweinsauce](recipes/baerlauch-haehnchenrouladen-mit-weissweinsauce.md) _(Ungetestet)_
 - [Bouletten](recipes/bouletten.md)
 - [Bouletten (vegetarisch)](recipes/vegetarische-bouletten.md)
 - [Burger-Patties (vegan)](recipes/vegane-burger-patties.md) _(Ungetestet)_
+- [Butter Chicken](recipes/butter-chicken.md) _(Ungetestet)_
+- [Buttermilk Fried Chicken Burger](recipes/fried-chicken-burger.md) _(Ungetestet)_
+- [Chili con Carne](recipes/chili-con-carne.md) _(Ungetestet)_
 - [Cremige Miso-Butter-Pasta](recipes/cremige-miso-butter-pasta.md) _(Ungetestet)_
 - [Dal Makhani](recipes/dal-makhani.md) _(Ungetestet)_
 - [Dicker Eierkuchen](recipes/dicker-eierkuchen.md)
 - [Dorade mit Zitronenthymian](recipes/dorade-mit-zitronenthymian.md) _(Ungetestet)_
 - [Flammkuchen](recipes/flammkuchen.md)
+- [Focaccia mit Pistaziencreme, Mortadella und Burrata](recipes/focaccia-mit-mortadella.md) _(Ungetestet)_
+- [Gebratene Nudeln mit knusprigem Hähnchen](recipes/gebratene-nudeln.md) _(Ungetestet)_
 - [Hähnchen in Estragonsauce](recipes/haehnchen-in-estragonsauce.md) _(Ungetestet)_
 - [Hähnchen in Metaxasauce](recipes/haehnchen-in-metaxasauce.md)
 - [Hähnchen mit karamellisierten Zwiebeln, Kardamom und Reis](recipes/haehnchen-mit-kardamomreis.md) _(Ungetestet)_
 - [Halloumi auf lauwarmem Süßkartoffel-Avocado-Salat](recipes/halloumi-auf-ofengemuese.md)
 - [Jakobsmuscheln mit brauner Kapernbutter auf Spargelrisotto](recipes/jakobsmuscheln-mit-spargelrisotto.md) _(Ungetestet)_
 - [Käsefondue Moitié-Moitié](recipes/kaesefondue-moitie-moitie.md)
+- [Kohlrouladen aus dem Ofen](recipes/kohlrouladen.md) _(Ungetestet)_
 - [Königsberger Klopse](recipes/koenigsberger-klopse.md)
+- [Krosse Ente mit Chop Suey](recipes/chop-suey-gemuese.md) _(Ungetestet)_
 - [Krustenbraten mit Dunkelbiersauce](recipes/krustenbraten.md) _(Ungetestet)_
 - [Kurz gebeizter Lachs aus der Pfanne](recipes/kurz-gebeizter-lachs.md)
+- [Lahmacun mit Sumach-Zwiebeln](recipes/lahmacun.md) _(Ungetestet)_
+- [Lasagne alla Bolognese](recipes/lasagne-alla-bolognese.md) _(Ungetestet)_
 - [Malfatti mit brauner Salbeibutter](recipes/malfatti-mit-brauner-salbeibutter.md) _(Ungetestet)_
 - [Marokkanische Lammhackbällchen](recipes/marokkanische-lammhackbaellchen.md) _(Ungetestet)_
 - [Miesmuscheln mit Fenchel und Pastis](recipes/miesmuscheln-mit-fenchel-und-pastis.md) _(Ungetestet)_
 - [Miso-Butter-Lachs mit Pilzen](recipes/miso-butter-lachs-mit-pilzen.md) _(Ungetestet)_
+- [Moussaka](recipes/moussaka.md) _(Ungetestet)_
+- [Nasi Lemak mit hausgemachtem Sambal](recipes/nasi-lemak.md) _(Ungetestet)_
 - [Ochsenbäckchen in Rotweinsauce](recipes/ochsenbaeckchen.md)
+- [Pad Kra Pao mit Rind und Spiegelei](recipes/pad-kra-pao.md) _(Ungetestet)_
 - [Pad Thai](recipes/pad-thai.md)
 - [Pizza (Basis)](recipes/pizza.md) _(Ungetestet)_
 - [Ragout fin (Würzfleisch)](recipes/ragout-fin.md)
 - [Rendang mit Rindfleisch](recipes/rinderrendang.md) _(Ungetestet)_
 - [Rinderfilet mit Pfifferlingsrisotto und Cognac-Thymian-Jus](recipes/rinderfilet-mit-pfifferlingsrisotto.md)
+- [Rinderrouladen mit Bratensauce](recipes/rinderrouladen.md) _(Ungetestet)_
 - [Rindfleisch in Zwiebel-Biersauce](recipes/rindfleisch-in-zwiebel-biersauce.md) _(Ungetestet)_
 - [Rotes Thai-Curry mit Hähnchen und Kürbis](recipes/rotes-thai-curry-mit-haehnchen-und-kuerbis.md) _(Ungetestet)_
+- [Schwäbische Maultaschen](recipes/maultaschen.md) _(Ungetestet)_
 - [Schweinefilet mit Brombeer-Senf-Jus](recipes/schweinefilet-mit-brombeer-senf-jus.md) _(Ungetestet)_
 - [Shakshuka](recipes/shakshuka.md) _(Ungetestet)_
+- [Spaghetti Bolognese](recipes/spaghetti-bolognese.md) _(Ungetestet)_
+- [Spaghetti Carbonara](recipes/spaghetti-carbonara.md) _(Ungetestet)_
 - [Sticky Honey-Garlic-Wings aus dem Airfryer](recipes/sticky-honey-garlic-wings.md)
 - [Tarte mit karamellisiertem Knoblauch](recipes/tarte-mit-karamellisiertem-knoblauch.md) _(Ungetestet)_
 - [Tofu mit schwarzem Pfeffer](recipes/tofu-mit-schwarzem-pfeffer.md)
@@ -74,11 +91,12 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
 
-### Desserts (11)
+### Desserts (12)
 
 - [Cheesecake im Glas](recipes/cheesecake-im-glas.md) _(Ungetestet)_
 - [Chia-Pudding mit Apfel-Kiwi-Kompott](recipes/kokos-chia-pudding.md) _(Ungetestet)_
 - [Crème brûlée](recipes/creme-brulee.md)
+- [Crêpes Suzette](recipes/crepes-suzette.md) _(Ungetestet)_
 - [Grand-Marnier-Parfait](recipes/grand-marnier-parfait.md) _(Ungetestet)_
 - [Himbeertraum](recipes/himbeertraum.md) _(Ungetestet)_
 - [Kaiserschmarrn](recipes/kaiserschmarrn.md) _(Ungetestet)_
@@ -103,7 +121,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Tom Kha Gai](recipes/tom-kha-gai.md)
 - [Zwiebelsuppe](recipes/zwiebelsuppe.md) _(Ungetestet)_
 
-### Beilagen (16)
+### Beilagen (17)
 
 #### Gemüse
 
@@ -121,6 +139,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 
 - [Kartoffelgratin](recipes/kartoffelgratin.md) _(Ungetestet)_
 - [Kartoffelknödel](recipes/kartoffelknoedel.md) _(Ungetestet)_
+- [Kokosreis mit Pandan und Ingwer](recipes/kokosreis.md) _(Ungetestet)_
 - [Kretische Kartoffeln](recipes/kretische-kartoffeln.md) _(Ungetestet)_
 - [Lockerer Basmatireis](recipes/basmatireis.md)
 - [Mejadra](recipes/mejadra.md) _(Ungetestet)_
@@ -166,11 +185,12 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Süßliche Sushi-Mayo](recipes/sushi-mayo.md) _(Ungetestet)_
 - [Tsatsiki](recipes/tsatsiki.md)
 
-### Brot / Brötchen (6)
+### Brot / Brötchen (7)
 
 - [Bhatura (indisches Ballonbrot)](recipes/bhatura.md)
 - [Burger Buns](recipes/burger-buns.md)
 - [Cloud Burger Buns](recipes/cloud-burger-buns.md) _(Ungetestet)_
+- [Garlic Naan](recipes/garlic-naan.md) _(Ungetestet)_
 - [Kürbisbrot](recipes/kuerbisbrot.md)
 - [Rosmarin-Focaccia](recipes/rosmarin-focaccia.md) _(Ungetestet)_
 - [Simit](recipes/simit.md)

@@ -1,6 +1,9 @@
 export type IngredientGroup = {
   title?: string
   items: string[]
+  titleRecipeId?: string
+  alternative?: { text: string; recipeId: string }
+  itemLinks?: Record<number, PairingSegment[]>
 }
 
 export type PreparationGroup = {
@@ -38,14 +41,21 @@ export function parsePairingLinks(
   recipeIds: ReadonlySet<string>,
   sourceRecipe: string
 ): PairingSegment[] {
+  const segments = recipeLinks(text)
+  for (const { recipeId } of segments) {
+    if (recipeId && !recipeIds.has(recipeId)) {
+      throw new Error(`Recipe "${sourceRecipe}.md" links to missing recipe "${recipeId}.md" in "Passt dazu".`)
+    }
+  }
+  return segments
+}
+
+function recipeLinks(text: string): PairingSegment[] {
   const segments: PairingSegment[] = []
   let cursor = 0
 
   for (const match of text.matchAll(/\[([^\[\]\n]+)\]\((?:\.\/)?([a-z0-9_-]+)\.md\)/g)) {
     const [link, label, recipeId] = match
-    if (!recipeIds.has(recipeId)) {
-      throw new Error(`Recipe "${sourceRecipe}.md" links to missing recipe "${recipeId}.md" in "Passt dazu".`)
-    }
     if (match.index > cursor) segments.push({ text: text.slice(cursor, match.index) })
     segments.push({ text: label, recipeId })
     cursor = match.index + link.length
@@ -157,7 +167,15 @@ export function parseRecipeBody(markdown: string): ParsedRecipeBody {
       }
 
       if (section === 'ingredients') {
+        const alternative = /^(.+) \(alternativ (.+)\)$/.exec(text)
+        const parts = recipeLinks(alternative?.[2] ?? text)
         ingredientGroup = { title: text, items: [] }
+        if (parts.length === 1 && parts[0].recipeId) {
+          const { text: label, recipeId } = parts[0]
+          ingredientGroup = alternative
+            ? { title: alternative[1], alternative: { text: label, recipeId }, items: [] }
+            : { title: label, titleRecipeId: recipeId, items: [] }
+        }
         ingredients.push(ingredientGroup)
       } else if (section === 'preparation' || section === 'thermomixPreparation') {
         preparationGroup = { title: text, paragraphs: [] }
@@ -171,7 +189,13 @@ export function parseRecipeBody(markdown: string): ParsedRecipeBody {
     const listItem = /^[-*]\s+(.*)$/.exec(line)
     if (listItem && section === 'ingredients') {
       flushParagraph()
-      currentIngredientGroup().items.push(listItem[1].trim())
+      const group = currentIngredientGroup()
+      const parts = recipeLinks(listItem[1].trim())
+      if (parts.some((part) => part.recipeId)) {
+        group.itemLinks ??= {}
+        group.itemLinks[group.items.length] = parts
+      }
+      group.items.push(parts.map((part) => part.text).join(''))
       continue
     }
 

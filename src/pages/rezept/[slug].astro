@@ -76,6 +76,9 @@ const pairings = body.pairings.map((line) => parsePairingLinks(line, recipeIds, 
 const groupLabel = (index: number, title: string, numbered: boolean) =>
   numbered ? `${String(index + 1).padStart(2, '0')} · ${title}` : title
 
+const recipeLinkStyle =
+  'focus-ring rounded-sm text-accent underline underline-offset-4 hover:text-ink print:text-ink print:no-underline'
+
 const siblings = recipes
   .filter((other) => other.data.category === entry.data.category && other.id !== entry.id)
   .sort((a, b) => a.data.title.localeCompare(b.data.title, 'de'))
@@ -317,8 +320,22 @@ const structuredData = buildRecipeStructuredData({
               <div class='break-inside-avoid'>
                 {group.title && (
                   <h3 class='mb-2.5 text-xs font-bold tracking-[0.14em] text-ink-soft uppercase print:mb-1.5 print:break-after-avoid'>
-                    {groupLabel(index, group.title, view.body.ingredients.length > 1)}
+                    {group.titleRecipeId ? (
+                      <a class={recipeLinkStyle} href={withBase(`rezept/${group.titleRecipeId}/`)}>
+                        {groupLabel(index, group.title, view.body.ingredients.length > 1)}
+                      </a>
+                    ) : (
+                      groupLabel(index, group.title, view.body.ingredients.length > 1)
+                    )}
                   </h3>
+                )}
+                {group.alternative && (
+                  <p class='mb-2 text-sm text-ink-soft'>
+                    Alternativ{' '}
+                    <a class={recipeLinkStyle} href={withBase(`rezept/${group.alternative.recipeId}/`)}>
+                      {group.alternative.text}
+                    </a>
+                  </p>
                 )}
                 <ul
                   class:list={[
@@ -327,15 +344,23 @@ const structuredData = buildRecipeStructuredData({
                   ]}>
                   {group.items.map((item, itemIndex) => (
                     <li class='break-inside-avoid border-b border-rule/50 py-2.5 text-base leading-snug text-ink print:py-1 print:text-[0.9rem]'>
-                      {parseIngredientBrands(item, brandRecommendations).map((segment) =>
-                        segment.brandId ? (
-                          <a
-                            href={withBase(`marken/#${segment.brandId}`)}
-                            class='focus-ring rounded-full text-accent underline decoration-dotted underline-offset-4 hover:text-ink'
-                            set:text={segment.text}
-                          />
+                      {(group.itemLinks?.[itemIndex] ?? [{ text: item }]).map((part) =>
+                        part.recipeId ? (
+                          <a class={recipeLinkStyle} href={withBase(`rezept/${part.recipeId}/`)}>
+                            {part.text}
+                          </a>
                         ) : (
-                          segment.text
+                          parseIngredientBrands(part.text, brandRecommendations).map((segment) =>
+                            segment.brandId ? (
+                              <a
+                                href={withBase(`marken/#${segment.brandId}`)}
+                                class='focus-ring rounded-full text-accent underline decoration-dotted underline-offset-4 hover:text-ink'
+                                set:text={segment.text}
+                              />
+                            ) : (
+                              segment.text
+                            )
+                          )
                         )
                       )}
                       {tipsByGroup.get(group.items)![itemIndex].length > 0 && (
