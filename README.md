@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-172 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+174 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (15)
@@ -91,7 +91,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Wurzeltaler mit Dip](recipes/wurzeltaler.md) _(Ungetestet)_
 - [Zitronenhähnchen mit schneller Salzzitronenpaste](recipes/zitronenhaehnchen.md) _(Ungetestet)_
 
-### Desserts (12)
+### Desserts (13)
 
 - [Cheesecake im Glas](recipes/cheesecake-im-glas.md) _(Ungetestet)_
 - [Chia-Pudding mit Apfel-Kiwi-Kompott](recipes/kokos-chia-pudding.md) _(Ungetestet)_
@@ -100,6 +100,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Grand-Marnier-Parfait](recipes/grand-marnier-parfait.md) _(Ungetestet)_
 - [Himbeertraum](recipes/himbeertraum.md) _(Ungetestet)_
 - [Kaiserschmarrn](recipes/kaiserschmarrn.md) _(Ungetestet)_
+- [Knusprige Waffeln](recipes/knusprige-waffeln.md) _(Ungetestet)_
 - [Kokos-Panna-cotta mit Maracuja](recipes/kokos-panna-cotta-mit-maracuja.md) _(Ungetestet)_
 - [Pavlova-Roulade mit Pfirsichen und Brombeeren](recipes/pavlova-roulade.md) _(Ungetestet)_
 - [Topfenknödel mit Haselnussbröseln](recipes/topfenknoedel.md) _(Ungetestet)_
@@ -157,7 +158,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Möhrensalat mit Zitrone und Dijonsenf](recipes/moehrensalat.md) _(Ungetestet)_
 - [Warmer Kartoffelsalat](recipes/warmer-kartoffelsalat.md)
 
-### Saucen / Dips / Dressings (26)
+### Saucen / Dips / Dressings (27)
 
 - [American Burger Sauce](recipes/american-burger-sauce.md)
 - [Balsamico-Honig-Dressing](recipes/balsamico-honig-dressing.md)
@@ -185,6 +186,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Senfbutter](recipes/senfbutter.md) _(Ungetestet)_
 - [Süßliche Sushi-Mayo](recipes/sushi-mayo.md) _(Ungetestet)_
 - [Tsatsiki](recipes/tsatsiki.md)
+- [Vanillesauce](recipes/vanillesauce.md) _(Ungetestet)_
 
 ### Brot / Brötchen (7)
 
