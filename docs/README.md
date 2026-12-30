@@ -320,9 +320,9 @@ both Zutaten and Zubereitung with the same button label, e.g. `### [Rind] Bún B
 including the marinating time and when to prepare the common components. Use at least two
 labels, in the same order in both sections. Use one preparation method for these recipes.
 
-List `variantImages` (unique photo slugs, first the recipe slug) and `variantSources` (source
-URLs) in button order in frontmatter. Keep the primary photo, alt and source in the normal
-fields. Follow [Variant photos](image-generation.md#variant-photos) for the full set. Use one original
+List `variantImages` (unique photo slugs, first the recipe slug) in button order in frontmatter;
+when the recipe cites external sources, list `variantSources` (source URLs) in the same order.
+Keep the primary photo, alt and source in the normal fields. Follow [Variant photos](image-generation.md#variant-photos) for the full set. Use one original
 as the reference and keep a separate WebP and prompt record for each variant. Only Gemini sets
 use a shared color correction and crop. The reference does not determine the button order.
 See `bun-bo-nam-bo.md` for the full example. The variant photo slug is its shareable

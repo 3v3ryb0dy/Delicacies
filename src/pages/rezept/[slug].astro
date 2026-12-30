@@ -46,9 +46,9 @@ const views = variants.length
       return {
         label,
         body: view,
-        slug,
-        photo: variantPhoto(slug),
-        alt: photoRecords.find((row) => row.slug === slug)!.alt,
+        slug: slug ?? (index === 0 ? entry.id : `${entry.id}-${index + 1}`),
+        photo: slug ? variantPhoto(slug) : undefined,
+        alt: (slug && photoRecords.find((row) => row.slug === slug)?.alt) || imageAlt?.trim() || title,
         source: entry.data.variantSources[index]
       }
     })

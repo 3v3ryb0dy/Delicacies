@@ -9,7 +9,7 @@ import { resolveRecipeImage } from '../src/lib/recipe-image.ts'
 import { parseRecipeBody } from '../src/lib/recipe-body.ts'
 import { recipeVariants } from '../src/lib/recipe-variants.ts'
 import { reviewIngredients } from './lib/ingredient-review.mjs'
-import { reviewRecipe } from './lib/recipe-review.mjs'
+import { reviewRecipe, reviewVariantMetadata } from './lib/recipe-review.mjs'
 import { readRecipes, validateRecipes } from './lib/recipes.mjs'
 
 /**
@@ -40,13 +40,7 @@ for (const recipe of recipes) {
   for (const issue of reviewRecipe(recipe, body, images, recipeIds)) failures.push(`${where}: ${issue}`)
   const variants = recipeVariants(body)
   if (variants.length || recipe.variantImages || recipe.variantSources) {
-    if (
-      variants.length !== recipe.variantImages?.length ||
-      variants.length !== recipe.variantSources?.length ||
-      recipe.variantImages?.[0] !== recipe.slug ||
-      new Set(recipe.variantImages).size !== variants.length
-    )
-      failures.push(`${where}: provide a distinct image and a source for each variant, starting with the main recipe.`)
+    for (const issue of reviewVariantMetadata(recipe, variants)) failures.push(`${where}: ${issue}`)
     for (const slug of recipe.variantImages ?? []) {
       if (
         !photos[`images/${slug}.webp`] ||

@@ -1,6 +1,24 @@
 import { parsePairingLinks } from '../../src/lib/recipe-body.ts'
 import { reviewVariantPhotos } from './gemini-image.mjs'
 
+export function reviewVariantMetadata(recipe, variants) {
+  if (!variants.length && !recipe.variantImages?.length && !recipe.variantSources?.length) return []
+  const needsSources = Boolean(recipe.source || recipe.variantSources?.length)
+  if (
+    variants.length !== recipe.variantImages?.length ||
+    (needsSources && variants.length !== recipe.variantSources?.length) ||
+    recipe.variantImages?.[0] !== recipe.slug ||
+    new Set(recipe.variantImages).size !== variants.length
+  ) {
+    return [
+      needsSources
+        ? 'provide a distinct image and a source for each variant, starting with the main recipe.'
+        : 'provide a distinct image for each variant, starting with the main recipe.'
+    ]
+  }
+  return []
+}
+
 export function reviewRecipe(recipe, body, images, recipeIds) {
   const issues = []
   if (recipe.variantImages?.length) {

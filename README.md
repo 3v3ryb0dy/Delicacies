@@ -11,7 +11,7 @@ Haben Sie Rezeptvorschläge, die unbedingt hier aufgenommen werden sollten, send
 
 ## Rezepte
 
-174 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
+175 Rezepte, jedes als eigene Markdown-Datei in [`recipes/`](recipes).
 Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von Hand bearbeiten.
 
 ### Vorspeisen (15)
@@ -198,8 +198,9 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Rosmarin-Focaccia](recipes/rosmarin-focaccia.md) _(Ungetestet)_
 - [Simit](recipes/simit.md)
 
-### Gebäck (4)
+### Gebäck (5)
 
+- [Bretzeli (Bricelets)](recipes/bretzeli.md) _(Ungetestet)_
 - [Erdnussbutter-Miso-Kekse](recipes/erdnussbutter-miso-cookies.md) _(Ungetestet)_
 - [Heidelbeer-Muffins mit Streuseln](recipes/heidelbeer-muffins-mit-streuseln.md) _(Ungetestet)_
 - [Schinkengipfeli](recipes/schinkengipfeli.md)

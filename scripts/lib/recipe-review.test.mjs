@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { parseRecipeBody } from '../../src/lib/recipe-body.ts'
-import { reviewRecipe } from './recipe-review.mjs'
+import { reviewRecipe, reviewVariantMetadata } from './recipe-review.mjs'
 
 const source = '## Zutaten\n### Teig\n- 1 Ei\n## Zubereitung\n### Teig\n> Ei verquirlen.'
 const images = [{ slug: 'test', prompt: 'Egg', alt: 'Ei' }]
@@ -73,4 +73,36 @@ test('component alternatives preserve method headings and require valid sibling 
   assert.match(alternate('test')[0], /itself/)
   assert.match(alternate('unknown')[0], /missing/)
   assert.ok(alternate('../reis').some((issue) => issue.includes('malformed')))
+})
+
+test('variant metadata requires distinct images and requires sources only when cited', () => {
+  const variants = [{ label: 'A' }, { label: 'B' }]
+  assert.deepEqual(reviewVariantMetadata({ slug: 'test', variantImages: ['test', 'other'] }, variants), [])
+  assert.match(
+    reviewVariantMetadata(
+      { slug: 'test', variantImages: ['test', 'other'], source: 'https://example.org' },
+      variants
+    )[0],
+    /source/
+  )
+  assert.match(
+    reviewVariantMetadata(
+      { slug: 'test', variantImages: ['test', 'other'], variantSources: ['https://example.org'] },
+      variants
+    )[0],
+    /source/
+  )
+  assert.deepEqual(
+    reviewVariantMetadata(
+      {
+        slug: 'test',
+        variantImages: ['test', 'other'],
+        source: 'https://example.org',
+        variantSources: ['https://example.org', 'https://example.org/b']
+      },
+      variants
+    ),
+    []
+  )
+  assert.match(reviewVariantMetadata({ slug: 'test', variantImages: ['other', 'test'] }, variants)[0], /distinct image/)
 })

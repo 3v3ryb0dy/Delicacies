@@ -3,6 +3,33 @@
   "reference": "User-provided Pad Thai photograph (lighting and styling); ingredients follow recipe files.",
   "images": [
     {
+      "slug": "bretzeli",
+      "alt": "Knusprige goldgelbe Salz-Bretzeli mit geprägtem Schweizer Muster und Kümmelsamen auf einem hellen Keramikteller",
+      "mode": "Gemini – Nano Banana 3",
+      "originalJpeg": "Gemini_Generated_Image_30c9c9e39075f8e1.jpeg",
+      "crop": 0,
+      "center": 50,
+      "prompt": "Create a realistic editorial food photograph of Swiss savory Salz-Bretzeli (Bricelets), crisp thin patterned butter wafers with caraway seeds.\n\nThe finished dish should accurately reflect these key ingredients and characteristics:\nUse the attached reference image solely for the traditional embossed Bretzeli/Bricelet wafer pattern, thinness and round shape; follow the photography style, lighting, tableware and setting described below. Show a generous homemade pile and loose overlapping stack of about 10 to 14 thin, crisp, round savory wafers (roughly 6–7 cm across, baked from small 8–10 g butter-cream dough balls on a 4-wafer Bricelet iron). The wafers have a crisp, delicate, slightly uneven thin edge and a clear raised embossed pattern matching the reference image, baked to a warm golden-yellow to light golden-brown with slightly deeper golden ridges. Matte-crisp baked butter-pastry texture, not thick like waffles and not glossy. Whole brown caraway seeds (Kümmelsamen) from the recipe are baked directly into the dough and visible scattered naturally across the patterned surface. Include one or two wafers broken neatly in half to reveal their thin, crisp texture. No cheese, no herbs, no powdered sugar, no dips, no wine glass, no unrelated garnishes or side dishes.\n\nPresentation:\nServe the dish in/on a shallow handmade cream ceramic plate, styled naturally as homemade food rather than fine dining. The portion should look generous, appealing, and believable. Avoid unnecessary garnishes or ingredients that are not part of the recipe.\n\nPhotography style:\nWarm modern European cookbook photography, understated and natural. Soft daylight coming from one side, gentle realistic shadows, slightly warm white balance, rich but believable food colors, subtle texture, and a calm editorial atmosphere.\n\nComposition:\nPhotograph from a natural three-quarter angle, slightly above the dish. Keep the food clearly recognizable and make it the visual focus. Use an uncluttered composition with some negative space around the dish. Do not crop important parts of the food.\n\nSetting:\nWarm cream or light beige tabletop/background, simple handmade ceramic tableware, restrained natural materials such as linen or wood. Include at most one or two subtle props. A small muted burnt-orange accent may appear in a napkin, ceramic detail, or other unobtrusive element.\n\nAesthetic:\nPersonal cookbook, warm, timeless, slightly rustic, contemporary European, appetizing but not glossy or commercial. The image should feel like a beautifully photographed meal someone genuinely cooked at home.\n\nRealism:\nNatural food texture, realistic portions, plausible ingredient placement and cooking results. Avoid exaggerated perfection, excessive shine, artificial symmetry, oversaturated colors, impossible food structures, or obviously AI-generated details.\n\nNo text, labels, logos, people, hands, packaging, restaurant setting, elaborate tablescape, decorative flowers, or unrelated food.\n\nAspect ratio: 4:3."
+    },
+    {
+      "slug": "butter-bretzeli",
+      "alt": "Knusprige hellbraune Butter-Bretzeli mit geprägtem Schweizer Muster auf einem hellen Keramikteller",
+      "mode": "Gemini – Nano Banana 3",
+      "referenceImages": ["Gemini_Generated_Image_30c9c9e39075f8e1.jpeg"],
+      "crop": 0,
+      "center": 50,
+      "prompt": "Replace the savory caraway wafers with classic sweet Swiss Butter-Bretzeli made from butter, sugar, egg, vanilla, lemon zest and flour: remove all caraway seeds completely so the dough surface is clean and smooth, and give the wafers a slightly warmer, delicate light-brown baked color typical of butter-and-sugar wafers with a matte-crisp finish (no powdered sugar, no glaze, no herbs). Keep the exact embossed Bretzeli pattern, thin round shape, stack arrangement, broken pieces, ceramic plate, props, background, lighting, camera angle and 4:3 framing."
+    },
+    {
+      "slug": "parmesan-thymian-bretzeli",
+      "alt": "Hauchdünne knusprige Parmesan-Thymian-Bretzeli mit geprägtem Schweizer Muster und feinen Thymianblättchen auf einem hellen Keramikteller",
+      "mode": "Gemini – Nano Banana 3",
+      "referenceImages": ["Gemini_Generated_Image_30c9c9e39075f8e1.jpeg"],
+      "crop": 0,
+      "center": 50,
+      "prompt": "Replace the caraway seeds in the wafers with very finely chopped fresh green thyme flecks and subtle finely grated aged hard cheese (Sbrinz or Parmesan) baked into the dough. Make the wafers look slightly thinner and more delicately crisp with lightly deeper golden toasted ridges and lacy thin edges typical of a thin white-wine batter, while keeping the same embossed Bretzeli pattern. Preserve the stack arrangement, broken pieces, ceramic plate, props, background, lighting, camera angle and 4:3 framing."
+    },
+    {
       "slug": "dillsauce",
       "alt": "Helle Dillsauce mit fein gehacktem Dill und glasigen Schalottenwürfeln in einer Keramiksauciere",
       "mode": "Gemini",
