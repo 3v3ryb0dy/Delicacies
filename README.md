@@ -100,7 +100,7 @@ Diese Übersicht wird beim Build aus den Rezeptdateien erzeugt. Bitte nicht von 
 - [Grand-Marnier-Parfait](recipes/grand-marnier-parfait.md) _(Ungetestet)_
 - [Himbeertraum](recipes/himbeertraum.md) _(Ungetestet)_
 - [Kaiserschmarrn](recipes/kaiserschmarrn.md) _(Ungetestet)_
-- [Knusprige Waffeln](recipes/knusprige-waffeln.md) _(Ungetestet)_
+- [Knusprige Waffeln](recipes/knusprige-waffeln.md)
 - [Kokos-Panna-cotta mit Maracuja](recipes/kokos-panna-cotta-mit-maracuja.md) _(Ungetestet)_
 - [Pavlova-Roulade mit Pfirsichen und Brombeeren](recipes/pavlova-roulade.md) _(Ungetestet)_
 - [Topfenknödel mit Haselnussbröseln](recipes/topfenknoedel.md) _(Ungetestet)_

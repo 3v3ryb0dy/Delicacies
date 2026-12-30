@@ -6,7 +6,7 @@ imageAlt: Zwei goldbraune, knusprige rechteckige Waffeln mit tiefen Waben auf ei
 servings: ca. 6 Waffeln
 source: https://www.cestmafournee.com/2018/03/les-gaufres-de-christophe-michalak.html
 tags: [vegetarisch]
-wip: true
+wip: false
 note: Nach Christophe Michalak (via C'est ma fournée). Ohne Backpulver und ohne Ruhezeit.
 ---
 
